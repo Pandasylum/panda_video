@@ -1,0 +1,705 @@
+{
+ "id": "choisis_ta_cachette",
+ "format": {
+  "largeur": 1080,
+  "hauteur": 1920,
+  "ips": 30,
+  "zone_sure": {
+   "gauche": 60,
+   "droite": 60,
+   "haut": 220,
+   "bas": 300
+  }
+ },
+ "audio": {
+  "voix": "ElevenLabs_2026-12-02T07_25_48_Voix_reseau_gen_s50_sim75_v4.mp3"
+ },
+ "camera": {
+  "zoom_min": 0.9,
+  "rotation_max_deg": 8,
+  "secousse_max_px": 34
+ },
+ "style": {
+  "encre": "#14081f",
+  "blanc": "#ffffff",
+  "contour": 16,
+  "police": "Anton",
+  "ombre": {
+   "decalage": 18,
+   "couleur": "#14081f",
+   "opacite": 0.35
+  },
+  "ombre_dure": 0.24,
+  "trame": {
+   "pas": 24,
+   "angle": 25,
+   "rayon": 4,
+   "couleur": "#14081f",
+   "opacite": 0.09
+  },
+  "onomatopee": {
+   "duree": 0.6,
+   "ecart_x": 216,
+   "y": 740,
+   "rayon": 230,
+   "taille": 150
+  },
+  "bandeau": {
+   "y": 420,
+   "taille": 150,
+   "couleur": "#ffe14d"
+  },
+  "pastilles": {
+   "y": 205,
+   "rayon": 38,
+   "pas": 100,
+   "eteint": "#8d8993"
+  }
+ },
+ "modeles": {
+  "bonhomme": {
+   "type": "bonhomme",
+   "taille_m": 1.7
+  }
+ },
+ "acteurs": {
+  "jaune": {
+   "modele": "bonhomme",
+   "couleur": "#ffd60a",
+   "nom": "Jaune"
+  },
+  "violet": {
+   "modele": "bonhomme",
+   "couleur": "#8b2cf5",
+   "nom": "Violet",
+   "couleur_texte": "#c99cff"
+  },
+  "bleu": {
+   "modele": "bonhomme",
+   "couleur": "#2e8bff",
+   "nom": "Bleu"
+  },
+  "rouge": {
+   "modele": "bonhomme",
+   "couleur": "#f4313f",
+   "nom": "Rouge"
+  },
+  "vert": {
+   "modele": "bonhomme",
+   "couleur": "#22c55e",
+   "nom": "Vert"
+  },
+  "rose": {
+   "modele": "bonhomme",
+   "couleur": "#ff6ec7",
+   "nom": "Rose"
+  },
+  "ombre": {
+   "modele": "bonhomme",
+   "couleur": "#4a3a6a",
+   "taille_m": 2.2,
+   "yeux_vides": true,
+   "nom": "Ombre"
+  }
+ },
+ "decors": {
+  "place": {
+   "type": "place_crepuscule",
+   "ciel": [
+    "#1a0b4d",
+    "#7b2cbf",
+    "#ff5fa2",
+    "#ffb347"
+   ],
+   "rayons": {
+    "nombre": 24,
+    "couleur": "#ffffff",
+    "opacite": 0.14,
+    "vitesse": 0.2,
+    "largeur": 0.1
+   },
+   "soleil": {
+    "haut": 190,
+    "r": 170,
+    "couleur": "#ffe14d",
+    "halo": "#ff9ecb"
+   },
+   "arbres": {
+    "couleur": "#2b1a5e",
+    "graine": 7
+   },
+   "lampes": [
+    150,
+    930
+   ],
+   "sol": {
+    "couleur": "#5b3b8c",
+    "lignes": "#2a1459",
+    "pas": 0.35
+   },
+   "palettes": [
+    {},
+    {
+     "ciel": [
+      "#220844",
+      "#8f1f9e",
+      "#ff4d6d",
+      "#ff9f45"
+     ]
+    },
+    {
+     "ciel": [
+      "#2a0638",
+      "#a3168a",
+      "#ff3355",
+      "#ff8a3d"
+     ]
+    },
+    {
+     "ciel": [
+      "#310428",
+      "#b01070",
+      "#ff2244",
+      "#ff7a30"
+     ]
+    },
+    {
+     "ciel": [
+      "#3a0418",
+      "#c00a45",
+      "#ff1f1f",
+      "#ff6a20"
+     ]
+    },
+    {
+     "ciel": [
+      "#0b1f4d",
+      "#2e5bd8",
+      "#6fe3c1",
+      "#ffe8a3"
+     ]
+    }
+   ]
+  }
+ },
+ "plans": {
+  "scene": {
+   "decor": "place",
+   "echelle": {
+    "horizon_y": 620,
+    "hauteur_oeil_m": 3.5
+   },
+   "camera": {
+    "zoom": 1.0,
+    "rot": 0
+   },
+   "placement": [
+    {
+     "acteur": "jaune",
+     "x": 300,
+     "pieds_y": 1330,
+     "balance": [
+      8,
+      3
+     ],
+     "cadrage": "libre"
+    },
+    {
+     "acteur": "violet",
+     "x": 540,
+     "pieds_y": 1260,
+     "balance": [
+      8,
+      3
+     ],
+     "cadrage": "libre"
+    },
+    {
+     "acteur": "bleu",
+     "x": 780,
+     "pieds_y": 1330,
+     "balance": [
+      8,
+      3
+     ],
+     "cadrage": "libre"
+    },
+    {
+     "acteur": "rouge",
+     "x": 200,
+     "pieds_y": 1500,
+     "balance": [
+      8,
+      3
+     ],
+     "cadrage": "libre"
+    },
+    {
+     "acteur": "vert",
+     "x": 540,
+     "pieds_y": 1480,
+     "balance": [
+      8,
+      3
+     ],
+     "cadrage": "libre"
+    },
+    {
+     "acteur": "rose",
+     "x": 880,
+     "pieds_y": 1500,
+     "balance": [
+      8,
+      3
+     ],
+     "cadrage": "libre"
+    },
+    {
+     "acteur": "ombre",
+     "x": -600,
+     "pieds_y": 1640,
+     "pose": "course",
+     "vitesse": 7,
+     "cadrage": "libre"
+    }
+   ]
+  }
+ },
+ "couverture": {
+  "t": 2.0,
+  "sans": [
+   "bandeau",
+   "pastilles",
+   "texte"
+  ],
+  "titre": {
+   "y": 280,
+   "hauteur": 500,
+   "fond": "#14081f",
+   "bord": "#ffe14d",
+   "lignes": [
+    {
+     "dy": 230,
+     "texte": "CHOISIS TA",
+     "taille": 160,
+     "couleur": "#ffffff"
+    },
+    {
+     "dy": 435,
+     "texte": "CACHETTE",
+     "taille": 230,
+     "couleur": "#ffe14d"
+    }
+   ]
+  }
+ },
+ "evenements": [
+  {
+   "action": "plan",
+   "t": 0,
+   "plan": "scene"
+  },
+  {
+   "action": "pastilles",
+   "t": 0,
+   "fin": "fin",
+   "acteurs": [
+    "jaune",
+    "violet",
+    "bleu",
+    "rouge",
+    "vert",
+    "rose"
+   ]
+  },
+  {
+   "action": "cachettes",
+   "t": 0,
+   "liste": [
+    {
+     "perso": "jaune",
+     "type": "muret",
+     "x": 540,
+     "pieds_y": 1520,
+     "couleur": "#a9a3c2",
+     "l_m": 1.5
+    },
+    {
+     "perso": "violet",
+     "type": "buisson",
+     "x": 540,
+     "pieds_y": 1170,
+     "couleur": "#2f9e6b"
+    },
+    {
+     "perso": "bleu",
+     "type": "caisse",
+     "x": 890,
+     "pieds_y": 1170,
+     "couleur": "#c98a4b"
+    },
+    {
+     "perso": "rouge",
+     "type": "buisson",
+     "x": 190,
+     "pieds_y": 1520,
+     "couleur": "#2a8f5a"
+    },
+    {
+     "perso": "vert",
+     "type": "tonneau",
+     "x": 190,
+     "pieds_y": 1170,
+     "couleur": "#c4733a",
+     "revele": 13.3
+    },
+    {
+     "perso": "rose",
+     "type": "caisse",
+     "x": 890,
+     "pieds_y": 1520,
+     "couleur": "#b8793f"
+    }
+   ]
+  },
+  {
+   "action": "bandeau",
+   "t": 0,
+   "texte": "CHOISIS TA CACHETTE"
+  },
+  {
+   "action": "deplacer",
+   "cibles": [
+    "jaune"
+   ],
+   "t": 0.6,
+   "fin": 1.741,
+   "vers": {
+    "x": 540,
+    "pieds_y": 1520
+   },
+   "pose": "course",
+   "vitesse": 14,
+   "balance": null
+  },
+  {
+   "action": "deplacer",
+   "cibles": [
+    "violet"
+   ],
+   "t": 0.6,
+   "fin": 1.741,
+   "vers": {
+    "x": 540,
+    "pieds_y": 1170
+   },
+   "pose": "course",
+   "vitesse": 14,
+   "balance": null
+  },
+  {
+   "action": "deplacer",
+   "cibles": [
+    "bleu"
+   ],
+   "t": 0.6,
+   "fin": 1.741,
+   "vers": {
+    "x": 890,
+    "pieds_y": 1170
+   },
+   "pose": "course",
+   "vitesse": 14,
+   "balance": null
+  },
+  {
+   "action": "deplacer",
+   "cibles": [
+    "rouge"
+   ],
+   "t": 0.6,
+   "fin": 1.741,
+   "vers": {
+    "x": 190,
+    "pieds_y": 1520
+   },
+   "pose": "course",
+   "vitesse": 14,
+   "balance": null
+  },
+  {
+   "action": "deplacer",
+   "cibles": [
+    "vert"
+   ],
+   "t": 0.6,
+   "fin": 1.741,
+   "vers": {
+    "x": 190,
+    "pieds_y": 1170
+   },
+   "pose": "course",
+   "vitesse": 14,
+   "balance": null
+  },
+  {
+   "action": "deplacer",
+   "cibles": [
+    "rose"
+   ],
+   "t": 0.6,
+   "fin": 1.741,
+   "vers": {
+    "x": 890,
+    "pieds_y": 1520
+   },
+   "pose": "course",
+   "vitesse": 14,
+   "balance": null
+  },
+  {
+   "action": "bandeau",
+   "t": 1.741,
+   "texte": "L'OMBRE ARRIVE"
+  },
+  {
+   "action": "pose",
+   "t": 1.741,
+   "cibles": [
+    "jaune",
+    "violet",
+    "bleu",
+    "rouge",
+    "vert",
+    "rose"
+   ],
+   "pose": "peur",
+   "tremble": 3,
+   "vitesse": 0
+  },
+  {
+   "action": "texte",
+   "t": 1.741,
+   "duree": 1.8,
+   "texte": "ゴゴゴゴ",
+   "x": 540,
+   "y": 800,
+   "taille": 190,
+   "rot": -8,
+   "couleur": "#c77dff"
+  },
+  {
+   "action": "camera",
+   "t": 1.741,
+   "fin": 10.45,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "action": "bandeau",
+   "t": 4.68,
+   "texte": "JAUNE",
+   "couleur_de": "jaune"
+  },
+  {
+   "action": "eliminer",
+   "t": 5.315,
+   "cible": "jaune",
+   "par": "ombre",
+   "disparition": "confettis",
+   "onomatopee": "SHLAK !",
+   "zoom": 1.45,
+   "penche": 6,
+   "secousse": 30,
+   "flash": 0.07,
+   "palette": "suivante"
+  },
+  {
+   "action": "bandeau",
+   "t": 6.084,
+   "texte": "VIOLET",
+   "couleur_de": "violet"
+  },
+  {
+   "action": "eliminer",
+   "t": 6.084,
+   "cible": "violet",
+   "par": "ombre",
+   "disparition": "eclats",
+   "onomatopee": "DON !",
+   "zoom": 1.45,
+   "penche": 6,
+   "secousse": 30,
+   "flash": 0.07,
+   "palette": "suivante"
+  },
+  {
+   "action": "bandeau",
+   "t": 6.918,
+   "texte": "BLEU",
+   "couleur_de": "bleu"
+  },
+  {
+   "action": "eliminer",
+   "t": 6.918,
+   "cible": "bleu",
+   "par": "ombre",
+   "disparition": "gomme",
+   "onomatopee": "ZAP !",
+   "zoom": 1.45,
+   "penche": 6,
+   "secousse": 30,
+   "flash": 0.07,
+   "palette": "suivante"
+  },
+  {
+   "action": "bandeau",
+   "t": 7.714,
+   "texte": "ROSE",
+   "couleur_de": "rose"
+  },
+  {
+   "action": "eliminer",
+   "t": 7.714,
+   "cible": "rose",
+   "par": "ombre",
+   "disparition": "degonflage",
+   "onomatopee": "PFFF !",
+   "zoom": 1.45,
+   "penche": 6,
+   "secousse": 30,
+   "flash": 0.07,
+   "palette": "suivante"
+  },
+  {
+   "action": "bandeau",
+   "t": 8.591,
+   "texte": "ET ROUGE...",
+   "couleur_de": "rouge"
+  },
+  {
+   "action": "eliminer",
+   "t": 9.633,
+   "cible": "rouge",
+   "par": "ombre",
+   "disparition": "flaque",
+   "onomatopee": "CRAC !",
+   "zoom": 1.5,
+   "penche": 7,
+   "secousse": 36,
+   "flash": 0.07,
+   "palette": "suivante"
+  },
+  {
+   "action": "bandeau",
+   "t": 10.45,
+   "texte": "ET LE VERT ?",
+   "couleur_de": "vert"
+  },
+  {
+   "action": "deplacer",
+   "cibles": [
+    "ombre"
+   ],
+   "t": 10.25,
+   "fin": 11.5,
+   "vers": {
+    "x": 400,
+    "pieds_y": 1640
+   },
+   "pose": "course",
+   "vitesse": 7
+  },
+  {
+   "action": "pose",
+   "t": 11.5,
+   "cibles": [
+    "ombre"
+   ],
+   "pose": "debout",
+   "vitesse": 0
+  },
+  {
+   "action": "deplacer",
+   "cibles": [
+    "ombre"
+   ],
+   "t": 12.2,
+   "fin": 14.0,
+   "vers": {
+    "x": 1700,
+    "pieds_y": 1640
+   },
+   "pose": "course",
+   "vitesse": 7
+  },
+  {
+   "action": "bandeau",
+   "t": 12.703,
+   "texte": "C'ÉTAIT TOI ?"
+  },
+  {
+   "action": "pose",
+   "t": 13.3,
+   "cibles": [
+    "vert"
+   ],
+   "pose": "debout",
+   "tremble": 0,
+   "balance": [
+    6,
+    3
+   ]
+  },
+  {
+   "action": "bandeau",
+   "t": 13.537,
+   "texte": "DIS-MOI TA COULEUR"
+  },
+  {
+   "action": "camera",
+   "t": 12.703,
+   "fin": "fin",
+   "zoom": [
+    1.1,
+    1.6
+   ],
+   "rot": [
+    0,
+    -4
+   ],
+   "centre": [
+    [
+     540,
+     960
+    ],
+    [
+     190,
+     1020
+    ]
+   ]
+  },
+  {
+   "action": "main",
+   "t": 13.2,
+   "duree": 1.2,
+   "jusqu_a": "fin",
+   "acteur": "ombre",
+   "epaule": [
+    1300,
+    1100
+   ],
+   "de": [
+    900,
+    1000
+   ],
+   "vers": [
+    420,
+    1030
+   ],
+   "epaisseur": 110
+  }
+ ]
+}
