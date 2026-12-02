@@ -1,0 +1,1862 @@
+{
+    "quivitchezmoi_appartement":  {
+                                      "nom":  "Appartement de Nora",
+                                      "serie":  "Qui vit chez moi ?",
+                                      "version":  1,
+                                      "hash":  "13dc92c75c4f1d64",
+                                      "valide_le":  "2026-11-24 19:39",
+                                      "vues":  [
+                                                   "dessus",
+                                                   "entree.porte",
+                                                   "couloir.enfilade",
+                                                   "chambre.lit",
+                                                   "cuisine.large"
+                                               ],
+                                      "seuil":  {
+                                                    "pct":  0.5,
+                                                    "moyenne":  1.5
+                                                },
+                                      "objets":  [
+                                                     [
+                                                         "51f0ed2b8569828d",
+                                                         "RoundedBoxGeometry 9.3×0.05×4.4 (4.65 -0.02 2.2)"
+                                                     ],
+                                                     [
+                                                         "d8751561127511fc",
+                                                         "RoundedBoxGeometry 9.7×0.06×4.8 (4.65 2.53 2.2)"
+                                                     ],
+                                                     [
+                                                         "316142a2e57856bf",
+                                                         "RoundedBoxGeometry 4.25×2.5×0.2 (1.92 1.25 -0.1)"
+                                                     ],
+                                                     [
+                                                         "d93a930604de58af",
+                                                         "RoundedBoxGeometry 1×0.2×0.2 (4.55 2.4 -0.1)"
+                                                     ],
+                                                     [
+                                                         "8d58fbca3fe63c94",
+                                                         "RoundedBoxGeometry 1×0.9×0.2 (4.55 0.45 -0.1)"
+                                                     ],
+                                                     [
+                                                         "939ef0bd35de8b55",
+                                                         "RoundedBoxGeometry 0.055×1.4×0.07 (4.08 1.6 -0.1)"
+                                                     ],
+                                                     [
+                                                         "5c823ff7af402c62",
+                                                         "RoundedBoxGeometry 0.055×1.4×0.07 (5.02 1.6 -0.1)"
+                                                     ],
+                                                     [
+                                                         "c01a0bb621900ce5",
+                                                         "RoundedBoxGeometry 1×0.055×0.07 (4.55 2.27 -0.1)"
+                                                     ],
+                                                     [
+                                                         "bc25f3b16ee3323d",
+                                                         "RoundedBoxGeometry 1×0.055×0.07 (4.55 0.93 -0.1)"
+                                                     ],
+                                                     [
+                                                         "203ffc32f43f7cc2",
+                                                         "RoundedBoxGeometry 1×0.05×0.07 (4.55 1.8 -0.1)"
+                                                     ],
+                                                     [
+                                                         "238f18526ff68a13",
+                                                         "RoundedBoxGeometry 0.05×0.896×0.07 (4.55 1.35 -0.1)"
+                                                     ],
+                                                     [
+                                                         "8d43d5e6b7eedd64",
+                                                         "RoundedBoxGeometry 1.1×0.031×0.18 (4.55 0.89 0.07)"
+                                                     ],
+                                                     [
+                                                         "85f0f94670b92f2e",
+                                                         "BoxGeometry 2.8×3.2×0.02 (4.55 1.6 -1.14)"
+                                                     ],
+                                                     [
+                                                         "f6ff58e375c18d1e",
+                                                         "SpotLight (4.95 2.75 -1.5)"
+                                                     ],
+                                                     [
+                                                         "0f009331722554b9",
+                                                         "CylinderGeometry 3.769×3.292×3.769 (4.95 2.75 -1.5)"
+                                                     ],
+                                                     [
+                                                         "610399dea2e62433",
+                                                         "RoundedBoxGeometry 1.15×2.5×0.2 (5.63 1.25 -0.1)"
+                                                     ],
+                                                     [
+                                                         "9ff4aff13600d5eb",
+                                                         "RoundedBoxGeometry 1×0.3×0.2 (6.7 2.35 -0.1)"
+                                                     ],
+                                                     [
+                                                         "2f5a9454b280a8ce",
+                                                         "RoundedBoxGeometry 1×0.9×0.2 (6.7 0.45 -0.1)"
+                                                     ],
+                                                     [
+                                                         "8e0f08ab7ac100a2",
+                                                         "RoundedBoxGeometry 0.055×1.3×0.07 (6.23 1.55 -0.1)"
+                                                     ],
+                                                     [
+                                                         "ea75dd466cb58414",
+                                                         "RoundedBoxGeometry 0.055×1.3×0.07 (7.17 1.55 -0.1)"
+                                                     ],
+                                                     [
+                                                         "dc8aae2894c680ab",
+                                                         "RoundedBoxGeometry 1×0.055×0.07 (6.7 2.17 -0.1)"
+                                                     ],
+                                                     [
+                                                         "74e52880f72fdea4",
+                                                         "RoundedBoxGeometry 1×0.055×0.07 (6.7 0.93 -0.1)"
+                                                     ],
+                                                     [
+                                                         "7e68ef0c41cec287",
+                                                         "RoundedBoxGeometry 1×0.05×0.07 (6.7 1.73 -0.1)"
+                                                     ],
+                                                     [
+                                                         "25d67aca778a0efc",
+                                                         "RoundedBoxGeometry 0.05×0.832×0.07 (6.7 1.32 -0.1)"
+                                                     ],
+                                                     [
+                                                         "bfd08c5437f5ee62",
+                                                         "RoundedBoxGeometry 1.1×0.031×0.18 (6.7 0.89 0.07)"
+                                                     ],
+                                                     [
+                                                         "06afcb319091efe5",
+                                                         "BoxGeometry 2.8×3.1×0.02 (6.7 1.55 -1.14)"
+                                                     ],
+                                                     [
+                                                         "05148b0beb5fdfd1",
+                                                         "SpotLight (7.1 2.75 -1.5)"
+                                                     ],
+                                                     [
+                                                         "71caa0b885dbb34f",
+                                                         "CylinderGeometry 3.769×3.292×3.769 (7.1 2.75 -1.5)"
+                                                     ],
+                                                     [
+                                                         "21bf09ca913da641",
+                                                         "RoundedBoxGeometry 2.3×2.5×0.2 (8.35 1.25 -0.1)"
+                                                     ],
+                                                     [
+                                                         "fae9a06cb84f6960",
+                                                         "RoundedBoxGeometry 9.7×2.5×0.2 (4.65 1.25 4.5)"
+                                                     ],
+                                                     [
+                                                         "df485ff3f95df745",
+                                                         "RoundedBoxGeometry 0.2×2.5×4.4 (-0.1 1.25 2.2)"
+                                                     ],
+                                                     [
+                                                         "5e9b8157fdbaae3b",
+                                                         "RoundedBoxGeometry 0.2×2.5×3.4 (9.4 1.25 1.7)"
+                                                     ],
+                                                     [
+                                                         "8a51544e22bb1e28",
+                                                         "RoundedBoxGeometry 0.2×0.4×0.9 (9.4 2.3 3.85)"
+                                                     ],
+                                                     [
+                                                         "37228518c29defce",
+                                                         "BoxGeometry 0.018×2.165×0.065 (9.29 1.08 3.37)"
+                                                     ],
+                                                     [
+                                                         "02201032416fa30d",
+                                                         "BoxGeometry 0.018×2.165×0.065 (9.29 1.08 4.33)"
+                                                     ],
+                                                     [
+                                                         "7f463e25a51bbd25",
+                                                         "BoxGeometry 0.018×0.065×1.03 (9.29 2.13 3.85)"
+                                                     ],
+                                                     [
+                                                         "72fd08fb7a1450be",
+                                                         "RoundedBoxGeometry 0.042×2.09×0.892 (9.32 1.05 3.85)"
+                                                     ],
+                                                     [
+                                                         "ce114cf9e3684c50",
+                                                         "BoxGeometry 0.022×0.022×0.13 (9.27 1 4.16)"
+                                                     ],
+                                                     [
+                                                         "33794c6db45c4c27",
+                                                         "CylinderGeometry 0.056×0.012×0.056 (9.27 1 4.22)"
+                                                     ],
+                                                     [
+                                                         "d1e4455b82632d61",
+                                                         "CylinderGeometry 0.044×0.014×0.044 (9.29 1.25 4.2)"
+                                                     ],
+                                                     [
+                                                         "6f2766bf88516d77",
+                                                         "CylinderGeometry 0.044×0.014×0.044 (9.29 1.42 4.2)"
+                                                     ],
+                                                     [
+                                                         "1afb55d78dc0814e",
+                                                         "CylinderGeometry 0.024×0.014×0.024 (9.29 1.56 4.18)"
+                                                     ],
+                                                     [
+                                                         "8bcd249a6ca79137",
+                                                         "RoundedBoxGeometry 0.2×2.5×0.1 (9.4 1.25 4.35)"
+                                                     ],
+                                                     [
+                                                         "af62bfe465015d2f",
+                                                         "RoundedBoxGeometry 0.1×2.5×3.4 (5.25 1.25 1.7)"
+                                                     ],
+                                                     [
+                                                         "f78e394b3d49a22a",
+                                                         "RoundedBoxGeometry 0.1×0.4×0.9 (5.25 2.3 3.85)"
+                                                     ],
+                                                     [
+                                                         "aa6c474254ec80c8",
+                                                         "BoxGeometry 0.018×2.165×0.065 (5.19 1.08 3.37)"
+                                                     ],
+                                                     [
+                                                         "3b6be6193d71cd44",
+                                                         "BoxGeometry 0.018×2.165×0.065 (5.19 1.08 4.33)"
+                                                     ],
+                                                     [
+                                                         "1e121cd91dbe963e",
+                                                         "BoxGeometry 0.018×0.065×1.03 (5.19 2.13 3.85)"
+                                                     ],
+                                                     [
+                                                         "155f0b6477d7cb84",
+                                                         "BoxGeometry 0.018×2.165×0.065 (5.31 1.08 3.37)"
+                                                     ],
+                                                     [
+                                                         "d9c7c54cf4d71862",
+                                                         "BoxGeometry 0.018×2.165×0.065 (5.31 1.08 4.33)"
+                                                     ],
+                                                     [
+                                                         "ff1e97fdcbc8d896",
+                                                         "BoxGeometry 0.018×0.065×1.03 (5.31 2.13 3.85)"
+                                                     ],
+                                                     [
+                                                         "b5ca05702b18d64f",
+                                                         "RoundedBoxGeometry 0.1×2.5×0.1 (5.25 1.25 4.35)"
+                                                     ],
+                                                     [
+                                                         "099fbb0e891a5651",
+                                                         "RoundedBoxGeometry 0.15×2.5×0.1 (5.38 1.25 3.25)"
+                                                     ],
+                                                     [
+                                                         "d2a685a16293c2f5",
+                                                         "RoundedBoxGeometry 0.8×0.45×0.1 (5.85 2.28 3.25)"
+                                                     ],
+                                                     [
+                                                         "e1be80c641c4f508",
+                                                         "BoxGeometry 0.065×2.115×0.018 (5.42 1.06 3.19)"
+                                                     ],
+                                                     [
+                                                         "d2e52be1245cb096",
+                                                         "BoxGeometry 0.065×2.115×0.018 (6.28 1.06 3.19)"
+                                                     ],
+                                                     [
+                                                         "4c848f62854d8533",
+                                                         "BoxGeometry 0.93×0.065×0.018 (5.85 2.08 3.19)"
+                                                     ],
+                                                     [
+                                                         "1a306a5356fd1d9c",
+                                                         "BoxGeometry 0.065×2.115×0.018 (5.42 1.06 3.31)"
+                                                     ],
+                                                     [
+                                                         "9763777e0edaff41",
+                                                         "BoxGeometry 0.065×2.115×0.018 (6.28 1.06 3.31)"
+                                                     ],
+                                                     [
+                                                         "0f4bfb48a4c3db82",
+                                                         "BoxGeometry 0.93×0.065×0.018 (5.85 2.08 3.31)"
+                                                     ],
+                                                     [
+                                                         "237d0584f6ad530f",
+                                                         "RoundedBoxGeometry 0.792×2.04×0.042 (5.85 1.02 3.22)"
+                                                     ],
+                                                     [
+                                                         "be2b2ff94f36cd30",
+                                                         "BoxGeometry 0.13×0.022×0.022 (6.11 1 3.17)"
+                                                     ],
+                                                     [
+                                                         "d07c8d84542c719e",
+                                                         "CylinderGeometry 0.056×0.012×0.056 (6.17 1 3.17)"
+                                                     ],
+                                                     [
+                                                         "5767afe024301a04",
+                                                         "BoxGeometry 0.13×0.022×0.022 (6.11 1 3.27)"
+                                                     ],
+                                                     [
+                                                         "91727822de210bb4",
+                                                         "CylinderGeometry 0.056×0.012×0.056 (6.17 1 3.27)"
+                                                     ],
+                                                     [
+                                                         "162e00c49f39cc31",
+                                                         "RoundedBoxGeometry 3.05×2.5×0.1 (7.78 1.25 3.25)"
+                                                     ],
+                                                     [
+                                                         "75e4c40b8897c1e5",
+                                                         "RoundedBoxGeometry 0.1×2.5×2.3 (8.05 1.25 1.15)"
+                                                     ],
+                                                     [
+                                                         "1dead959cef0a9d8",
+                                                         "RoundedBoxGeometry 0.1×0.45×0.7 (8.05 2.28 2.65)"
+                                                     ],
+                                                     [
+                                                         "5e9e0807e3a44277",
+                                                         "BoxGeometry 0.018×2.115×0.065 (7.99 1.06 2.27)"
+                                                     ],
+                                                     [
+                                                         "b939e34934fa940e",
+                                                         "BoxGeometry 0.018×2.115×0.065 (7.99 1.06 3.03)"
+                                                     ],
+                                                     [
+                                                         "7984fb7283ca683c",
+                                                         "BoxGeometry 0.018×0.065×0.83 (7.99 2.08 2.65)"
+                                                     ],
+                                                     [
+                                                         "578cc9bdcdcde42e",
+                                                         "BoxGeometry 0.018×2.115×0.065 (8.11 1.06 2.27)"
+                                                     ],
+                                                     [
+                                                         "1aa9f5eabe9625b4",
+                                                         "BoxGeometry 0.018×2.115×0.065 (8.11 1.06 3.03)"
+                                                     ],
+                                                     [
+                                                         "75de283999d09f9e",
+                                                         "BoxGeometry 0.018×0.065×0.83 (8.11 2.08 2.65)"
+                                                     ],
+                                                     [
+                                                         "7b48e7c95072643d",
+                                                         "RoundedBoxGeometry 0.042×2.04×0.692 (8.08 1.02 2.65)"
+                                                     ],
+                                                     [
+                                                         "c0268519ab6d9546",
+                                                         "BoxGeometry 0.022×0.022×0.13 (8.13 1 2.44)"
+                                                     ],
+                                                     [
+                                                         "b40ffadd1f6109a1",
+                                                         "CylinderGeometry 0.056×0.012×0.056 (8.13 1 2.38)"
+                                                     ],
+                                                     [
+                                                         "deb0033c6ca02d0e",
+                                                         "BoxGeometry 0.022×0.022×0.13 (8.03 1 2.44)"
+                                                     ],
+                                                     [
+                                                         "6967c8103e6416df",
+                                                         "CylinderGeometry 0.056×0.012×0.056 (8.03 1 2.38)"
+                                                     ],
+                                                     [
+                                                         "d27deefd6b37d957",
+                                                         "RoundedBoxGeometry 0.1×2.5×0.2 (8.05 1.25 3.1)"
+                                                     ],
+                                                     [
+                                                         "e96706e5939f44aa",
+                                                         "RoundedBoxGeometry 0.6×2.2×0.6 (0.3 1.1 0.3)"
+                                                     ],
+                                                     [
+                                                         "15d1d299f0a6aad6",
+                                                         "BoxGeometry 0.58×0.01×0.006 (0.3 1.4 0.6)"
+                                                     ],
+                                                     [
+                                                         "141af918b46a9b95",
+                                                         "BoxGeometry 0.015×0.3×0.015 (0.55 1.15 0.61)"
+                                                     ],
+                                                     [
+                                                         "96792401fb90d5da",
+                                                         "RoundedBoxGeometry 3.3×0.1×0.52 (2.25 0.05 0.26)"
+                                                     ],
+                                                     [
+                                                         "e7ea927010c7c2f0",
+                                                         "RoundedBoxGeometry 3.3×0.76×0.58 (2.25 0.48 0.29)"
+                                                     ],
+                                                     [
+                                                         "f070b42f0e2e4049",
+                                                         "RoundedBoxGeometry 0.544×0.73×0.02 (0.88 0.48 0.59)"
+                                                     ],
+                                                     [
+                                                         "63047531c8a7afae",
+                                                         "BoxGeometry 0.14×0.012×0.014 (0.88 0.81 0.61)"
+                                                     ],
+                                                     [
+                                                         "94feccfe41f774cd",
+                                                         "RoundedBoxGeometry 0.544×0.73×0.02 (1.42 0.48 0.59)"
+                                                     ],
+                                                     [
+                                                         "e049c6a24101edf2",
+                                                         "BoxGeometry 0.14×0.012×0.014 (1.42 0.81 0.61)"
+                                                     ],
+                                                     [
+                                                         "7381fb16c09d764f",
+                                                         "RoundedBoxGeometry 0.544×0.73×0.02 (1.97 0.48 0.59)"
+                                                     ],
+                                                     [
+                                                         "7699a15f96e7b1f8",
+                                                         "BoxGeometry 0.14×0.012×0.014 (1.97 0.81 0.61)"
+                                                     ],
+                                                     [
+                                                         "328b3cc31f18753b",
+                                                         "RoundedBoxGeometry 0.544×0.73×0.02 (2.53 0.48 0.59)"
+                                                     ],
+                                                     [
+                                                         "2f78e7168f5c3020",
+                                                         "BoxGeometry 0.14×0.012×0.014 (2.53 0.81 0.61)"
+                                                     ],
+                                                     [
+                                                         "d391c314494d6c91",
+                                                         "RoundedBoxGeometry 0.544×0.73×0.02 (3.08 0.48 0.59)"
+                                                     ],
+                                                     [
+                                                         "2a9bd58fa86c1670",
+                                                         "BoxGeometry 0.14×0.012×0.014 (3.08 0.81 0.61)"
+                                                     ],
+                                                     [
+                                                         "acb3735854c1c249",
+                                                         "RoundedBoxGeometry 0.544×0.73×0.02 (3.62 0.48 0.59)"
+                                                     ],
+                                                     [
+                                                         "a2700d956cd873fc",
+                                                         "BoxGeometry 0.14×0.012×0.014 (3.62 0.81 0.61)"
+                                                     ],
+                                                     [
+                                                         "cba506206c376d55",
+                                                         "RoundedBoxGeometry 3.3×0.04×0.64 (2.25 0.88 0.32)"
+                                                     ],
+                                                     [
+                                                         "b812089485371df2",
+                                                         "BoxGeometry 3.3×0.65×0.008 (2.25 1.23 0)"
+                                                     ],
+                                                     [
+                                                         "89dd4d2e17a9c71f",
+                                                         "BoxGeometry 0.5×0.002×0.4 (1.5 0.9 0.3)"
+                                                     ],
+                                                     [
+                                                         "b36e9f9dab15d455",
+                                                         "CylinderGeometry 0.032×0.32×0.032 (1.5 1.06 0.08)"
+                                                     ],
+                                                     [
+                                                         "cc9b6f9b186bed7a",
+                                                         "TorusGeometry 0.184×0.092×0.024 (1.5 1.22 0.16)"
+                                                     ],
+                                                     [
+                                                         "3cf302271f66668e",
+                                                         "BoxGeometry 0.6×0.006×0.47 (2.7 0.9 0.32)"
+                                                     ],
+                                                     [
+                                                         "f28c8005811eddf1",
+                                                         "TorusGeometry 0.158×0.158×0.007 (2.55 0.91 0.21)"
+                                                     ],
+                                                     [
+                                                         "d01451d8e92c7ad4",
+                                                         "TorusGeometry 0.158×0.158×0.007 (2.85 0.91 0.21)"
+                                                     ],
+                                                     [
+                                                         "e89a63da04b3f319",
+                                                         "TorusGeometry 0.158×0.158×0.007 (2.55 0.91 0.42)"
+                                                     ],
+                                                     [
+                                                         "5e52080fc0196645",
+                                                         "TorusGeometry 0.158×0.158×0.007 (2.85 0.91 0.42)"
+                                                     ],
+                                                     [
+                                                         "0ca9d4709e324851",
+                                                         "RoundedBoxGeometry 0.8×0.8×0.35 (1 1.85 0.18)"
+                                                     ],
+                                                     [
+                                                         "ea995694b6d96b6c",
+                                                         "BoxGeometry 0.008×0.78×0.004 (1 1.85 0.35)"
+                                                     ],
+                                                     [
+                                                         "0cfa9739013f965d",
+                                                         "RoundedBoxGeometry 2.2×0.03×0.25 (2.6 1.57 0.13)"
+                                                     ],
+                                                     [
+                                                         "5d627ba9e4af8fb1",
+                                                         "BoxGeometry 2.1×0.012×0.03 (2.6 1.54 0.19)"
+                                                     ],
+                                                     [
+                                                         "e22011811e8a7e49",
+                                                         "CylinderGeometry 0.108×0.17×0.11 (2.25 1.67 0.12)"
+                                                     ],
+                                                     [
+                                                         "435d46fc4e536481",
+                                                         "CylinderGeometry 0.112×0.02×0.114 (2.25 1.76 0.12)"
+                                                     ],
+                                                     [
+                                                         "cc094b1d6153b9eb",
+                                                         "CylinderGeometry 0.108×0.2×0.11 (2.42 1.68 0.12)"
+                                                     ],
+                                                     [
+                                                         "07fde25cbf3a35de",
+                                                         "CylinderGeometry 0.112×0.02×0.114 (2.42 1.79 0.12)"
+                                                     ],
+                                                     [
+                                                         "2870e7e1b517dec9",
+                                                         "CylinderGeometry 0.108×0.15×0.11 (2.6 1.66 0.12)"
+                                                     ],
+                                                     [
+                                                         "17741e4595b71af4",
+                                                         "CylinderGeometry 0.112×0.02×0.114 (2.6 1.74 0.12)"
+                                                     ],
+                                                     [
+                                                         "1ddc08cdcfb6b0ce",
+                                                         "CylinderGeometry 0.108×0.19×0.11 (2.78 1.68 0.12)"
+                                                     ],
+                                                     [
+                                                         "ea66f021818afb72",
+                                                         "CylinderGeometry 0.112×0.02×0.114 (2.78 1.78 0.12)"
+                                                     ],
+                                                     [
+                                                         "490c8f157688a473",
+                                                         "CylinderGeometry 0.108×0.16×0.11 (2.97 1.66 0.12)"
+                                                     ],
+                                                     [
+                                                         "fbfa66a09fc8f1c2",
+                                                         "CylinderGeometry 0.112×0.02×0.114 (2.97 1.75 0.12)"
+                                                     ],
+                                                     [
+                                                         "891a3757044fc9cd",
+                                                         "CylinderGeometry 0.108×0.21×0.11 (3.18 1.69 0.12)"
+                                                     ],
+                                                     [
+                                                         "4de68e571b06108b",
+                                                         "CylinderGeometry 0.112×0.02×0.114 (3.18 1.8 0.12)"
+                                                     ],
+                                                     [
+                                                         "bdbea27ec06029c8",
+                                                         "CylinderGeometry 0.108×0.14×0.11 (3.38 1.65 0.12)"
+                                                     ],
+                                                     [
+                                                         "bfc89259bee697ec",
+                                                         "CylinderGeometry 0.112×0.02×0.114 (3.38 1.73 0.12)"
+                                                     ],
+                                                     [
+                                                         "b4b85eeaa81f7f6a",
+                                                         "CylinderGeometry 0.09×0.095×0.09 (3.4 0.95 0.35)"
+                                                     ],
+                                                     [
+                                                         "d953ab7022e78a7d",
+                                                         "CylinderGeometry 0.08×0.006×0.08 (3.4 0.9 0.35)"
+                                                     ],
+                                                     [
+                                                         "457a598d587294d0",
+                                                         "CylinderGeometry 0.084×0.004×0.084 (3.4 0.98 0.35)"
+                                                     ],
+                                                     [
+                                                         "7daaf3b8f9c0a198",
+                                                         "TorusGeometry 0.066×0.066×0.014 (3.46 0.95 0.35)"
+                                                     ],
+                                                     [
+                                                         "03dbef121fdcd5ea",
+                                                         "BoxGeometry 0.22×0.002×0.16 (3.13 0.9 0.34)"
+                                                     ],
+                                                     [
+                                                         "2bb7a857d710f6fa",
+                                                         "BoxGeometry 0.16×0.21×0.02 (3.76 1 0.14)"
+                                                     ],
+                                                     [
+                                                         "ee704a08d364a1fe",
+                                                         "BoxGeometry 0.12×0.16×0.004 (3.76 1.01 0.15)"
+                                                     ],
+                                                     [
+                                                         "24ad084954d56434",
+                                                         "CylinderGeometry 0.14×0.14×0.14 (0.85 0.97 0.3)"
+                                                     ],
+                                                     [
+                                                         "18a62fffb1e9d8d9",
+                                                         "SphereGeometry 0.121×0.134×0.124 (0.77 1.24 0.3)"
+                                                     ],
+                                                     [
+                                                         "68c4ffae660c19cb",
+                                                         "SphereGeometry 0.147×0.163×0.151 (0.77 1.14 0.37)"
+                                                     ],
+                                                     [
+                                                         "cdf91a26957c3275",
+                                                         "SphereGeometry 0.121×0.134×0.124 (0.77 1.13 0.23)"
+                                                     ],
+                                                     [
+                                                         "0f99455b11e2e039",
+                                                         "SphereGeometry 0.095×0.105×0.097 (0.81 1.15 0.24)"
+                                                     ],
+                                                     [
+                                                         "3c5922a742a0a539",
+                                                         "SphereGeometry 0.149×0.165×0.153 (0.85 1.2 0.32)"
+                                                     ],
+                                                     [
+                                                         "87cc2bc8ed0083af",
+                                                         "SphereGeometry 0.11×0.122×0.113 (0.89 1.19 0.32)"
+                                                     ],
+                                                     [
+                                                         "ea8ba74bd4bcd153",
+                                                         "SphereGeometry 0.113×0.124×0.115 (0.86 1.1 0.37)"
+                                                     ],
+                                                     [
+                                                         "7221afb3900a6de3",
+                                                         "SphereGeometry 0.149×0.165×0.153 (0.82 1.18 0.26)"
+                                                     ],
+                                                     [
+                                                         "7924bb86f94283d7",
+                                                         "SphereGeometry 0.119×0.131×0.122 (0.86 1.16 0.34)"
+                                                     ],
+                                                     [
+                                                         "a2291e28eecdfb30",
+                                                         "CylinderGeometry 0.108×0.17×0.11 (1.07 0.99 0.3)"
+                                                     ],
+                                                     [
+                                                         "ccec37624b5b86c1",
+                                                         "CylinderGeometry 0.9×0.035×0.9 (1.4 0.73 2.6)"
+                                                     ],
+                                                     [
+                                                         "702b55fd296c783d",
+                                                         "CylinderGeometry 0.09×0.7×0.09 (1.4 0.37 2.6)"
+                                                     ],
+                                                     [
+                                                         "44e09ff9c4489838",
+                                                         "CylinderGeometry 0.52×0.03×0.52 (1.4 0.02 2.6)"
+                                                     ],
+                                                     [
+                                                         "229f0f5911b9af36",
+                                                         "RoundedBoxGeometry 0.44×0.04×0.44 (1.4 0.45 3.24)"
+                                                     ],
+                                                     [
+                                                         "b4758f07493e3fc7",
+                                                         "CylinderGeometry 0.028×0.45×0.028 (1.21 0.23 3.05)"
+                                                     ],
+                                                     [
+                                                         "f873ffdd830dc186",
+                                                         "CylinderGeometry 0.028×0.45×0.028 (1.59 0.23 3.05)"
+                                                     ],
+                                                     [
+                                                         "68e8809512490a02",
+                                                         "CylinderGeometry 0.028×0.45×0.028 (1.21 0.23 3.43)"
+                                                     ],
+                                                     [
+                                                         "b8c46db25cbc0c66",
+                                                         "CylinderGeometry 0.028×0.45×0.028 (1.59 0.23 3.43)"
+                                                     ],
+                                                     [
+                                                         "3290b68c2e779813",
+                                                         "RoundedBoxGeometry 0.44×0.2×0.03 (1.4 0.8 3.44)"
+                                                     ],
+                                                     [
+                                                         "c8edff9c64343a77",
+                                                         "CylinderGeometry 0.028×0.38×0.028 (1.21 0.66 3.44)"
+                                                     ],
+                                                     [
+                                                         "ed86696986b39441",
+                                                         "CylinderGeometry 0.028×0.38×0.028 (1.59 0.66 3.44)"
+                                                     ],
+                                                     [
+                                                         "487daed367f90551",
+                                                         "RoundedBoxGeometry 0.44×0.04×0.44 (2.14 0.45 2.6)"
+                                                     ],
+                                                     [
+                                                         "299962a218214328",
+                                                         "CylinderGeometry 0.028×0.45×0.028 (1.95 0.23 2.41)"
+                                                     ],
+                                                     [
+                                                         "ad17aedcda3e0315",
+                                                         "CylinderGeometry 0.028×0.45×0.028 (2.33 0.23 2.41)"
+                                                     ],
+                                                     [
+                                                         "93d09f1771f8b724",
+                                                         "CylinderGeometry 0.028×0.45×0.028 (1.95 0.23 2.79)"
+                                                     ],
+                                                     [
+                                                         "56d6e7c8248f5eca",
+                                                         "CylinderGeometry 0.028×0.45×0.028 (2.33 0.23 2.79)"
+                                                     ],
+                                                     [
+                                                         "9c04fa8877c26df6",
+                                                         "RoundedBoxGeometry 0.03×0.2×0.44 (2.34 0.8 2.6)"
+                                                     ],
+                                                     [
+                                                         "01bacebd11b261aa",
+                                                         "CylinderGeometry 0.028×0.38×0.028 (2.34 0.66 2.41)"
+                                                     ],
+                                                     [
+                                                         "68553ea16fe978a9",
+                                                         "CylinderGeometry 0.028×0.38×0.028 (2.34 0.66 2.79)"
+                                                     ],
+                                                     [
+                                                         "08d7d1695d0237cf",
+                                                         "CylinderGeometry 0.007×0.45×0.008 (1.4 2.28 2.6)"
+                                                     ],
+                                                     [
+                                                         "861201510a146b3e",
+                                                         "CylinderGeometry 0.4×0.18×0.4 (1.4 2.01 2.6)"
+                                                     ],
+                                                     [
+                                                         "68179778eff09c31",
+                                                         "PointLight (1.4 1.95 2.6)"
+                                                     ],
+                                                     [
+                                                         "4436704a18e9a0d7",
+                                                         "SphereGeometry 0.07×0.07×0.067 (1.4 1.95 2.6)"
+                                                     ],
+                                                     [
+                                                         "89a3867c4d4ac9da",
+                                                         "PointLight (2.6 2.2 1.9)"
+                                                     ],
+                                                     [
+                                                         "daa74f75ff9c1653",
+                                                         "PointLight (6.6 2.2 1.5)"
+                                                     ],
+                                                     [
+                                                         "3e10df2193ed1470",
+                                                         "SpotLight (2.6 1.5 0.18)"
+                                                     ],
+                                                     [
+                                                         "2302b66f6bb65ea1",
+                                                         "RoundedBoxGeometry 2×0.34×0.85 (3.6 0.25 3.98)"
+                                                     ],
+                                                     [
+                                                         "ac8d3859ed0aaf05",
+                                                         "RoundedBoxGeometry 2×0.4×0.22 (3.6 0.62 4.29)"
+                                                     ],
+                                                     [
+                                                         "d1b509effdbd7a3e",
+                                                         "RoundedBoxGeometry 0.16×0.54×0.85 (2.68 0.35 3.98)"
+                                                     ],
+                                                     [
+                                                         "20057a528cadd1fb",
+                                                         "RoundedBoxGeometry 0.16×0.54×0.85 (4.52 0.35 3.98)"
+                                                     ],
+                                                     [
+                                                         "ca18101c20ce6ed7",
+                                                         "RoundedBoxGeometry 0.825×0.13×0.61 (3.18 0.49 3.88)"
+                                                     ],
+                                                     [
+                                                         "e5e6afe7ad6c02c3",
+                                                         "RoundedBoxGeometry 0.825×0.13×0.61 (4.02 0.49 3.88)"
+                                                     ],
+                                                     [
+                                                         "970e419748260e0e",
+                                                         "BoxGeometry 2.2×0.012×1.2 (3.6 0.01 2.8)"
+                                                     ],
+                                                     [
+                                                         "36e3fb342639b5b3",
+                                                         "RoundedBoxGeometry 1×0.04×0.5 (3.6 0.38 2.8)"
+                                                     ],
+                                                     [
+                                                         "f3e346f5850b4eb5",
+                                                         "CylinderGeometry 0.036×0.36×0.036 (3.15 0.18 2.6)"
+                                                     ],
+                                                     [
+                                                         "a72727eef7b2e37f",
+                                                         "CylinderGeometry 0.036×0.36×0.036 (4.05 0.18 2.6)"
+                                                     ],
+                                                     [
+                                                         "38450e0437f00138",
+                                                         "CylinderGeometry 0.036×0.36×0.036 (3.15 0.18 3)"
+                                                     ],
+                                                     [
+                                                         "b504cb98900e3fdd",
+                                                         "CylinderGeometry 0.036×0.36×0.036 (4.05 0.18 3)"
+                                                     ],
+                                                     [
+                                                         "1232464b940b6291",
+                                                         "CylinderGeometry 0.3×0.025×0.3 (4.9 0.01 4.1)"
+                                                     ],
+                                                     [
+                                                         "e5c08077faee4996",
+                                                         "CylinderGeometry 0.024×1.45×0.024 (4.9 0.74 4.1)"
+                                                     ],
+                                                     [
+                                                         "e7cde12ef5ce00f2",
+                                                         "CylinderGeometry 0.4×0.26×0.4 (4.9 1.62 4.1)"
+                                                     ],
+                                                     [
+                                                         "d1957281598cb811",
+                                                         "PointLight (4.9 1.6 4.1)"
+                                                     ],
+                                                     [
+                                                         "0effc2362fe1f198",
+                                                         "SphereGeometry 0.06×0.06×0.057 (4.9 1.6 4.1)"
+                                                     ],
+                                                     [
+                                                         "a37b88033c0dbe30",
+                                                         "CylinderGeometry 0.7×0.03×0.35 (8.25 0.79 4.4)"
+                                                     ],
+                                                     [
+                                                         "91ad1d2cf1e51a9c",
+                                                         "CylinderGeometry 0.028×0.77×0.028 (8.25 0.39 4.12)"
+                                                     ],
+                                                     [
+                                                         "636128121db0765e",
+                                                         "CylinderGeometry 0.028×0.77×0.028 (7.99 0.39 4.35)"
+                                                     ],
+                                                     [
+                                                         "8f90b1a91e8d2b20",
+                                                         "CylinderGeometry 0.028×0.77×0.028 (8.51 0.39 4.35)"
+                                                     ],
+                                                     [
+                                                         "7f56d26e66043c99",
+                                                         "SphereGeometry 0.2×0.1×0.2 (8.25 0.85 4.26)"
+                                                     ],
+                                                     [
+                                                         "3869c9a3d7fd0890",
+                                                         "TorusGeometry 0.038×0.038×0.005 (8.25 0.81 4.26)"
+                                                     ],
+                                                     [
+                                                         "70dfda112abddb12",
+                                                         "BoxGeometry 0.05×0.003×0.016 (8.28 0.81 4.27)"
+                                                     ],
+                                                     [
+                                                         "28d5a59ce35fbec6",
+                                                         "BoxGeometry 0.045×0.003×0.014 (8.28 0.81 4.24)"
+                                                     ],
+                                                     [
+                                                         "ebf5adae47aa0448",
+                                                         "BoxGeometry 0.75×0.012×0.8 (8.88 0.01 3.85)"
+                                                     ],
+                                                     [
+                                                         "8e47c53c3488087e",
+                                                         "RoundedBoxGeometry 0.25×0.15×0.06 (9.13 1.68 4.37)"
+                                                     ],
+                                                     [
+                                                         "3c37801a2f695741",
+                                                         "CylinderGeometry 0.014×0.06×0.016 (9.05 1.68 4.32)"
+                                                     ],
+                                                     [
+                                                         "7a5c1fcd0d16d974",
+                                                         "CylinderGeometry 0.014×0.06×0.016 (9.13 1.68 4.32)"
+                                                     ],
+                                                     [
+                                                         "90c057d594f261b3",
+                                                         "CylinderGeometry 0.014×0.06×0.016 (9.2 1.68 4.32)"
+                                                     ],
+                                                     [
+                                                         "4ecfab9982e7a834",
+                                                         "CylinderGeometry 0.34×0.045×0.34 (7.3 2.48 3.85)"
+                                                     ],
+                                                     [
+                                                         "a7d85f1e5f86262f",
+                                                         "SpotLight (7.3 2.44 3.85)"
+                                                     ],
+                                                     [
+                                                         "bd86103a454176e5",
+                                                         "PointLight (8.5 2.05 3.85)"
+                                                     ],
+                                                     [
+                                                         "7e2e6c964f2b3171",
+                                                         "PointLight (7.3 2.38 3.85)"
+                                                     ],
+                                                     [
+                                                         "9ffac20a221f69f6",
+                                                         "RoundedBoxGeometry 2.3×0.05×3.3 (10.65 -0.02 3.85)"
+                                                     ],
+                                                     [
+                                                         "daf806fdb9c1bb56",
+                                                         "RoundedBoxGeometry 0.2×2.6×3.3 (11.7 1.3 3.85)"
+                                                     ],
+                                                     [
+                                                         "c462a12b7e0a872b",
+                                                         "RoundedBoxGeometry 2.3×2.6×0.2 (10.65 1.3 2.3)"
+                                                     ],
+                                                     [
+                                                         "09a504e4bf416dd7",
+                                                         "RoundedBoxGeometry 2.3×2.6×0.2 (10.65 1.3 5.4)"
+                                                     ],
+                                                     [
+                                                         "8e112a908b744229",
+                                                         "RoundedBoxGeometry 2.3×0.1×3.3 (10.65 2.55 3.85)"
+                                                     ],
+                                                     [
+                                                         "5ab98e965a9f4636",
+                                                         "SpotLight (10.2 2.2 3.85)"
+                                                     ],
+                                                     [
+                                                         "d87b0cac704f1cd9",
+                                                         "CylinderGeometry 2.841×1.99×2.841 (10.2 2.2 3.85)"
+                                                     ],
+                                                     [
+                                                         "ce95d9040d767283",
+                                                         "BoxGeometry 0.05×0.001×0.82 (9.28 0 3.85)"
+                                                     ],
+                                                     [
+                                                         "7eaeb9dd2cbb7695",
+                                                         "RoundedBoxGeometry 0.08×1.05×1.5 (5.34 0.53 1.3)"
+                                                     ],
+                                                     [
+                                                         "e36e60d309d60f8e",
+                                                         "RoundedBoxGeometry 1.92×0.24×1.4 (6.34 0.18 1.3)"
+                                                     ],
+                                                     [
+                                                         "93be6e8c8201183b",
+                                                         "RoundedBoxGeometry 1.88×0.18×1.36 (6.34 0.39 1.3)"
+                                                     ],
+                                                     [
+                                                         "d42586177d1db755",
+                                                         "RoundedBoxGeometry 1.395×0.12×1.44 (6.62 0.5 1.3)"
+                                                     ],
+                                                     [
+                                                         "9bae9ac3b790417c",
+                                                         "RoundedBoxGeometry 0.4×0.13×0.59 (5.62 0.53 0.98)"
+                                                     ],
+                                                     [
+                                                         "b53f2d01bd67a5bb",
+                                                         "RoundedBoxGeometry 0.4×0.13×0.59 (5.62 0.53 1.63)"
+                                                     ],
+                                                     [
+                                                         "b7314a7bda61bd3e",
+                                                         "RoundedBoxGeometry 0.45×0.5×0.4 (5.53 0.25 0.3)"
+                                                     ],
+                                                     [
+                                                         "8de272eff4e8de0d",
+                                                         "BoxGeometry 0.004×0.01×0.32 (5.75 0.31 0.3)"
+                                                     ],
+                                                     [
+                                                         "04939aec365ead61",
+                                                         "CylinderGeometry 0.12×0.03×0.12 (5.49 0.52 0.26)"
+                                                     ],
+                                                     [
+                                                         "7752584aad6657e9",
+                                                         "CylinderGeometry 0.014×0.2×0.016 (5.49 0.63 0.26)"
+                                                     ],
+                                                     [
+                                                         "4e7268e8840933a6",
+                                                         "CylinderGeometry 0.22×0.14×0.22 (5.49 0.78 0.26)"
+                                                     ],
+                                                     [
+                                                         "fccf089d65ad379b",
+                                                         "PointLight (5.52 0.8 0.3)"
+                                                     ],
+                                                     [
+                                                         "2d52c87c5765675b",
+                                                         "SphereGeometry 0.05×0.05×0.048 (5.52 0.8 0.3)"
+                                                     ],
+                                                     [
+                                                         "931da6dd603f9eb4",
+                                                         "RoundedBoxGeometry 0.06×0.055×0.13 (5.66 0.53 0.4)"
+                                                     ],
+                                                     [
+                                                         "13304b6c530b5862",
+                                                         "PlaneGeometry 0.11×0.04×0 (5.69 0.53 0.4)"
+                                                     ],
+                                                     [
+                                                         "12735ec185ab3ea0",
+                                                         "RoundedBoxGeometry 0.65×2×1.3 (7.68 1 0.8)"
+                                                     ],
+                                                     [
+                                                         "8fca5e04316415f7",
+                                                         "BoxGeometry 0.004×1.94×0.008 (7.35 1 0.8)"
+                                                     ],
+                                                     [
+                                                         "8a1f3cb18c5742ba",
+                                                         "BoxGeometry 0.016×0.2×0.012 (7.34 1.05 0.75)"
+                                                     ],
+                                                     [
+                                                         "83f1070f455d14ff",
+                                                         "BoxGeometry 0.016×0.2×0.012 (7.34 1.05 0.85)"
+                                                     ],
+                                                     [
+                                                         "72bdce42bb3834e9",
+                                                         "BoxGeometry 1×0.01×0.7 (6.7 0.01 2.4)"
+                                                     ],
+                                                     [
+                                                         "273e7bc95599c667",
+                                                         "BoxGeometry 0.35×0.45×0.025 (6.3 1.5 4.39)"
+                                                     ],
+                                                     [
+                                                         "631354ff1bdb7d26",
+                                                         "BoxGeometry 0.31×0.41×0.004 (6.3 1.5 4.37)"
+                                                     ],
+                                                     [
+                                                         "8e63ca705d49ebbf",
+                                                         "BoxGeometry 0.25×0.35×0.004 (6.3 1.5 4.37)"
+                                                     ],
+                                                     [
+                                                         "6ca6bca9d121c5f5",
+                                                         "BoxGeometry 0.3×0.4×0.025 (7 1.5 4.39)"
+                                                     ],
+                                                     [
+                                                         "a2cf5395659b72c3",
+                                                         "BoxGeometry 0.26×0.36×0.004 (7 1.5 4.37)"
+                                                     ],
+                                                     [
+                                                         "f275b475b53ebffe",
+                                                         "BoxGeometry 0.2×0.3×0.004 (7 1.5 4.37)"
+                                                     ],
+                                                     [
+                                                         "bc7977357128991f",
+                                                         "BoxGeometry 0.4×0.5×0.025 (7.6 1.5 3.31)"
+                                                     ],
+                                                     [
+                                                         "71175b56e17c79e7",
+                                                         "BoxGeometry 0.36×0.46×0.004 (7.6 1.5 3.33)"
+                                                     ],
+                                                     [
+                                                         "b4a57a90a2b84346",
+                                                         "BoxGeometry 0.3×0.4×0.004 (7.6 1.5 3.33)"
+                                                     ],
+                                                     [
+                                                         "613c03e27a1a75fc",
+                                                         "BoxGeometry 0.4×0.3×0.025 (5.31 1.45 1)"
+                                                     ],
+                                                     [
+                                                         "704a127650ec3fcb",
+                                                         "BoxGeometry 0.36×0.26×0.004 (5.33 1.45 1)"
+                                                     ],
+                                                     [
+                                                         "48f1fc47c97135ca",
+                                                         "BoxGeometry 0.3×0.2×0.004 (5.33 1.45 1)"
+                                                     ],
+                                                     [
+                                                         "805d35dce87916c3",
+                                                         "BoxGeometry 0.3×0.4×0.025 (5.31 1.45 1.55)"
+                                                     ],
+                                                     [
+                                                         "e4eb5ef2b4c84a05",
+                                                         "BoxGeometry 0.26×0.36×0.004 (5.33 1.45 1.55)"
+                                                     ],
+                                                     [
+                                                         "07800660b3ab65b4",
+                                                         "BoxGeometry 0.2×0.3×0.004 (5.33 1.45 1.55)"
+                                                     ],
+                                                     [
+                                                         "95e1093b40d7fd71",
+                                                         "PlaneGeometry 5.2×0.256×0 (2.6 0.13 0)"
+                                                     ],
+                                                     [
+                                                         "75e55ef888c47222",
+                                                         "PlaneGeometry 5.2×0.32×0 (2.6 0 0.16)"
+                                                     ],
+                                                     [
+                                                         "07834a8823ddbd44",
+                                                         "RoundedBoxGeometry 5.2×0.075×0.013 (2.6 0.04 0.01)"
+                                                     ],
+                                                     [
+                                                         "c5ccc2fc92844124",
+                                                         "PlaneGeometry 5.2×0.256×0 (2.6 2.37 0)"
+                                                     ],
+                                                     [
+                                                         "90e36b82217d2b4d",
+                                                         "PlaneGeometry 5.2×0.32×0 (2.6 2.5 0.16)"
+                                                     ],
+                                                     [
+                                                         "2b14fcfc98306738",
+                                                         "PlaneGeometry 5.2×0.256×0 (2.6 0.13 4.4)"
+                                                     ],
+                                                     [
+                                                         "0136b473a135875d",
+                                                         "PlaneGeometry 5.2×0.32×0 (2.6 0 4.24)"
+                                                     ],
+                                                     [
+                                                         "e8f407fae2a5e1fc",
+                                                         "RoundedBoxGeometry 5.2×0.075×0.013 (2.6 0.04 4.39)"
+                                                     ],
+                                                     [
+                                                         "ec0ffd37ba897770",
+                                                         "PlaneGeometry 5.2×0.256×0 (2.6 2.37 4.4)"
+                                                     ],
+                                                     [
+                                                         "bbfff68fd2b9fb86",
+                                                         "PlaneGeometry 5.2×0.32×0 (2.6 2.5 4.24)"
+                                                     ],
+                                                     [
+                                                         "b338d4664ede26b6",
+                                                         "PlaneGeometry 4.4×0.256×0 (0 0.13 2.2)"
+                                                     ],
+                                                     [
+                                                         "b33a23c09a2271d2",
+                                                         "PlaneGeometry 4.4×0.32×0 (0.16 0 2.2)"
+                                                     ],
+                                                     [
+                                                         "88350ac8bbddb154",
+                                                         "RoundedBoxGeometry 0.013×0.075×4.4 (0.01 0.04 2.2)"
+                                                     ],
+                                                     [
+                                                         "6a81c2d94a1f33b2",
+                                                         "PlaneGeometry 4.4×0.256×0 (0 2.37 2.2)"
+                                                     ],
+                                                     [
+                                                         "2e4b22bc38476710",
+                                                         "PlaneGeometry 4.4×0.32×0 (0.16 2.5 2.2)"
+                                                     ],
+                                                     [
+                                                         "04c5a97c0894e7d2",
+                                                         "PlaneGeometry 3.33×0.256×0 (5.2 0.13 1.67)"
+                                                     ],
+                                                     [
+                                                         "2690d3802dc118fc",
+                                                         "PlaneGeometry 3.33×0.32×0 (5.04 0 1.67)"
+                                                     ],
+                                                     [
+                                                         "0e6021e78f94dee4",
+                                                         "RoundedBoxGeometry 0.013×0.075×3.33 (5.19 0.04 1.67)"
+                                                     ],
+                                                     [
+                                                         "26edd4a93f43eb47",
+                                                         "PlaneGeometry 0.03×0.256×0 (5.2 0.13 4.39)"
+                                                     ],
+                                                     [
+                                                         "680466eb0fcc89e8",
+                                                         "PlaneGeometry 0.03×0.32×0 (5.04 0 4.39)"
+                                                     ],
+                                                     [
+                                                         "3b0343661e645fc6",
+                                                         "RoundedBoxGeometry 0.013×0.075×0.03 (5.19 0.04 4.39)"
+                                                     ],
+                                                     [
+                                                         "c2c70b5e03974103",
+                                                         "PlaneGeometry 4.4×0.256×0 (5.2 2.37 2.2)"
+                                                     ],
+                                                     [
+                                                         "367bbb3654f28c07",
+                                                         "PlaneGeometry 4.4×0.32×0 (5.04 2.5 2.2)"
+                                                     ],
+                                                     [
+                                                         "bf2f3eb4238e4abe",
+                                                         "PlaneGeometry 2.5×0.224×0 (0.11 1.25 0)"
+                                                     ],
+                                                     [
+                                                         "93d954e747ed94a8",
+                                                         "PlaneGeometry 2.5×0.224×0 (0 1.25 0.11)"
+                                                     ],
+                                                     [
+                                                         "7832aeae580942c8",
+                                                         "PlaneGeometry 2.5×0.224×0 (5.09 1.25 0)"
+                                                     ],
+                                                     [
+                                                         "d071a866aa58463c",
+                                                         "PlaneGeometry 2.5×0.224×0 (5.2 1.25 0.11)"
+                                                     ],
+                                                     [
+                                                         "18bfc1fc34753645",
+                                                         "PlaneGeometry 2.5×0.224×0 (5.09 1.25 4.4)"
+                                                     ],
+                                                     [
+                                                         "a55451fdb546c7fb",
+                                                         "PlaneGeometry 2.5×0.224×0 (5.2 1.25 4.29)"
+                                                     ],
+                                                     [
+                                                         "aa5a14580c8e634b",
+                                                         "PlaneGeometry 2.5×0.224×0 (0.11 1.25 4.4)"
+                                                     ],
+                                                     [
+                                                         "9419f75eef37f833",
+                                                         "PlaneGeometry 2.5×0.224×0 (0 1.25 4.29)"
+                                                     ],
+                                                     [
+                                                         "f004dc8edeb74092",
+                                                         "PlaneGeometry 0.08×0.256×0 (5.34 0.13 3.3)"
+                                                     ],
+                                                     [
+                                                         "7f64eb7155bf1756",
+                                                         "PlaneGeometry 0.08×0.32×0 (5.34 0 3.46)"
+                                                     ],
+                                                     [
+                                                         "bb37f83fc95bf1b9",
+                                                         "RoundedBoxGeometry 0.08×0.075×0.013 (5.34 0.04 3.31)"
+                                                     ],
+                                                     [
+                                                         "097f16c5bb51e343",
+                                                         "PlaneGeometry 2.98×0.256×0 (7.81 0.13 3.3)"
+                                                     ],
+                                                     [
+                                                         "ac1bc27f77bad5ba",
+                                                         "PlaneGeometry 2.98×0.32×0 (7.81 0 3.46)"
+                                                     ],
+                                                     [
+                                                         "3c96c2217431dc2a",
+                                                         "RoundedBoxGeometry 2.98×0.075×0.013 (7.81 0.04 3.31)"
+                                                     ],
+                                                     [
+                                                         "787d432832df5f57",
+                                                         "PlaneGeometry 4×0.256×0 (7.3 2.37 3.3)"
+                                                     ],
+                                                     [
+                                                         "4847e513c6ae0e46",
+                                                         "PlaneGeometry 4×0.32×0 (7.3 2.5 3.46)"
+                                                     ],
+                                                     [
+                                                         "6230ceca5c249beb",
+                                                         "PlaneGeometry 4×0.256×0 (7.3 0.13 4.4)"
+                                                     ],
+                                                     [
+                                                         "fdaaebb101be618a",
+                                                         "PlaneGeometry 4×0.32×0 (7.3 0 4.24)"
+                                                     ],
+                                                     [
+                                                         "510ce913c8fefed6",
+                                                         "RoundedBoxGeometry 4×0.075×0.013 (7.3 0.04 4.39)"
+                                                     ],
+                                                     [
+                                                         "8a215d32d44bbb62",
+                                                         "PlaneGeometry 4×0.256×0 (7.3 2.37 4.4)"
+                                                     ],
+                                                     [
+                                                         "3346ea5dab5e4cbd",
+                                                         "PlaneGeometry 4×0.32×0 (7.3 2.5 4.24)"
+                                                     ],
+                                                     [
+                                                         "b4e5a68cd4ba457f",
+                                                         "PlaneGeometry 0.03×0.256×0 (5.3 0.13 3.32)"
+                                                     ],
+                                                     [
+                                                         "fc3ecc74e0d14775",
+                                                         "PlaneGeometry 0.03×0.32×0 (5.46 0 3.32)"
+                                                     ],
+                                                     [
+                                                         "bcdb7786e86ca184",
+                                                         "RoundedBoxGeometry 0.013×0.075×0.03 (5.31 0.04 3.32)"
+                                                     ],
+                                                     [
+                                                         "648304ffa4717ddb",
+                                                         "PlaneGeometry 0.03×0.256×0 (5.3 0.13 4.39)"
+                                                     ],
+                                                     [
+                                                         "94688399f8a754f0",
+                                                         "PlaneGeometry 0.03×0.32×0 (5.46 0 4.39)"
+                                                     ],
+                                                     [
+                                                         "886d3917dd254aea",
+                                                         "RoundedBoxGeometry 0.013×0.075×0.03 (5.31 0.04 4.39)"
+                                                     ],
+                                                     [
+                                                         "b143d69eea6fc3ca",
+                                                         "PlaneGeometry 1.1×0.256×0 (5.3 2.37 3.85)"
+                                                     ],
+                                                     [
+                                                         "c27e1e7e9dbe7390",
+                                                         "PlaneGeometry 1.1×0.32×0 (5.46 2.5 3.85)"
+                                                     ],
+                                                     [
+                                                         "5ef6d383bb7ccf8a",
+                                                         "PlaneGeometry 0.03×0.256×0 (9.3 0.13 3.32)"
+                                                     ],
+                                                     [
+                                                         "4e84ad61ad8b2440",
+                                                         "PlaneGeometry 0.03×0.32×0 (9.14 0 3.32)"
+                                                     ],
+                                                     [
+                                                         "f8073aa86abc0573",
+                                                         "RoundedBoxGeometry 0.013×0.075×0.03 (9.29 0.04 3.32)"
+                                                     ],
+                                                     [
+                                                         "8d60093db87c939b",
+                                                         "PlaneGeometry 0.03×0.256×0 (9.3 0.13 4.39)"
+                                                     ],
+                                                     [
+                                                         "7c7ea382fcb8f2c5",
+                                                         "PlaneGeometry 0.03×0.32×0 (9.14 0 4.39)"
+                                                     ],
+                                                     [
+                                                         "6efb03a2ccb62eb9",
+                                                         "RoundedBoxGeometry 0.013×0.075×0.03 (9.29 0.04 4.39)"
+                                                     ],
+                                                     [
+                                                         "1c8fcd90d5d703db",
+                                                         "PlaneGeometry 1.1×0.256×0 (9.3 2.37 3.85)"
+                                                     ],
+                                                     [
+                                                         "ef6b1d23a91ea32a",
+                                                         "PlaneGeometry 1.1×0.32×0 (9.14 2.5 3.85)"
+                                                     ],
+                                                     [
+                                                         "47844f4608edbb79",
+                                                         "PlaneGeometry 2.5×0.224×0 (5.41 1.25 3.3)"
+                                                     ],
+                                                     [
+                                                         "6db0768ef8482040",
+                                                         "PlaneGeometry 2.5×0.224×0 (5.3 1.25 3.41)"
+                                                     ],
+                                                     [
+                                                         "e7809e24ac9106c1",
+                                                         "PlaneGeometry 2.5×0.224×0 (9.19 1.25 3.3)"
+                                                     ],
+                                                     [
+                                                         "66dafd631871b161",
+                                                         "PlaneGeometry 2.5×0.224×0 (9.3 1.25 3.41)"
+                                                     ],
+                                                     [
+                                                         "c62ac59c26c16617",
+                                                         "PlaneGeometry 2.5×0.224×0 (9.19 1.25 4.4)"
+                                                     ],
+                                                     [
+                                                         "c5aabdd9e6a234b6",
+                                                         "PlaneGeometry 2.5×0.224×0 (9.3 1.25 4.29)"
+                                                     ],
+                                                     [
+                                                         "6457c848ce745e94",
+                                                         "PlaneGeometry 2.5×0.224×0 (5.41 1.25 4.4)"
+                                                     ],
+                                                     [
+                                                         "afecf2a951ac2be4",
+                                                         "PlaneGeometry 2.5×0.224×0 (5.3 1.25 4.29)"
+                                                     ],
+                                                     [
+                                                         "77429a52c75a2b7c",
+                                                         "PlaneGeometry 2.7×0.256×0 (6.65 0.13 0)"
+                                                     ],
+                                                     [
+                                                         "23ae3cf0b45a6517",
+                                                         "PlaneGeometry 2.7×0.32×0 (6.65 0 0.16)"
+                                                     ],
+                                                     [
+                                                         "229d961edf77ecc2",
+                                                         "RoundedBoxGeometry 2.7×0.075×0.013 (6.65 0.04 0.01)"
+                                                     ],
+                                                     [
+                                                         "5e4cbc2dfbf62125",
+                                                         "PlaneGeometry 2.7×0.256×0 (6.65 2.37 0)"
+                                                     ],
+                                                     [
+                                                         "201d7562542ff948",
+                                                         "PlaneGeometry 2.7×0.32×0 (6.65 2.5 0.16)"
+                                                     ],
+                                                     [
+                                                         "80d181b5eac0effe",
+                                                         "PlaneGeometry 0.08×0.256×0 (5.34 0.13 3.2)"
+                                                     ],
+                                                     [
+                                                         "07b5ef14f080ff2f",
+                                                         "PlaneGeometry 0.08×0.32×0 (5.34 0 3.04)"
+                                                     ],
+                                                     [
+                                                         "d9dc2be50a9138e5",
+                                                         "RoundedBoxGeometry 0.08×0.075×0.013 (5.34 0.04 3.19)"
+                                                     ],
+                                                     [
+                                                         "08fd15dd102ee303",
+                                                         "PlaneGeometry 1.68×0.256×0 (7.16 0.13 3.2)"
+                                                     ],
+                                                     [
+                                                         "b222a665c783e2b5",
+                                                         "PlaneGeometry 1.68×0.32×0 (7.16 0 3.04)"
+                                                     ],
+                                                     [
+                                                         "9a07e8ad7deb04f3",
+                                                         "RoundedBoxGeometry 1.68×0.075×0.013 (7.16 0.04 3.19)"
+                                                     ],
+                                                     [
+                                                         "9f56f87a16237ba3",
+                                                         "PlaneGeometry 2.7×0.256×0 (6.65 2.37 3.2)"
+                                                     ],
+                                                     [
+                                                         "cafda51b0da9635b",
+                                                         "PlaneGeometry 2.7×0.32×0 (6.65 2.5 3.04)"
+                                                     ],
+                                                     [
+                                                         "a961fc5774703a5c",
+                                                         "PlaneGeometry 3.2×0.256×0 (5.3 0.13 1.6)"
+                                                     ],
+                                                     [
+                                                         "5e7de9200520764c",
+                                                         "PlaneGeometry 3.2×0.32×0 (5.46 0 1.6)"
+                                                     ],
+                                                     [
+                                                         "348817f6a4d01e2d",
+                                                         "RoundedBoxGeometry 0.013×0.075×3.2 (5.31 0.04 1.6)"
+                                                     ],
+                                                     [
+                                                         "be29cbfb31b181b3",
+                                                         "PlaneGeometry 3.2×0.256×0 (5.3 2.37 1.6)"
+                                                     ],
+                                                     [
+                                                         "47573d2b69b567d8",
+                                                         "PlaneGeometry 3.2×0.32×0 (5.46 2.5 1.6)"
+                                                     ],
+                                                     [
+                                                         "874b6ad5a8f9e3d7",
+                                                         "PlaneGeometry 2.23×0.256×0 (8 0.13 1.12)"
+                                                     ],
+                                                     [
+                                                         "831fad8dbcff9be4",
+                                                         "PlaneGeometry 2.23×0.32×0 (7.84 0 1.12)"
+                                                     ],
+                                                     [
+                                                         "01733818e97dd92b",
+                                                         "RoundedBoxGeometry 0.013×0.075×2.23 (7.99 0.04 1.12)"
+                                                     ],
+                                                     [
+                                                         "b29bf810d9ce7c35",
+                                                         "PlaneGeometry 0.13×0.256×0 (8 0.13 3.14)"
+                                                     ],
+                                                     [
+                                                         "23fb91b920fcea45",
+                                                         "PlaneGeometry 0.13×0.32×0 (7.84 0 3.14)"
+                                                     ],
+                                                     [
+                                                         "5b512abaeeeffaf9",
+                                                         "RoundedBoxGeometry 0.013×0.075×0.13 (7.99 0.04 3.14)"
+                                                     ],
+                                                     [
+                                                         "193a9c960a27cd07",
+                                                         "PlaneGeometry 3.2×0.256×0 (8 2.37 1.6)"
+                                                     ],
+                                                     [
+                                                         "5bd74eeb3bb35e16",
+                                                         "PlaneGeometry 3.2×0.32×0 (7.84 2.5 1.6)"
+                                                     ],
+                                                     [
+                                                         "185da2be66305300",
+                                                         "PlaneGeometry 2.5×0.224×0 (5.41 1.25 0)"
+                                                     ],
+                                                     [
+                                                         "c906b273513c7b91",
+                                                         "PlaneGeometry 2.5×0.224×0 (5.3 1.25 0.11)"
+                                                     ],
+                                                     [
+                                                         "33c8d3aff8882551",
+                                                         "PlaneGeometry 2.5×0.224×0 (7.89 1.25 0)"
+                                                     ],
+                                                     [
+                                                         "9d894a8b6acc4f15",
+                                                         "PlaneGeometry 2.5×0.224×0 (8 1.25 0.11)"
+                                                     ],
+                                                     [
+                                                         "381add2bcbef0545",
+                                                         "PlaneGeometry 2.5×0.224×0 (7.89 1.25 3.2)"
+                                                     ],
+                                                     [
+                                                         "4b1f31cad3ee1109",
+                                                         "PlaneGeometry 2.5×0.224×0 (8 1.25 3.09)"
+                                                     ],
+                                                     [
+                                                         "48b287e2e8fc5868",
+                                                         "PlaneGeometry 2.5×0.224×0 (5.41 1.25 3.2)"
+                                                     ],
+                                                     [
+                                                         "1a53910a2685b6ab",
+                                                         "PlaneGeometry 2.5×0.224×0 (5.3 1.25 3.09)"
+                                                     ],
+                                                     [
+                                                         "c8f03c63abe0f9cf",
+                                                         "PlaneGeometry 1×1×0 (0.3 0 0.31)"
+                                                     ],
+                                                     [
+                                                         "8c865aad2c31b614",
+                                                         "PlaneGeometry 1×1×0 (2.25 0 0.31)"
+                                                     ],
+                                                     [
+                                                         "422629b50bb1f669",
+                                                         "PlaneGeometry 1×1×0 (1.4 0 2.6)"
+                                                     ],
+                                                     [
+                                                         "3a1ddda87b4573dd",
+                                                         "PlaneGeometry 1×1×0 (1.4 0 3.24)"
+                                                     ],
+                                                     [
+                                                         "ae9206c480dbdb86",
+                                                         "PlaneGeometry 1×1×0 (2.14 0 2.6)"
+                                                     ],
+                                                     [
+                                                         "3ded4ceca3e1e9a4",
+                                                         "PlaneGeometry 1×1×0 (3.6 0 3.95)"
+                                                     ],
+                                                     [
+                                                         "25614528d6c359a1",
+                                                         "PlaneGeometry 1×1×0 (3.6 0 2.8)"
+                                                     ],
+                                                     [
+                                                         "f1a76af4e25722a4",
+                                                         "PlaneGeometry 1×1×0 (8.25 0 4.22)"
+                                                     ],
+                                                     [
+                                                         "8c9f1c963dbffbb3",
+                                                         "PlaneGeometry 1×1×0 (6.3 0 1.3)"
+                                                     ],
+                                                     [
+                                                         "66fe0739e224086b",
+                                                         "PlaneGeometry 1×1×0 (5.53 0 0.3)"
+                                                     ],
+                                                     [
+                                                         "6f79c43c591e395a",
+                                                         "PlaneGeometry 1×1×0 (7.68 0 0.8)"
+                                                     ],
+                                                     [
+                                                         "b6249306d15e66aa",
+                                                         "PlaneGeometry 1×1×0 (4.9 0 4.1)"
+                                                     ],
+                                                     [
+                                                         "124e4af28543940a",
+                                                         "PlaneGeometry 1.1×0.45×0 (2.5 2.5 1.2)"
+                                                     ],
+                                                     [
+                                                         "91c87d096c390e58",
+                                                         "ancrage chambre.lit"
+                                                     ],
+                                                     [
+                                                         "2cd9a44284ca5bad",
+                                                         "ancrage chambre.porte"
+                                                     ],
+                                                     [
+                                                         "e95b730e083becfd",
+                                                         "ancrage couloir.chambre"
+                                                     ],
+                                                     [
+                                                         "ddaef64d48328ac4",
+                                                         "ancrage couloir.enfilade"
+                                                     ],
+                                                     [
+                                                         "3734edc43dcb5dae",
+                                                         "ancrage couloir.milieu"
+                                                     ],
+                                                     [
+                                                         "c47e13709ef5d368",
+                                                         "ancrage couloir.porte_chambre"
+                                                     ],
+                                                     [
+                                                         "e53c2df3e96d0dd3",
+                                                         "ancrage cuisine.comptoir"
+                                                     ],
+                                                     [
+                                                         "b2a80c1244a05ece",
+                                                         "ancrage cuisine.comptoir_dos"
+                                                     ],
+                                                     [
+                                                         "61f00fa788eaa900",
+                                                         "ancrage cuisine.etageres"
+                                                     ],
+                                                     [
+                                                         "4c427c88b52117a9",
+                                                         "ancrage cuisine.face"
+                                                     ],
+                                                     [
+                                                         "a611e858996ae9f3",
+                                                         "ancrage cuisine.fenetre"
+                                                     ],
+                                                     [
+                                                         "0bc76cfadd5d818b",
+                                                         "ancrage cuisine.large"
+                                                     ],
+                                                     [
+                                                         "36e38957a2dc865d",
+                                                         "ancrage cuisine.mot"
+                                                     ],
+                                                     [
+                                                         "8b864fc20de8c6c6",
+                                                         "ancrage cuisine.tasse"
+                                                     ],
+                                                     [
+                                                         "22494cd7888ea077",
+                                                         "ancrage cuisine.visage"
+                                                     ],
+                                                     [
+                                                         "de6c33c3a0161423",
+                                                         "ancrage entree.cles"
+                                                     ],
+                                                     [
+                                                         "88960c45b79fbdb4",
+                                                         "ancrage entree.ouverte"
+                                                     ],
+                                                     [
+                                                         "f435f1ac3b2d099a",
+                                                         "ancrage entree.porte"
+                                                     ],
+                                                     [
+                                                         "abeb13bb0c201ce1",
+                                                         "ancrage entree.serrure"
+                                                     ],
+                                                     [
+                                                         "376052dbea8aaf66",
+                                                         "ancrage palier.intrus"
+                                                     ],
+                                                     [
+                                                         "0b7f4671a4ea179c",
+                                                         "ancrage sejour.large"
+                                                     ],
+                                                     [
+                                                         "95e5b305f1dd6ffa",
+                                                         "ambiance (env)"
+                                                     ]
+                                                 ]
+                                  },
+    "s9_salle_controle":  {
+                              "nom":  "Salle de contrôle (passerelle)",
+                              "serie":  "Le Signal 9",
+                              "version":  1,
+                              "hash":  "2668bfffbbd54b8d",
+                              "valide_le":  "2026-11-24 19:35",
+                              "vues":  [
+                                           "dessus",
+                                           "console.gros",
+                                           "salle.large",
+                                           "porte.moyen",
+                                           "arriere.visages"
+                                       ],
+                              "seuil":  {
+                                            "pct":  0.5,
+                                            "moyenne":  1.5
+                                        },
+                              "objets":  [
+                                             [
+                                                 "77ef0dd4af9457ed",
+                                                 "RoundedBoxGeometry 12×0.1×9 (0 -0.05 -1)"
+                                             ],
+                                             [
+                                                 "0fa049f3ea7240c3",
+                                                 "RoundedBoxGeometry 4.5×3×0.12 (0.5 1.5 -3)"
+                                             ],
+                                             [
+                                                 "584ca096b5d2ef25",
+                                                 "RoundedBoxGeometry 3×3×0.12 (-4.15 1.5 -3)"
+                                             ],
+                                             [
+                                                 "0314911ff21b0a6f",
+                                                 "RoundedBoxGeometry 0.95×0.7×0.12 (-2.2 2.65 -3)"
+                                             ],
+                                             [
+                                                 "2d1293c99e350e68",
+                                                 "RoundedBoxGeometry 3×3×0.12 (4.65 1.5 -3)"
+                                             ],
+                                             [
+                                                 "718995e90a477604",
+                                                 "RoundedBoxGeometry 0.95×0.7×0.12 (3.2 2.65 -3)"
+                                             ],
+                                             [
+                                                 "e0455f8f9a76954c",
+                                                 "RoundedBoxGeometry 2.4×3×0.1 (-2.2 1.5 -4.5)"
+                                             ],
+                                             [
+                                                 "eecf8c15afc68a8b",
+                                                 "RoundedBoxGeometry 0.1×2.98×1.5 (-3.4 1.49 -3.75)"
+                                             ],
+                                             [
+                                                 "3335685f990f67d9",
+                                                 "RoundedBoxGeometry 0.1×2.98×1.5 (-1 1.49 -3.75)"
+                                             ],
+                                             [
+                                                 "56bba3fecacade5d",
+                                                 "SpotLight (-2.2 2.7 -4.2)"
+                                             ],
+                                             [
+                                                 "cdf29871f1c6e59d",
+                                                 "CylinderGeometry 4.193×2.489×4.193 (-2.2 2.7 -4.2)"
+                                             ],
+                                             [
+                                                 "446884707efecfa0",
+                                                 "RoundedBoxGeometry 0.47×2.3×0.08 (-2.43 1.15 -2.98)"
+                                             ],
+                                             [
+                                                 "e25a3fcbbcca976e",
+                                                 "RoundedBoxGeometry 0.47×2.3×0.08 (-1.96 1.15 -2.98)"
+                                             ],
+                                             [
+                                                 "20dcac953dbea147",
+                                                 "BoxGeometry 0.025×2.2×0.02 (-2.2 1.12 -2.93)"
+                                             ],
+                                             [
+                                                 "bcb6433e1ba47c8a",
+                                                 "PointLight (-2.2 2.42 -2.85)"
+                                             ],
+                                             [
+                                                 "8536ce9d9ed4d9c4",
+                                                 "SphereGeometry 0.12×0.12×0.114 (-2.2 2.42 -2.85)"
+                                             ],
+                                             [
+                                                 "c5aa0d7670d10aef",
+                                                 "PointLight (-1.2 2.6 -2.2)"
+                                             ],
+                                             [
+                                                 "5eb87a78686dc1b9",
+                                                 "PointLight (-2.2 1.4 -2)"
+                                             ],
+                                             [
+                                                 "672a6bc4afedbe99",
+                                                 "RoundedBoxGeometry 1.4×0.9×0.6 (1.25 0.45 -2.3)"
+                                             ],
+                                             [
+                                                 "642c3a6824ec49e9",
+                                                 "RoundedBoxGeometry 1.4×0.06×0.7 (1.24 0.92 -2.25)"
+                                             ],
+                                             [
+                                                 "561539b82fe21692",
+                                                 "BoxGeometry 0.06×0.015×0.06 (0.74 0.97 -2.31)"
+                                             ],
+                                             [
+                                                 "513b3f43ee744c69",
+                                                 "BoxGeometry 0.06×0.015×0.06 (0.87 0.97 -2.27)"
+                                             ],
+                                             [
+                                                 "d78fcc0df84f91d8",
+                                                 "BoxGeometry 0.06×0.015×0.06 (1.01 0.97 -2.24)"
+                                             ],
+                                             [
+                                                 "ea0cb381e20ce0c0",
+                                                 "BoxGeometry 0.06×0.015×0.06 (1.14 0.97 -2.2)"
+                                             ],
+                                             [
+                                                 "8cb266720180b2ce",
+                                                 "BoxGeometry 0.06×0.015×0.06 (1.28 0.97 -2.17)"
+                                             ],
+                                             [
+                                                 "9ea799b0a5a9974a",
+                                                 "BoxGeometry 0.06×0.015×0.06 (1.41 0.97 -2.13)"
+                                             ],
+                                             [
+                                                 "ea513ee821404beb",
+                                                 "BoxGeometry 0.06×0.015×0.06 (1.55 0.97 -2.1)"
+                                             ],
+                                             [
+                                                 "42f52f94234b9ea0",
+                                                 "BoxGeometry 0.06×0.015×0.06 (1.69 0.97 -2.06)"
+                                             ],
+                                             [
+                                                 "9949b2dd85194ff3",
+                                                 "RoundedBoxGeometry 1.3×0.85×0.06 (1.3 1.55 -2.51)"
+                                             ],
+                                             [
+                                                 "1637eb70f4f6b22a",
+                                                 "PlaneGeometry 1.16×0.72×0 (1.3 1.55 -2.48)"
+                                             ],
+                                             [
+                                                 "be9cf3a228a3a87a",
+                                                 "PointLight (1.23 1.55 -2.24)"
+                                             ],
+                                             [
+                                                 "d25bf02587027f89",
+                                                 "RoundedBoxGeometry 0.95×2.3×0.1 (3.2 1.15 -3.5)"
+                                             ],
+                                             [
+                                                 "d358c2664139c24e",
+                                                 "BoxGeometry 0.85×2.2×0.02 (3.2 1.12 -3.44)"
+                                             ],
+                                             [
+                                                 "e0c830f686d08442",
+                                                 "SpotLight (3.2 2.7 -3.3)"
+                                             ],
+                                             [
+                                                 "56266031ebfae863",
+                                                 "CylinderGeometry 2.671×2.445×2.671 (3.2 2.7 -3.3)"
+                                             ],
+                                             [
+                                                 "e1af66987527ed90",
+                                                 "PointLight (1.1 2.2 -1.5)"
+                                             ],
+                                             [
+                                                 "b5c7edc17da471f8",
+                                                 "SpotLight (0.5 2.9 -0.6)"
+                                             ],
+                                             [
+                                                 "9df43a8acefcf43c",
+                                                 "CylinderGeometry 2.958×2.707×2.958 (0.5 2.9 -0.6)"
+                                             ],
+                                             [
+                                                 "d8c78972f4e769fc",
+                                                 "PlaneGeometry 2.32×0.26×0 (-3.84 0.13 -2.94)"
+                                             ],
+                                             [
+                                                 "4c83cff820e90069",
+                                                 "PlaneGeometry 2.32×0.32×0 (-3.84 0 -2.78)"
+                                             ],
+                                             [
+                                                 "d8b5c1b9006f4591",
+                                                 "RoundedBoxGeometry 2.32×0.075×0.013 (-3.84 0.04 -2.93)"
+                                             ],
+                                             [
+                                                 "078789788a6b808f",
+                                                 "PlaneGeometry 4.45×0.26×0 (0.51 0.13 -2.94)"
+                                             ],
+                                             [
+                                                 "cae9f71dc15692bb",
+                                                 "PlaneGeometry 4.45×0.32×0 (0.51 0 -2.78)"
+                                             ],
+                                             [
+                                                 "e76c35b2d125706c",
+                                                 "RoundedBoxGeometry 4.45×0.075×0.013 (0.51 0.04 -2.93)"
+                                             ],
+                                             [
+                                                 "c5d1edef84654dd8",
+                                                 "PlaneGeometry 2.34×0.26×0 (4.33 0.13 -2.94)"
+                                             ],
+                                             [
+                                                 "3a8679497ff4a989",
+                                                 "PlaneGeometry 2.34×0.32×0 (4.33 0 -2.78)"
+                                             ],
+                                             [
+                                                 "4a19933df3abe062",
+                                                 "RoundedBoxGeometry 2.34×0.075×0.013 (4.33 0.04 -2.93)"
+                                             ],
+                                             [
+                                                 "524466a95469b57b",
+                                                 "PlaneGeometry 1×1×0 (1.25 0 -2.3)"
+                                             ],
+                                             [
+                                                 "3819cfcc5b391052",
+                                                 "ancrage arriere.fig1"
+                                             ],
+                                             [
+                                                 "24e141337700304d",
+                                                 "ancrage arriere.fig2"
+                                             ],
+                                             [
+                                                 "a57d0fbde09fbf6c",
+                                                 "ancrage arriere.fig3"
+                                             ],
+                                             [
+                                                 "79b4be95ac77b301",
+                                                 "ancrage arriere.large"
+                                             ],
+                                             [
+                                                 "58def0fa08aa5728",
+                                                 "ancrage arriere.tetes"
+                                             ],
+                                             [
+                                                 "e2946fe90d7b4fb6",
+                                                 "ancrage arriere.visages"
+                                             ],
+                                             [
+                                                 "20393e60b43cd4a3",
+                                                 "ancrage avance.arret1"
+                                             ],
+                                             [
+                                                 "0fd2944fb2a350cd",
+                                                 "ancrage avance.arret2"
+                                             ],
+                                             [
+                                                 "a40536fd2dce3ca3",
+                                                 "ancrage avance.arret3"
+                                             ],
+                                             [
+                                                 "3cfc6e59eea504db",
+                                                 "ancrage avance.large"
+                                             ],
+                                             [
+                                                 "1f9d02ba70dcb8f4",
+                                                 "ancrage choix.A"
+                                             ],
+                                             [
+                                                 "ca75984679b86e03",
+                                                 "ancrage choix.B"
+                                             ],
+                                             [
+                                                 "e70d17737a750294",
+                                                 "ancrage choix.heros"
+                                             ],
+                                             [
+                                                 "4cdebdbb17a2426b",
+                                                 "ancrage choix.large"
+                                             ],
+                                             [
+                                                 "1be266302cf0ce4d",
+                                                 "ancrage console.gros"
+                                             ],
+                                             [
+                                                 "af31a53582c286fa",
+                                                 "ancrage heros"
+                                             ],
+                                             [
+                                                 "0cc3f0c5ef1022b0",
+                                                 "ancrage heros.contrechamp"
+                                             ],
+                                             [
+                                                 "5a8cbbcdaf27ade0",
+                                                 "ancrage heros.reaction"
+                                             ],
+                                             [
+                                                 "a393835fbd3babf8",
+                                                 "ancrage meneur.gros"
+                                             ],
+                                             [
+                                                 "b01ae669c0c2d413",
+                                                 "ancrage porte.dos"
+                                             ],
+                                             [
+                                                 "a68b27d29dc84648",
+                                                 "ancrage porte.moyen"
+                                             ],
+                                             [
+                                                 "3c8be258bb227abc",
+                                                 "ancrage salle.large"
+                                             ],
+                                             [
+                                                 "a44034b0f74bd043",
+                                                 "ancrage salle.moyen"
+                                             ],
+                                             [
+                                                 "32ec451da9bac841",
+                                                 "ambiance (env)"
+                                             ]
+                                         ]
+                          }
+}

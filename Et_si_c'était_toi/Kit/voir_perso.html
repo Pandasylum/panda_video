@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Personnage</title>
+<style>body{margin:0;background:#101216;color:#cfd3da;font:13px "Segoe UI",sans-serif} h1{font-size:16px;font-weight:600;margin:12px} .g{display:flex;flex-wrap:wrap;gap:8px;padding:0 12px 12px} figure{margin:0} figcaption{padding:3px 0;color:#aab} img{display:block;border:1px solid #2a2e36}</style></head>
+<body>
+<!-- voir_perso.html : planche de contrôle du héros 3D (Hero3) : face, 3/4, profil, dos, gros plan visage, expressions.
+     ?comparer=courte : ajoute une rangée avec l'ancienne coiffure. ?sweat=0x7a68a8&hair=0x17151c : un second rôle. -->
+<script src="core.js"></script>
+<script src="three.iife.js"></script>
+<script src="core3d.js"></script>
+<script>
+(function () {
+const T = THREE, Q = new URLSearchParams(location.search), num = k => Q.has(k) ? +Q.get(k) : undefined;
+const S = new T.Scene(); S.background = new T.Color(0x14171d);
+S.add(new T.HemisphereLight(0x8090b0, 0x1a1612, .9));
+const key = new T.DirectionalLight(0xffe2c4, 1.6); key.position.set(1.5, 3, 2.5); key.castShadow = true; key.shadow.bias = -.0004; key.shadow.normalBias = .02; key.shadow.mapSize.set(2048, 2048); S.add(key);
+const rim = new T.DirectionalLight(0x9fb8ff, 1.2); rim.position.set(-2, 2, -2.5); S.add(rim);
+box3(S, matte('#2a2d33'), [6, .05, 6], [0, -.025, 0], { cast: false });
+const row = (titre, opts) => {
+  const h = new Hero3(S, Object.assign({ rim: .6 }, opts));
+  document.body.insertAdjacentHTML('beforeend', `<h1>${titre}</h1><div class="g"></div>`); const g = document.body.lastElementChild;
+  const cam = new T.PerspectiveCamera(30, 3 / 4, .05, 50);
+  const shot = (cap, ry, set = {}, close = false) => {
+    h.set(Object.assign({ x: 0, z: 0, ry, blink: 0 }, set));
+    if (close) { cam.position.set(0, 1.36, 1.55); cam.lookAt(0, 1.33, 0); } else { cam.position.set(0, .95, 4.2); cam.lookAt(0, .78, 0); }
+    g.insertAdjacentHTML('beforeend', `<figure><img src="${R3.vue(S, cam, 300, 400).toDataURL()}" width="300"><figcaption>${cap}</figcaption></figure>`);
+  };
+  if (Q.has('marche')) {   // marche de profil (8 phases d'un cycle) puis de face, et repos à 4 instants (appui, tête, yeux)
+    const pic = (cap, set, p) => { h.set(Object.assign({ x: 0, z: 0, blink: 0 }, set)); cam.position.set(...p); cam.lookAt(0, .78, 0);
+      g.insertAdjacentHTML('beforeend', `<figure><img src="${R3.vue(S, cam, 225, 300).toDataURL()}" width="225"><figcaption>${cap}</figcaption></figure>`); };
+    for (let i = 0; i < 8; i++) pic('marche ' + i + '/8', { ry: Math.PI / 2, walk: i * Math.PI / 4 }, [0, .95, 4.2]);
+    for (let i = 0; i < 4; i++) pic('face ' + i + '/4', { ry: 0, walk: i * Math.PI / 2 }, [0, .95, 4.2]);
+    [0, 3, 7, 12].forEach(tt => { window.__T = tt; pic('repos t=' + tt + ' s', { ry: 0, blink: undefined }, [0, .95, 4.2]); }); window.__T = 0;
+    S.remove(h.root); return;
+  }
+  if (Q.has('tetes')) {   // têtes sous les angles des images de référence (profil gauche, 3/4 avant gauche en plongée légère, dos)
+    [['tête · profil', -1.35, [0, 1.4, 1.75]], ['tête · 3/4 avant', -.55, [0, 1.55, 1.7]], ['tête · dos', Math.PI, [0, 1.6, 1.75]]].forEach(([cap, ry, p]) => {
+      h.set({ x: 0, z: 0, ry, blink: 0, expr: 'inquiet' }); cam.position.set(...p); cam.lookAt(0, 1.36, 0);
+      g.insertAdjacentHTML('beforeend', `<figure><img src="${R3.vue(S, cam, 300, 400).toDataURL()}" width="300"><figcaption>${cap}</figcaption></figure>`); });
+    S.remove(h.root); return;
+  }
+  shot('face', 0); shot('trois-quarts', .7); shot('profil', Math.PI / 2); shot('dos', Math.PI);
+  shot('visage · neutre', 0, { expr: 'neutre' }, true); shot('visage · inquiet', 0, { expr: 'inquiet' }, true); shot('visage · peur', 0, { expr: 'peur' }, true); shot('visage · choc', 0, { expr: 'choc' }, true);
+  S.remove(h.root);
+};
+if (Q.has('modeles')) Q.get('modeles').split(',').forEach(m => row('Modèle « ' + m + ' » (référence Nora)', { modele: m }));
+else (Q.get('coiffures') || 'houppe').split(',').forEach(cf => row('Héros 3D — coiffure « ' + cf + ' »', { coiffure: cf, sweat: num('sweat'), hair: num('hair') }));
+if (Q.get('comparer')) row('Ancienne version (coiffure : ' + Q.get('comparer') + ')', { coiffure: Q.get('comparer'), sweat: num('sweat'), hair: num('hair') });
+document.title = 'Personnage ✓';
+})();
+</script>
+</body></html>

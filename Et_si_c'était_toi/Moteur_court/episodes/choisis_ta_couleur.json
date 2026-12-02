@@ -1,0 +1,175 @@
+{
+  "id": "choisis_ta_couleur",
+  "format": {
+    "largeur": 1080, "hauteur": 1920, "ips": 30,
+    "zone_sure": { "haut": 220, "bas": 440, "gauche": 60, "droite": 150 }
+  },
+  "audio": {
+    "voix": "../ElevenLabs_2026-11-30T17_43_23_Voix reseau_gen_s40_sim75_v4.mp3",
+    "silence_db": -35, "silence_min_s": 0.08,
+    "pistes": [
+      { "fichier": "../sons/musique_8bit.wav", "debut": 0, "boucle": true,
+        "volume": [["prise:0", 0.25], ["prise:7", 0.25], ["prise:9-0.36", 0.5], ["prise:9-0.35", 0], ["prise:9", 0], ["prise:9+0.02", 0.3], ["fin-0.4", 0.3], ["fin", 0]] },
+      { "fichier": "../sons/hit_punch.wav", "sur": "eliminer", "decalage": -0.01, "volume": 0.5 }
+    ]
+  },
+  "tirage": {
+    "candidats": ["jaune", "vert", "rouge", "rose", "bleu", "violet"],
+    "texte": [
+      "Choisis une couleur.", "Vite !", "Les gris arrivent.", "S'ils te touchent...",
+      "{Elimine1}...", "éliminé.", "{Elimine2}.", "{Elimine3}.", "{Elimine4}.",
+      "Et {elimine5}...", "éliminé.", "Le {gagnant} fuit !", "C'était toi ?", "Dis-moi ta couleur."
+    ],
+    "fixe": false,
+    "resultat": {"ordre": ["jaune", "vert", "rouge", "rose", "bleu"], "gagnant": "violet", "graine": null, "date": "2026-11-30T17:43:23"},
+    "historique": [{"gagnant": "violet", "ordre": ["jaune", "vert", "rouge", "rose", "bleu"], "fichier": "choisis_ta_couleur_son.mp4", "date": "2026-11-30T20:22:00"}]
+  },
+  "camera": { "rotation_max_deg": 8, "secousse_max_px": 40, "zoom_min": 1.0 },
+  "style": {
+    "encre": "#14081f", "blanc": "#ffffff", "contour": 16,
+    "ombre_dure": 0.24,
+    "ombre": { "couleur": "#14081f", "opacite": 0.35, "decalage": 30 },
+    "trame": { "couleur": "#14081f", "opacite": 0.09, "pas": 24, "rayon": 4, "angle": 25 },
+    "police": "Anton, Impact, sans-serif",
+    "bandeau": { "y": 470, "taille": 150, "couleur": "#ffe14d" },
+    "pastilles": { "y": 272, "pas": 100, "rayon": 38, "eteint": "#8d8993" },
+    "onomatopee": { "y": 760, "rayon": 230, "taille": 150, "ecart_x": 216, "duree": 0.6 }
+  },
+  "modeles": {
+    "bonhomme": { "type": "bonhomme", "taille_m": 1.7 }
+  },
+  "acteurs": {
+    "rouge":  { "modele": "bonhomme", "couleur": "#f4313f" },
+    "jaune":  { "modele": "bonhomme", "couleur": "#ffd60a" },
+    "bleu":   { "modele": "bonhomme", "couleur": "#2e8bff" },
+    "vert":   { "modele": "bonhomme", "couleur": "#22c55e" },
+    "violet": { "modele": "bonhomme", "couleur": "#8b2cf5", "couleur_texte": "#c99cff" },
+    "rose":   { "modele": "bonhomme", "couleur": "#ff6ec7" },
+    "gris":   { "modele": "bonhomme", "couleur": "#8d8993", "yeux_vides": true }
+  },
+  "decors": {
+    "rue": {
+      "type": "rue_theatre",
+      "ciel": ["#12c9a0", "#d4f94a"], "ciel_fin": 0.35,
+      "rayons": { "nombre": 28, "couleur": "#ffffff", "opacite": 0.16, "largeur": 0.09, "vitesse": 0.22 },
+      "sol": { "couleur": "#a45cf0", "lignes": { "couleur": "#14081f", "opacite": 0.28, "pas": 0.55 } },
+      "immeubles": {
+        "base_y": 700, "graine": 7,
+        "hauteur_m": [11, 21], "largeur_m": [6, 10], "ecart_px": [0, 14],
+        "etage_m": 3.0, "fenetre_m": [1.3, 1.7], "allumees": 0.45,
+        "couleurs": ["#ff5fa2", "#ff8a1f", "#3aa0ff", "#8affc1", "#ffd23f"],
+        "corniche": "#7b2ff7",
+        "fenetres": ["#4b1d7a", "#fff1a8"],
+        "toits": ["rien", "citerne", "antenne", "rien"]
+      },
+      "trottoir": { "couleur": "#ffd9a0", "bas_y": 760, "dalle_px": 120 },
+      "palettes": [
+        { "ciel": ["#12c9a0", "#d4f94a"] },
+        { "ciel": ["#ff8a1f", "#ffe14d"] },
+        { "ciel": ["#00b4d8", "#b8ffcb"] },
+        { "ciel": ["#ff3d8b", "#ffc15e"] },
+        { "ciel": ["#5b2be0", "#ff77c8"] },
+        { "ciel": ["#232046", "#7a6fb0"], "sol": { "couleur": "#4d4770" }, "trottoir": { "couleur": "#6d678c" } }
+      ]
+    }
+  },
+  "plans": {
+    "place": {
+      "decor": "rue",
+      "echelle": { "horizon_y": 640, "hauteur_oeil_m": 3.5 },
+      "camera": { "zoom": 1.04, "rot": -3 },
+      "placement": [
+        { "acteur": "rouge",  "x": 230, "pieds_y": 1000, "pose": "course", "vitesse": 13, "balance": [20, 5] },
+        { "acteur": "jaune",  "x": 495, "pieds_y": 1000, "pose": "course", "vitesse": 13, "balance": [20, 5] },
+        { "acteur": "bleu",   "x": 760, "pieds_y": 1000, "pose": "course", "vitesse": 13, "balance": [20, 5] },
+        { "acteur": "vert",   "x": 185, "pieds_y": 1455, "pose": "course", "vitesse": 13, "balance": [20, 5] },
+        { "acteur": "violet", "x": 495, "pieds_y": 1455, "pose": "course", "vitesse": 13, "balance": [20, 5] },
+        { "acteur": "rose",   "x": 805, "pieds_y": 1455, "pose": "course", "vitesse": 13, "balance": [20, 5] }
+      ]
+    },
+    "fuite": {
+      "decor": "rue", "palette": 5, "vitesse_decor": 3,
+      "echelle": { "horizon_y": 640, "hauteur_oeil_m": 3.5 },
+      "camera": { "zoom": 1.02, "rot": 4 },
+      "placement": [
+        { "id": "g1", "acteur": "gris", "x": 140, "pieds_y": 900,  "pose": "bras_tendus", "sens": 1,  "vitesse": 14 },
+        { "id": "g2", "acteur": "gris", "x": 330, "pieds_y": 970,  "pose": "bras_tendus", "sens": 1,  "vitesse": 14 },
+        { "id": "g3", "acteur": "gris", "x": 520, "pieds_y": 900,  "pose": "bras_tendus", "sens": 1,  "vitesse": 14 },
+        { "id": "g4", "acteur": "gris", "x": 740, "pieds_y": 970,  "pose": "bras_tendus", "sens": -1, "vitesse": 14 },
+        { "id": "g5", "acteur": "gris", "x": 870, "pieds_y": 900,  "pose": "bras_tendus", "sens": -1, "vitesse": 14 },
+        { "acteur": "$gagnant", "x": 495, "pieds_y": 1280, "pose": "course", "vitesse": 18, "balance": [55, 8] }
+      ]
+    },
+    "gros_plan": {
+      "decor": "rue", "palette": 5,
+      "echelle": { "horizon_y": 640, "hauteur_oeil_m": 2.0 },
+      "camera": { "zoom": 1.04, "rot": -2 },
+      "placement": [
+        { "acteur": "gris",   "x": 795, "pieds_y": 1700, "pose": "debout", "cadrage": "libre" },
+        { "acteur": "$gagnant", "x": 430, "pieds_y": 2300, "pose": "debout", "cadrage": "libre" }
+      ]
+    }
+  },
+  "evenements": [
+    { "t": "prise:0", "action": "plan", "plan": "place" },
+    { "t": "prise:0", "action": "camera", "fin": "prise:2", "zoom": [1.16, 1.06] },
+    { "t": "prise:0", "action": "pastilles", "fin": "prise:11", "acteurs": ["jaune", "vert", "rouge", "rose", "bleu", "violet"] },
+    { "t": "prise:0", "action": "bandeau", "texte": "CHOISIS UNE COULEUR" },
+
+    { "t": "prise:1", "action": "bandeau", "texte": "VITE !" },
+    { "t": "prise:1", "action": "texte", "fin": "prise:2", "texte": "!", "x": 495, "y": 820, "taille": 420, "couleur": "#ff2d55", "rot": 8, "contour": 26 },
+
+    { "t": "prise:2", "action": "bandeau", "texte": "LES GRIS ARRIVENT" },
+    { "t": "prise:2", "action": "pose", "cibles": "tous", "pose": "peur" },
+    { "t": "prise:2", "action": "foule", "acteur": "gris", "nombre": 7, "de_y": 730, "a_y": 930, "duree_entree": 1.0, "etalement": 0.19, "decalage_y": 30, "pose": "course", "vitesse": 10 },
+    { "t": "prise:2", "action": "camera", "duree": 0.9, "zoom": [1.06, 1.04], "secousse": [18, 0] },
+
+    { "t": "prise:3", "action": "bandeau", "texte": "S'ILS TE TOUCHENT..." },
+    { "t": "prise:3", "action": "camera", "duree": 1.8, "zoom": [1.04, 1.14] },
+
+    { "t": "prise:4", "action": "bandeau", "texte": "{ELIMINE1} ÉLIMINÉ", "couleur_de": "$elimine1" },
+    { "t": "prise:4", "action": "eliminer", "cible": "$elimine1", "par": "gris", "entree": "prise:2", "disparition": "confettis", "onomatopee": "FSSH !", "zoom": 1.48, "penche": 5, "secousse": 34, "flash": 0.07, "palette": "suivante" },
+
+    { "t": "prise:6", "action": "bandeau", "texte": "{ELIMINE2}", "couleur_de": "$elimine2" },
+    { "t": "prise:6", "action": "eliminer", "cible": "$elimine2", "par": "gris", "entree": "prise:2", "disparition": "gomme", "outil_couleur": "#ff9ecb", "onomatopee": "SHLAK !", "zoom": 1.48, "penche": 5, "secousse": 34, "flash": 0.07, "palette": "suivante" },
+
+    { "t": "prise:7", "action": "bandeau", "texte": "{ELIMINE3}", "couleur_de": "$elimine3" },
+    { "t": "prise:7", "action": "eliminer", "cible": "$elimine3", "par": "gris", "entree": "prise:2", "disparition": "eclats", "onomatopee": "CRAC !", "zoom": 1.48, "penche": 5, "secousse": 34, "flash": 0.07, "palette": "suivante" },
+
+    { "t": "prise:8", "action": "bandeau", "texte": "{ELIMINE4}", "couleur_de": "$elimine4" },
+    { "t": "prise:8", "action": "eliminer", "cible": "$elimine4", "par": "gris", "entree": "prise:2", "disparition": "degonflage", "onomatopee": "PFFF !", "zoom": 1.48, "penche": 5, "secousse": 34, "flash": 0.07, "palette": "suivante" },
+
+    { "t": "prise:9", "action": "bandeau", "texte": "ET {ELIMINE5}...", "couleur_de": "$elimine5" },
+    { "t": "prise:9", "action": "pose", "cibles": ["$elimine5"], "balance": [0, 0], "tremble": 9 },
+
+    { "t": "prise:10", "action": "bandeau", "texte": "ÉLIMINÉ", "couleur_de": "$elimine5" },
+    { "t": "prise:10", "action": "eliminer", "cible": "$elimine5", "par": "gris", "entree": "prise:2", "disparition": "flaque", "onomatopee": "PLOF !", "zoom": 1.48, "penche": 5, "secousse": 34, "flash": 0.07, "palette": "suivante" },
+
+    { "t": "prise:11", "action": "plan", "plan": "fuite" },
+    { "t": "prise:11", "action": "bandeau", "texte": "LE {GAGNANT} FUIT !", "couleur_de": "$gagnant" },
+    { "t": "prise:11", "action": "camera", "fin": "prise:12", "zoom": [1.02, 1.06] },
+    { "t": "prise:11", "action": "lignes_vitesse", "fin": "prise:12", "nombre": 26, "opacite": 0.7, "centre": [540, 880] },
+    { "t": "prise:11", "action": "deplacer", "cibles": ["g1", "g2", "g3", "g4", "g5"], "duree": 1.5, "decalage": { "pieds_y": 260 } },
+    { "t": "prise:11", "action": "deplacer", "cibles": ["$gagnant"], "duree": 1.5, "decalage": { "pieds_y": 170 } },
+
+    { "t": "prise:12", "action": "plan", "plan": "gros_plan" },
+    { "t": "prise:12", "action": "bandeau", "texte": "C'ÉTAIT TOI ?" },
+    { "t": "prise:12", "action": "camera", "fin": "fin", "zoom": [1.04, 1.12] },
+    { "t": "prise:12+0.48", "action": "main", "acteur": "gris", "couleur": "#b9b6bd", "duree": 1.3, "epaule": [1300, 1750], "de": [1250, 1450], "vers": [750, 1390], "epaisseur": 110 },
+
+    { "t": "prise:13", "action": "bandeau", "texte": "DIS-MOI TA COULEUR" },
+    { "t": "prise:13", "action": "pose", "cibles": ["$gagnant"], "pose": "peur" },
+    { "t": "prise:13", "action": "texte", "fin": "fin", "texte": "COMMENTE ▼", "x": 495, "y": 700, "taille": 90, "rot": -4, "contour": 18 }
+  ],
+  "couverture": {
+    "t": "prise:2+0.9",
+    "sans": ["bandeau", "pastilles", "texte", "camera"],
+    "titre": {
+      "y": 330, "hauteur": 470, "fond": "#14081f", "bord": "#ffe14d",
+      "lignes": [
+        { "texte": "CHOISIS TA", "taille": 160, "couleur": "#ffffff", "dy": 190 },
+        { "texte": "COULEUR", "taille": 250, "couleur": "#ffe14d", "dy": 400 }
+      ]
+    }
+  }
+}

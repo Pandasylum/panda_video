@@ -1,0 +1,167 @@
+{
+  "id": "mois_naissance",
+  "format": {
+    "largeur": 1080, "hauteur": 1920, "ips": 30,
+    "zone_sure": { "haut": 220, "bas": 440, "gauche": 60, "droite": 150 }
+  },
+  "audio": {
+    "voix": "../ElevenLabs_2026-11-30T20_11_11_Voix d'histoire courte_gen_s50_sim75_v4.mp3",
+    "silence_db": -35, "silence_min_s": 0.08,
+    "pistes": [
+      { "fichier": "../sons/musique_earshot.wav", "debut": 0, "volume": [[0, 0.3], ["fin-0.5", 0.3], ["fin", 0]] },
+      { "fichier": "../sons/hit_punch.wav", "sur": "trappe", "decalage": -0.01, "volume": 0.55 }
+    ]
+  },
+  "camera": { "rotation_max_deg": 8, "secousse_max_px": 40, "zoom_min": 1.0 },
+  "style": {
+    "encre": "#14081f", "blanc": "#ffffff", "contour": 16,
+    "ombre_dure": 0.24,
+    "ombre": { "couleur": "#14081f", "opacite": 0.35, "decalage": 30 },
+    "trame": { "couleur": "#14081f", "opacite": 0.09, "pas": 24, "rayon": 4, "angle": 25 },
+    "police": "Anton, Impact, sans-serif",
+    "bandeau": { "y": 335, "taille": 120, "couleur": "#ffe14d" },
+    "trappe": {
+      "alerte": "#ff1d3d",
+      "lave": { "fond": "#ff2bd6", "clair": "#ff8cf0", "coeur": "#ffe3fb" },
+      "dalle": { "epaisseur": 12, "contour": 10 },
+      "texte": { "taille": 80, "marge": 12, "bande": 78 },
+      "chute": { "gravite": 2600, "duree": 0.5 },
+      "survie": { "etoiles": "#ffe14d", "halo": "#7dff4d" }
+    }
+  },
+  "modeles": {
+    "bonhomme": { "type": "bonhomme", "taille_m": 1.7 }
+  },
+  "acteurs": {
+    "janvier": { "modele": "bonhomme", "couleur": "#f4313f" },
+    "fevrier": { "modele": "bonhomme", "couleur": "#2e8bff" },
+    "mars": { "modele": "bonhomme", "couleur": "#ff7a00" },
+    "avril": { "modele": "bonhomme", "couleur": "#1fa84f" },
+    "mai": { "modele": "bonhomme", "couleur": "#ffd60a" },
+    "juin": { "modele": "bonhomme", "couleur": "#ff6ec7" },
+    "juillet": { "modele": "bonhomme", "couleur": "#5b2be0" },
+    "aout": { "modele": "bonhomme", "couleur": "#0a8f7a" },
+    "septembre": { "modele": "bonhomme", "couleur": "#8b2cf5" },
+    "octobre": { "modele": "bonhomme", "couleur": "#c1121f" },
+    "novembre": { "modele": "bonhomme", "couleur": "#e0189d" },
+    "decembre": { "modele": "bonhomme", "couleur": "#00a9d6" }
+  },
+  "decors": {
+    "salle": {
+      "type": "arene",
+      "fond": ["#1d0b66", "#4a1cc4", "#7b2ff7"],
+      "rayons": { "nombre": 24, "couleur": "#ffffff", "opacite": 0.1, "largeur": 0.09, "vitesse": 0.15 },
+      "plateau": { "x0": 36, "y0": 410, "x1": 954, "y1": 1496, "couleur": "#2b1180", "bord": "#8a5cff", "boulons": "#ffe14d" }
+    }
+  },
+  "plans": {
+    "grille": {
+      "decor": "salle",
+      "echelle": { "horizon_y": -30000, "hauteur_oeil_m": 380 },
+      "camera": { "zoom": 1.0, "rot": 0 },
+      "grille": { "x0": 60, "y0": 430, "w": 276, "h": 246, "ecart_x": 21, "ecart_y": 16 },
+      "placement": [
+        { "acteur": "janvier", "x": 198, "pieds_y": 665, "pose": "peur", "vitesse": 14, "balance": [3, 9] },
+        { "acteur": "fevrier", "x": 495, "pieds_y": 665, "pose": "peur", "vitesse": 14, "balance": [3, 9] },
+        { "acteur": "mars", "x": 792, "pieds_y": 665, "pose": "peur", "vitesse": 14, "balance": [3, 9] },
+        { "acteur": "avril", "x": 198, "pieds_y": 927, "pose": "peur", "vitesse": 14, "balance": [3, 9] },
+        { "acteur": "mai", "x": 495, "pieds_y": 927, "pose": "peur", "vitesse": 14, "balance": [3, 9] },
+        { "acteur": "juin", "x": 792, "pieds_y": 927, "pose": "peur", "vitesse": 14, "balance": [3, 9] },
+        { "acteur": "juillet", "x": 198, "pieds_y": 1189, "pose": "peur", "vitesse": 14, "balance": [3, 9] },
+        { "acteur": "aout", "x": 495, "pieds_y": 1189, "pose": "peur", "vitesse": 14, "balance": [3, 9] },
+        { "acteur": "septembre", "x": 792, "pieds_y": 1189, "pose": "peur", "vitesse": 14, "balance": [3, 9] },
+        { "acteur": "octobre", "x": 198, "pieds_y": 1451, "pose": "peur", "vitesse": 14, "balance": [3, 9] },
+        { "acteur": "novembre", "x": 495, "pieds_y": 1451, "pose": "peur", "vitesse": 14, "balance": [3, 9] },
+        { "acteur": "decembre", "x": 792, "pieds_y": 1451, "pose": "peur", "vitesse": 14, "balance": [3, 9] }
+      ]
+    }
+  },
+  "planche_colonnes": 6,
+  "planche": [
+    {"t": 0.6, "texte": "départ"},
+    {"t": 2.3, "texte": "MARS clignote"},
+    {"t": 2.74, "texte": "MARS tombe"},
+    {"t": 2.95, "texte": "lave"},
+    {"t": 7.4, "texte": "5 trous"},
+    {"t": 6.0, "texte": "10 trous"},
+    {"t": 13.6, "texte": "tremblent"},
+    {"t": 14.6, "texte": "zoom serré"},
+    {"t": 15.1, "texte": "JUIN tombe"},
+    {"t": 15.9, "texte": "vers SEPT."},
+    {"t": 16.9, "texte": "SEPT. survit"},
+    {"t": 18.7, "texte": "plan large"}
+  ],
+  "evenements": [
+    {"t": 0, "action": "plan", "plan": "grille"},
+    {"t": 4.784, "action": "trappe", "case": [0, 0], "perso": "janvier", "texte": "JANVIER", "couleur": "#1fe0c8"},
+    {"t": 11.05, "action": "trappe", "case": [1, 0], "perso": "fevrier", "texte": "FÉVRIER", "couleur": "#ffe14d"},
+    {"t": 2.616, "action": "trappe", "case": [2, 0], "perso": "mars", "texte": "MARS", "couleur": "#1fe0c8"},
+    {"t": 9.265, "action": "trappe", "case": [0, 1], "perso": "avril", "texte": "AVRIL", "couleur": "#ffe14d"},
+    {"t": 7.138, "action": "trappe", "case": [1, 1], "perso": "mai", "texte": "MAI", "couleur": "#1fe0c8"},
+    {"t": 14.973, "action": "trappe", "case": [2, 1], "perso": "juin", "texte": "JUIN", "couleur": "#ffe14d", "clignote": {"debut": 12.617, "fin": 14.85, "periode": 0.3}, "tremble": [[12.617, 14.973, 9]]},
+    {"t": 3.214, "action": "trappe", "case": [0, 2], "perso": "juillet", "texte": "JUILLET", "couleur": "#1fe0c8"},
+    {"t": 10.003, "action": "trappe", "case": [1, 2], "perso": "aout", "texte": "AOÛT", "couleur": "#ffe14d"},
+    {"t": 16.55, "action": "trappe_survie", "case": [2, 2], "perso": "septembre", "texte": "SEPTEMBRE", "couleur": "#1fe0c8", "clignote": {"debut": 12.617, "fin": 16.45, "periode": 0.3}, "tremble": [[12.617, 16.55, 9]]},
+    {"t": 10.474, "action": "trappe", "case": [0, 3], "perso": "octobre", "texte": "OCTOBRE", "couleur": "#ffe14d"},
+    {"t": 5.481, "action": "trappe", "case": [1, 3], "perso": "novembre", "texte": "NOVEMBRE", "couleur": "#1fe0c8"},
+    {"t": 7.645, "action": "trappe", "case": [2, 3], "perso": "decembre", "texte": "DÉCEMBRE", "couleur": "#ffe14d"},
+
+    {"t": 0, "action": "bandeau", "texte": "CHERCHE TON MOIS"},
+    {"t": 1.03, "action": "bandeau", "texte": "LE SOL VA S'OUVRIR !"},
+    {"t": 2.616, "action": "bandeau", "texte": "IL EN RESTE 11"},
+    {"t": 3.214, "action": "bandeau", "texte": "IL EN RESTE 10"},
+    {"t": 4.784, "action": "bandeau", "texte": "IL EN RESTE 9"},
+    {"t": 5.481, "action": "bandeau", "texte": "IL EN RESTE 8"},
+    {"t": 7.138, "action": "bandeau", "texte": "IL EN RESTE 7"},
+    {"t": 7.645, "action": "bandeau", "texte": "IL EN RESTE 6"},
+    {"t": 9.265, "action": "bandeau", "texte": "IL EN RESTE 5"},
+    {"t": 10.003, "action": "bandeau", "texte": "IL EN RESTE 4"},
+    {"t": 10.474, "action": "bandeau", "texte": "IL EN RESTE 3"},
+    {"t": 11.05, "action": "bandeau", "texte": "IL EN RESTE 2"},
+    {"t": 12.617, "action": "bandeau", "texte": "JUIN… ET SEPTEMBRE"},
+    {"t": 14.973, "action": "bandeau", "texte": "JUIN ÉLIMINÉ", "couleur_de": "juin"},
+    {"t": 16.55, "action": "bandeau", "texte": "SEPTEMBRE SURVIT !", "couleur_de": "septembre"},
+    {"t": 17.84, "action": "bandeau", "texte": "ENVOIE ÇA À TON AMI ÉLIMINÉ"},
+
+    {"t": 2.616, "action": "camera", "duree": 0.25, "secousse": [14, 0]},
+    {"t": 2.616, "action": "flash", "duree": 0.06, "couleur": "#ff2bd6", "opacite": 0.22},
+    {"t": 3.214, "action": "camera", "duree": 0.25, "secousse": [14, 0]},
+    {"t": 3.214, "action": "flash", "duree": 0.06, "couleur": "#ff2bd6", "opacite": 0.22},
+    {"t": 4.784, "action": "camera", "duree": 0.25, "secousse": [14, 0]},
+    {"t": 4.784, "action": "flash", "duree": 0.06, "couleur": "#ff2bd6", "opacite": 0.22},
+    {"t": 5.481, "action": "camera", "duree": 0.25, "secousse": [14, 0]},
+    {"t": 5.481, "action": "flash", "duree": 0.06, "couleur": "#ff2bd6", "opacite": 0.22},
+    {"t": 7.138, "action": "camera", "duree": 0.25, "secousse": [14, 0]},
+    {"t": 7.138, "action": "flash", "duree": 0.06, "couleur": "#ff2bd6", "opacite": 0.22},
+    {"t": 7.645, "action": "camera", "duree": 0.25, "secousse": [14, 0]},
+    {"t": 7.645, "action": "flash", "duree": 0.06, "couleur": "#ff2bd6", "opacite": 0.22},
+    {"t": 9.265, "action": "camera", "duree": 0.25, "secousse": [14, 0]},
+    {"t": 9.265, "action": "flash", "duree": 0.06, "couleur": "#ff2bd6", "opacite": 0.22},
+    {"t": 10.003, "action": "camera", "duree": 0.25, "secousse": [14, 0]},
+    {"t": 10.003, "action": "flash", "duree": 0.06, "couleur": "#ff2bd6", "opacite": 0.22},
+    {"t": 10.474, "action": "camera", "duree": 0.25, "secousse": [14, 0]},
+    {"t": 10.474, "action": "flash", "duree": 0.06, "couleur": "#ff2bd6", "opacite": 0.22},
+    {"t": 11.05, "action": "camera", "duree": 0.25, "secousse": [14, 0]},
+    {"t": 11.05, "action": "flash", "duree": 0.06, "couleur": "#ff2bd6", "opacite": 0.22},
+
+    {"t": 12.617, "action": "camera", "fin": 14.85, "zoom": [1.0, 1.55], "rot": [0, -2.5], "centre": [[540, 960], [792, 946]], "secousse": [4, 14]},
+    {"t": 14.973, "action": "camera", "duree": 0.3, "zoom": [1.55, 1.85], "rot": [-2.5, 5], "centre": [[792, 946], [792, 820]], "secousse": [34, 0]},
+    {"t": 14.973, "action": "flash", "duree": 0.07},
+    {"t": 14.973, "action": "texte", "duree": 0.7, "texte": "SPLOUCH !", "x": 540, "y": 1000, "taille": 190, "couleur": "#ff2bd6", "rot": -8, "contour": 26},
+    {"t": 15.72, "action": "camera", "fin": 16.5, "zoom": [1.85, 1.5], "rot": [5, -2], "centre": [[792, 820], [792, 1077]]},
+    {"t": 16.55, "action": "camera", "duree": 0.5, "zoom": [1.5, 1.3], "rot": [-2, 0], "centre": [[792, 1077], [792, 1000]]},
+    {"t": 16.55, "action": "texte", "duree": 0.8, "texte": "OUF !", "x": 540, "y": 640, "taille": 220, "couleur": "#ffe14d", "rot": 7, "contour": 26},
+    {"t": 17.84, "action": "camera", "fin": 18.5, "zoom": [1.3, 1.0], "rot": [0, 0], "centre": [[792, 1000], [540, 960]]}
+  ],
+  "couverture": {
+    "t": 6.0,
+    "sans": ["bandeau", "texte", "camera"],
+    "titre": {
+      "y": 226, "hauteur": 200, "fond": "#14081f", "bord": "#ffe14d",
+      "lignes": [
+        { "texte": "TON MOIS DE", "taille": 66, "couleur": "#ffffff", "dy": 92 },
+        { "texte": "NAISSANCE", "taille": 92, "couleur": "#ff2bd6", "dy": 172 }
+      ]
+    }
+  }
+}

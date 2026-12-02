@@ -1,0 +1,157 @@
+usage: earshot [-h] [--threads THREADS] [--version] <command> ...
+
+earshot makes sound effects from a request in words (make, sounds, recipe,
+pack; no model, no network) and listens to sound files for you: describe,
+match, rank, find, compare, realness, timeline, sheet, critique and measure
+(the listening commands need the listen extra).
+
+positional arguments:
+  <command>
+    make             make a sound from a request in words (or a whole set from
+                     a spec)
+    sounds           the catalogue of sounds `earshot make` can make
+    recipe           recipes: sounds the catalogue lacks, built from its parts
+                     (the form, examples, the cookbook)
+    build            build a sound the catalogue lacks from its recorded
+                     parts: draft, render, hear, tune (writes the sound and
+                     its recipe)
+    pack             many sounds in one file with a map (an audio sprite for
+                     the web and games)
+    describe         what does a sound sound like: calibrated tags, AudioSet
+                     labels, measurements
+    match            how well does a sound match a text description
+                     (calibrated z + verdict)
+    rank             rank sound files by how well they match a description
+    find             find the best moments for a description inside a long
+                     recording (sample trims)
+    compare          nearest reference recordings, typicality and feature
+                     differences
+    ab               A/B two sounds (or two trims): closer to a description /
+                     references, differences in words
+    realness         real recording / pro-produced audio vs code-synthesized
+                     sound
+    timeline         listen through a soundtrack / film: events, sections,
+                     loudness, beats, sync
+    sheet            annotated PNG of a soundtrack / film: frames,
+                     spectrogram, events, loudness, sync
+    critique         (needs the listen extra)
+    profile          build a launch-sound reference profile from your own
+                     reference films
+    forge            make sounds in code and improve them by listening (recipe
+                     + critic + search)
+    fit              translate a recording into code: fit a model, write a
+                     forge recipe, resynthesis + spectrogram + quality
+                     (analysis by synthesis)
+    sfx              render one sound of the shipped bank by id, aimed at the
+                     picture; audit any sound effect (no models)
+    kit              a film's sound kit: one bank sound per role, rendered to
+                     takes with measured sync points (no models)
+    gallery          one static HTML page of forge results: players,
+                     spectrograms, numbers, recipes
+    measure          objective measurements only (loudness, peaks, envelope,
+                     spectrum; no models)
+    llm              optional audio-LLM critique (Gemini; needs your key +
+                     --yes-upload)
+    mcp              run earshot as an MCP server (stdio) for coding agents
+    doctor           check the install, models and CPU settings
+
+options:
+  -h, --help         show this help message and exit
+  --threads THREADS  CPU threads for torch and BLAS (default: EARSHOT_THREADS
+                     or min(4, cores/2))
+  --version          show program's version number and exit
+===== MAKE
+usage: earshot make [-h] [-o OUTPUT] [--spec SPEC] [--set SET_NAME]
+                    [--format FORMAT] [--sprite SPRITE] [--sound SOUND]
+                    [--recipe RECIPE] [--n N] [--seed SEED] [--theme THEME]
+                    [--pitch PITCH] [--dur DUR] [--voice VOICE]
+                    [--material MATERIAL] [--events EVENTS] [--bright BRIGHT]
+                    [--hard HARD] [--ring RING] [--size SIZE] [--space SPACE]
+                    [--width WIDTH] [--energy ENERGY] [--motion MOTION]
+                    [--lufs LUFS] [--mono] [--no-loop] [--listen] [--json]
+                    [--out OUT] [--threads THREADS]
+                    [want]
+
+positional arguments:
+  want                  the request in words, e.g. "a soft success sound for a
+                        finance app"
+
+options:
+  -h, --help            show this help message and exit
+  -o OUTPUT, --output OUTPUT
+                        the file to write; its extension picks the format
+                        (wav, flac, ogg, mp3, m4a, webm). With --spec: the
+                        folder
+  --spec SPEC           a JSON file of a whole set: {"set": "ui", "format":
+                        "webm,mp3", "sounds": [{"name": "tap", "want": "a soft
+                        tap"}, ...]}; docs/MAKE.md has every field. Re-running
+                        a spec into the same folder rewrites its files and
+                        manifest.json
+  --set SET_NAME        a ready-made set: ui, game, arcade or film (one
+                        family, one call)
+  --format FORMAT       with --spec / --set: the format of the set, or several
+                        with commas (webm,mp3: every sound in each; a browser
+                        plays the first it can). ogg = Vorbis, webm = Opus,
+                        m4a = AAC, mp3; wav and flac are lossless. Loops: not
+                        mp3 or m4a (their padding leaves a gap at the seam)
+  --sprite SPRITE       with --spec / --set: also pack the set into this one
+                        file with a map
+  --sound SOUND         a design id from `earshot sounds` instead of (or on
+                        top of) the words
+  --recipe RECIPE       a sound built from the catalogue's parts: a JSON file
+                        of a recipe, - to read it from standard input, or the
+                        name of a cookbook recipe (`earshot recipe --example`
+                        shows the form); the words, if given, say what it is
+                        for --listen
+  --n N                 how many takes (file_1 .. file_n)
+  --seed SEED
+  --theme THEME         a theme preset (soft, glass, wood, felt, tine, metal,
+                        electric, digital, retro): the voice, key and room of
+                        tonal figures; a set with a theme named plays its
+                        figures on that instrument, without one its sounds of
+                        real things
+  --pitch PITCH         a note (C5) or Hz
+  --dur DUR             seconds, up to 120: how long a figure of notes sounds
+                        (damped by the hand to end there; a figure rings no
+                        longer than it rings), the hold of a pad, the length
+                        of an ambience (shorter than its shortest loop: a cut,
+                        not a loop, unless the words say "loop") or a whoosh;
+                        a sound learned from recordings within 0.6 to 1.8
+                        times its natural length; a music loop keeps whole
+                        bars; a counted action ("three knocks", footsteps) is
+                        spread over it; a single struck sound (a tap, a hit)
+                        rings as it rings: it ignores --dur and says so
+  --voice VOICE         the instrument or patch of a tonal sound, played only
+                        when named here or in the words: marimba (the figures'
+                        own voice), harp, pizzicato and felt_piano are real
+                        instruments learned note by note; kalimba,
+                        glockenspiel, vibraphone, soft_pluck ... are models
+  --material MATERIAL   what a tap, click or knock is made of
+  --events EVENTS       a thing a person does several times in a row
+                        (footsteps, a knock, typing, coins, keys, clinking
+                        glasses, a dog barking): 1 = one event, 2 or more =
+                        the action with that many (any other one-shot: a row
+                        of that many in one file); default: as the words say
+                        ("three knocks", "clapping, 4 seconds")
+  --bright BRIGHT       -1 .. 1, 0 = as designed
+  --hard HARD           -1 .. 1, 0 = as designed
+  --ring RING           -1 .. 1, 0 = as designed
+  --size SIZE           -1 .. 1, 0 = as designed
+  --space SPACE         -1 .. 1, 0 = as designed
+  --width WIDTH         -1 .. 1, 0 = as designed
+  --energy ENERGY       -1 .. 1, 0 = as designed
+  --motion MOTION       -1 .. 1, 0 = as designed
+  --lufs LUFS           momentary-max loudness instead of a -1 dBFS peak
+  --mono
+  --no-loop             an ambience once, with a fade in and out, instead of a
+                        seamless loop
+  --listen              also rank by how each design sounds (CLAP against the
+                        sound atlas) and say what the result is heard as
+                        (loads the model: 20-40 s)
+  --json                print the full result as JSON
+  --out OUT             also write the JSON result to this file
+  --threads THREADS     CPU threads for torch and BLAS (also accepted before
+                        the command; default EARSHOT_THREADS or min(4,
+                        cores/2))
+===== PKG
+C:\Users\kev-k\AppData\Local\Programs\Python\Python312\Lib\site-packages\earshot

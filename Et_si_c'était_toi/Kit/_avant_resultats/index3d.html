@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Et si c'était toi ?</title>
+<style>
+@font-face{font-family:Osw;font-weight:700;src:url(node_modules/@fontsource/oswald/files/oswald-latin-700-normal.woff2)}
+@font-face{font-family:Osw;font-weight:600;src:url(node_modules/@fontsource/oswald/files/oswald-latin-600-normal.woff2)}
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+.stage{position:relative;width:100vw;max-width:calc(100vh*9/16);height:100vh;max-height:calc(100vw*16/9);margin:auto;overflow:hidden;container-type:inline-size;background:#05040c;font-family:Osw,Impact,sans-serif}
+#scene{position:absolute;inset:0;width:100%;height:100%;shape-rendering:geometricPrecision}
+#tint{position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,#3a0d2e,#0d1a4a);mix-blend-mode:multiply;opacity:0}
+#shade{position:absolute;inset:0;pointer-events:none;background:
+ radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 42%,rgba(0,0,0,.6) 100%),
+ linear-gradient(to bottom,rgba(5,4,12,.55) 0%,rgba(5,4,12,0) 18%,rgba(5,4,12,0) 52%,rgba(5,4,12,.78) 100%)}
+#grade{position:absolute;inset:0;pointer-events:none;mix-blend-mode:soft-light;opacity:0}
+#tex{position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay;opacity:0;background-size:100% 100%}
+#flick{position:absolute;inset:0;pointer-events:none;background:#000;opacity:0}
+#grain{position:absolute;inset:-2%;pointer-events:none;mix-blend-mode:overlay;opacity:0;background-size:23.7cqw 23.7cqw}
+#hud{position:absolute;top:9.6%;left:0;right:0;text-align:center;color:#fff;text-shadow:0 .3cqw 1.2cqw rgba(0,0,0,.8)}
+#hud .loc{font-weight:600;font-size:2.5cqw;letter-spacing:.42em;opacity:.85;text-transform:uppercase;padding-left:.42em}
+#hud .loc i{display:inline-block;width:1.6cqw;height:1.6cqw;border-radius:50%;background:#e8323a;margin-right:1.6cqw;vertical-align:.1cqw;box-shadow:0 0 1.6cqw #e8323a}
+#hud .clock{font-weight:700;font-size:7.4cqw;letter-spacing:.03em;line-height:1.1;margin-top:.8cqw;font-variant-numeric:tabular-nums;white-space:nowrap}
+#cnt{display:inline-block;font-size:.62em;vertical-align:.18em;margin-left:.35em;padding:.05em .35em;border-radius:.25em;background:rgba(10,6,16,.72);color:#e8323a;letter-spacing:.04em;text-shadow:none}
+#pill{position:absolute;top:18.4%;left:50%;white-space:nowrap;text-align:center;font-weight:700;color:#fff;background:rgba(10,8,20,.6);border:.35cqw solid rgba(232,50,58,.9);border-radius:6cqw;padding:1cqw 3.2cqw 1.1cqw 3.6cqw;opacity:0;box-shadow:0 .8cqw 2.4cqw rgba(0,0,0,.45);transform:translateX(-50%)}
+#pill .l1{display:block;font-size:2.5cqw;letter-spacing:.3em;padding-left:.3em;margin-bottom:.5cqw}
+#pill .l2{display:block;font-size:3.1cqw;letter-spacing:.12em}
+#vc{position:absolute;color:#fff;top:26%;left:15%;right:15%;opacity:0;text-align:center;background:rgba(8,6,16,.5);border-radius:3cqw;padding:1.1cqw 2cqw 1.5cqw;box-shadow:0 .8cqw 2.4cqw rgba(0,0,0,.45)}
+#vc .vt{font-weight:700;font-size:2.8cqw;letter-spacing:.2em;padding-left:.2em;margin-bottom:.8cqw;text-shadow:0 .3cqw 1cqw rgba(0,0,0,.8)}
+#vc .vb{position:relative;height:4cqw;border-radius:1.2cqw;background:rgba(255,255,255,.14);overflow:hidden;margin-top:.8cqw}
+#vc .vb i{position:absolute;left:0;top:0;bottom:0;border-radius:1.2cqw;width:0}
+#vc .vb b{position:absolute;left:1.6cqw;top:0;line-height:4cqw;font-size:2.8cqw;font-weight:700}
+#vc .vb em{position:absolute;right:1.6cqw;top:0;line-height:4cqw;font-size:3.3cqw;font-weight:700;font-style:normal;font-variant-numeric:tabular-nums}
+#vc .vb.w{box-shadow:0 0 0 .4cqw #fff}
+#cta{position:absolute;left:0;right:0;bottom:29.6%;text-align:center;font-weight:700;font-size:5.2cqw;letter-spacing:.14em;padding-left:.14em;color:#fff;-webkit-text-stroke:.8cqw #000;paint-order:stroke fill;text-shadow:0 .5cqw 1.6cqw rgba(0,0,0,.85);opacity:0}
+#cta .a{color:#ff8a2a}#cta .b{color:#4b86ff}
+#sub{position:absolute;left:4%;right:4%;bottom:31%;text-align:center;font-weight:700;font-size:9.8cqw;line-height:1.02;text-transform:uppercase;color:#fff;letter-spacing:.01em;
+ -webkit-text-stroke:1.1cqw #000;paint-order:stroke fill;text-shadow:0 .8cqw 2cqw rgba(0,0,0,.8);white-space:nowrap;transform-origin:50% 60%}
+#sub .r{color:#e8323a}#sub .a{color:#ff8a2a}#sub .b{color:#4b86ff}
+#btns{position:absolute;left:6%;right:6%;bottom:21.5%;display:flex;gap:3cqw;justify-content:center}
+.btn{flex:1;text-align:center;font-weight:700;font-size:4.3cqw;line-height:1.05;color:#fff;border-radius:3cqw;padding:1.7cqw 1cqw;text-transform:uppercase;opacity:0;box-shadow:0 1cqw 3cqw rgba(0,0,0,.5)}
+#bA{background:#ff8a2a}#bB{background:#3a77f5}
+.btn small{display:block;font-size:2.4cqw;font-weight:600;opacity:.9;letter-spacing:.2em;margin-bottom:.6cqw}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+</style></head>
+<body>
+<div class="stage" id="stage">
+<svg id="scene" viewBox="0 0 540 960" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="gNight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0820"/><stop offset="1" stop-color="#1c1340"/></linearGradient>
+<linearGradient id="gNight2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070612"/><stop offset="1" stop-color="#1a1236"/></linearGradient>
+<linearGradient id="gDusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1238"/><stop offset=".45" stop-color="#4a2358"/><stop offset=".8" stop-color="#b13a4c"/><stop offset="1" stop-color="#f08a42"/></linearGradient>
+<linearGradient id="gSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1d4c"/><stop offset="1" stop-color="#0b091e"/></linearGradient>
+<linearGradient id="gBeam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="rgba(255,225,140,.85)"/><stop offset="1" stop-color="rgba(255,225,140,0)"/></linearGradient>
+<radialGradient id="rGlow"><stop offset="0" stop-color="rgba(255,214,110,.9)"/><stop offset=".4" stop-color="rgba(255,190,80,.3)"/><stop offset="1" stop-color="rgba(255,190,80,0)"/></radialGradient>
+<radialGradient id="rGlowO"><stop offset="0" stop-color="rgba(255,150,60,.75)"/><stop offset="1" stop-color="rgba(255,120,60,0)"/></radialGradient>
+<radialGradient id="rGlowW"><stop offset="0" stop-color="rgba(235,245,200,.8)"/><stop offset="1" stop-color="rgba(235,245,200,0)"/></radialGradient>
+<radialGradient id="rRed"><stop offset="0" stop-color="rgba(255,50,60,.75)"/><stop offset="1" stop-color="rgba(255,40,60,0)"/></radialGradient>
+<radialGradient id="gVig"><stop offset=".55" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(0,0,0,.6)"/></radialGradient>
+<linearGradient id="gRim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="rgba(110,130,255,.22)"/><stop offset=".5" stop-color="rgba(110,130,255,0)"/></linearGradient>
+</defs>
+<g id="rig"><g id="root"></g><g id="atmo"></g></g>
+<rect id="fade" width="540" height="960" fill="#000" opacity="0"/>
+</svg>
+<div id="grade"></div>
+<div id="tint"></div>
+<div id="shade"></div>
+<div id="tex"></div>
+<div id="grain"></div>
+<div id="flick"></div>
+<div id="hud"><div class="loc"><i></i><span id="loc"></span></div><div class="clock"><span id="clock">00:00:00</span><span id="cnt" style="display:none"></span></div></div>
+<div id="pill"><span class="l1" id="pillEp"></span><span class="l2" id="pillTx">TU CHOISIS LA SUITE À LA FIN</span></div>
+<div id="vc"><div class="vt">VOUS AVEZ CHOISI</div><div class="vb" id="vbA"><i style="background:#ff8a2a"></i><b>A</b><em></em></div><div class="vb" id="vbB"><i style="background:#3a77f5"></i><b>B</b><em></em></div></div>
+<div id="sub"></div>
+<div id="cta">COMMENTE <span class="a">A</span> OU <span class="b">B</span></div>
+<div id="btns"><div class="btn" id="bA"><small>CHOIX A</small><span id="lA"></span></div><div class="btn" id="bB"><small>CHOIX B</small><span id="lB"></span></div></div>
+<div id="flash"></div>
+</div>
+<audio id="vo" src="voix.mp3"></audio>
+<script src="timing.js"></script>
+<script>if (!window.TIMING) document.write('<script src="timing_demo.js"><\/script>');   // kit seul : calage de démonstration</script>
+<script src="env.js"></script>
+<script src="core.js"></script>
+<script src="three.iife.js"></script>
+<script src="core3d.js"></script>
+<script src="decor_s9.js"></script>
+<script>document.write('<script src="' + (new URLSearchParams(location.search).get('scenes') || 'scenes3d.js').replace(/[^\w.\-\/]/g, '') + '"><\/script>');   // ?scenes=autre.js : un autre fichier de scènes (tests)</script>
+<script>
+/* ===== Moteur de page v3 =====
+Options lues dans CFG (toutes facultatives, valeurs par défaut entre parenthèses) :
+  fx (true)          false = rendu « v2 » sans les améliorations (comparaison)
+  tr ('fade')        transition par défaut entre plans : 'fade' | 'cut' | 'dip' | 'flash' | 'zoom'
+  trDur (.22)        durée des transitions en secondes
+  handheld (.6)      amplitude de la caméra à l'épaule (0 = fixe)
+  grain (.08)        intensité du grain (0 = aucun)
+  pill (true)        pastille « TU CHOISIS LA SUITE À LA FIN » ; pillT ([.5, 6.5]) ; pillText
+  counter            pastille compteur : [[t, 'NUIT 47'], [t2, 'NUIT 48']] (rien avant le 1er temps)
+  clock(t)           fonction qui renvoie le texte du chrono (sinon clockBase + t)
+  lightOff           temps du clignotement du chrono à l'extinction
+  tint(t)            fonction 0..1 : teinte rouge froide (échec du héros)
+  loop               temps de début du fondu de boucle (après la dernière syllabe) ; loopDur (1)
+  flashAt            liste de temps de flash blanc
+  — Ambiance terne et oppressante (validée le 19/11, lisibilité revue le 19/11 après-midi) —
+  sat (.74)          saturation (1 = couleurs d'origine ; plus bas = plus terne)
+  lift (.035)        remonte les noirs : le noir reste sombre mais on distingue ce qu'il y a dedans
+  shadows (1.05)     densité des ombres (1 = neutre ; plus haut = plus sombre)
+  grade (.4)         teinte froide ; gradeTop / gradeBottom (couleurs)
+  texture (.5)       texture de papier / pellicule fixe, usure (0 = aucune)
+  fog (.35)          brume qui dérive lentement (0 = aucune) ; fogColor ('170,180,200')
+  dust (.5)          poussières en suspension (0 = aucune)
+  flicker (.4)       légère respiration de l'exposition (0 = aucune)
+  figRim (.35)       liseré froid sur le personnage, pour qu'il se détache du fond sombre (0 = aucun ; un plan peut passer rim dans fig.set)
+  bloom (0)          halo autour des lumières (écarté le 19/11 : peu visible, rendu 2× plus long)
+  Par plan : fog, dust (remplacent la valeur globale pour ce plan).
+Options par plan (dans shots.push) : tr, trDur, et dans cam() : rot (degrés), steady (true = pas d'épaule).
+*/
+const FX = CFG.fx !== false;
+const TRD = CFG.trDur ?? .22, HH = FX ? (CFG.handheld ?? .6) : 0;
+const LOOPD = CFG.loopDur ?? 1;
+const DUR = (CFG.loop != null) ? CFG.loop + LOOPD + .05 : DURV;
+window.DUR_TOTAL = DUR;
+const root = document.getElementById('root'), rig = document.getElementById('rig'), fade = document.getElementById('fade');
+const tBuild = performance.now();
+const shotObjs = shots.map(s => { const g = el('g', { display: 'none' }, root), cam = el('g', {}, g); return { s, g, cam, upd: s.build(cam) }; });
+window.BUILD_MS = performance.now() - tBuild;
+shotObjs.forEach((o, i) => { o.s.t1 = o.s.t1 ?? (shots[i + 1] ? shots[i + 1].t0 : DUR + 1); });
+
+// ----- grain : une tuile de bruit générée une fois, décalée à chaque image -----
+const grainEl = document.getElementById('grain');
+(function () { const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'), im = x.createImageData(256, 256), r = rng(11);
+  for (let i = 0; i < im.data.length; i += 4) { const v = 128 + (r() + r() + r() - 1.5) * 120; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; }
+  x.putImageData(im, 0, 0); grainEl.style.backgroundImage = `url(${c.toDataURL()})`; })();
+
+// ----- ambiance : étalonnage terne (lisible), brume, poussières, texture, respiration de l'exposition -----
+const AM = k => FX ? (CFG[k] ?? { bloom: 0, sat: .74, lift: .035, shadows: 1.05, grade: .4, texture: .5, fog: .35, dust: .5, flicker: .4, figRim: .35 }[k]) : 0;
+(function () {
+  const defs = document.querySelector('#scene defs'), b = AM('bloom');
+  const f = el('filter', { id: 'post', x: '-5%', y: '-5%', width: '110%', height: '110%', 'color-interpolation-filters': 'sRGB' }, defs);
+  // couleurs éteintes (sat), noirs légèrement remontés (lift) pour garder les détails dans l'ombre, densité des ombres (shadows)
+  const sat = AM('sat'), gm = AM('shadows') || 1, lf = AM('lift');
+  const fn = (e, o) => `type="gamma" amplitude="${(1 - lf).toFixed(3)}" exponent="${e}" offset="${o.toFixed(3)}"`;
+  let h = `<feColorMatrix in="SourceGraphic" type="saturate" values="${sat || 1}" result="s"/>`
+    + `<feComponentTransfer in="s" result="g"><feFuncR ${fn(gm, lf)}/><feFuncG ${fn(gm, lf)}/><feFuncB ${fn(gm * .96, lf * 1.25)}/></feComponentTransfer>`;
+  if (b > 0) h += '<feComponentTransfer in="g" result="hi"><feFuncR type="linear" slope="2.3" intercept="-1.3"/><feFuncG type="linear" slope="2.3" intercept="-1.3"/><feFuncB type="linear" slope="2.3" intercept="-1.3"/></feComponentTransfer>'
+    + `<feGaussianBlur in="hi" stdDeviation="9" result="bl"/><feComponentTransfer in="bl" result="bl2"><feFuncA type="linear" slope="${b}"/></feComponentTransfer><feBlend in="g" in2="bl2" mode="screen"/>`;
+  f.innerHTML = h; if (FX) document.getElementById('rig').setAttribute('filter', 'url(#post)');
+  const gr = document.getElementById('grade');
+  gr.style.background = `linear-gradient(to bottom, ${CFG.gradeTop || '#5a6478'} 0%, rgba(128,128,128,0) 45%, ${CFG.gradeBottom || '#1c2a40'} 100%)`; gr.style.opacity = AM('grade');
+  // texture : taches basse fréquence + fibres + rayures, générée une fois
+  // 25/11 : générée en pleine résolution (1080 × 1920) et sans bande par ligne — en 270 × 480 étirée × 4, le bruit qui changeait à chaque ligne
+  //         dessinait des stries horizontales de 4 px sur toute l'image en HD. Restent : taches basse fréquence, grain fin, quelques rayures d'usure.
+  if (AM('texture') > 0) { const W = 1080, H = 1920, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'), im = x.createImageData(W, H), r = rng(5);
+    const LW = 136, LH = 241, lo = new Float32Array(LW * LH);   // taches : calculées sur une grille basse, interpolées (lisses, pas de bandes)
+    // vrai bruit 2D (valeurs aléatoires sur une grille, interpolation lissée) : noise1(x, graine) est 1D, une graine par ligne refaisait des bandes
+    const hs = (i, j, s) => { const r2 = rng(i * 7919 + j * 104729 + s * 1299709); return r2() * 2 - 1; }, sm = u => u * u * (3 - 2 * u);
+    const vn = (x, y, s) => { const i = Math.floor(x), j = Math.floor(y), u = sm(x - i), v = sm(y - j); return (hs(i, j, s) * (1 - u) + hs(i + 1, j, s) * u) * (1 - v) + (hs(i, j + 1, s) * (1 - u) + hs(i + 1, j + 1, s) * u) * v; };
+    for (let j = 0; j < LH; j++) for (let i = 0; i < LW; i++) lo[j * LW + i] = vn(i * .06, j * .06, 1) * 10 + vn(i * .2, j * .2, 2) * 4;
+    for (let j = 0; j < H; j++) { const fy = j / 8, y0 = Math.min(LH - 2, fy | 0), ty = fy - y0;
+      for (let i = 0; i < W; i++) { const fx = i / 8, x0 = Math.min(LW - 2, fx | 0), tx = fx - x0, k = y0 * LW + x0;
+        const s = (lo[k] * (1 - tx) + lo[k + 1] * tx) * (1 - ty) + (lo[k + LW] * (1 - tx) + lo[k + LW + 1] * tx) * ty;
+        const v = 128 + s + (r() - .5) * 12, p = (j * W + i) * 4; im.data[p] = im.data[p + 1] = im.data[p + 2] = v; im.data[p + 3] = 255; } }
+    x.putImageData(im, 0, 0); x.strokeStyle = 'rgba(255,255,255,.16)'; x.lineWidth = 1.2;
+    for (let k = 0; k < 14; k++) { x.beginPath(); const sx = r() * W, sy = r() * H; x.moveTo(sx, sy); x.lineTo(sx + (r() - .5) * 120, sy + 160 + r() * 480); x.stroke(); }
+    const te = document.getElementById('tex'); te.style.backgroundImage = `url(${c.toDataURL()})`; te.style.opacity = AM('texture'); }
+})();
+window.FIG_RIM = AM('figRim');   // lu par Fig.set() quand un plan ne précise pas rim
+// vignette (#shade) recalculée en image tramée : mêmes dégradés que le CSS, sans les bandes du 8 bits dans les noirs (24/11)
+(function () {
+  const W = 1080, H = 1920, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'), im = x.createImageData(W, H), r = rng(77);
+  const rx = W / 2 * Math.SQRT2, ry = .55 * H * Math.SQRT2;
+  const lin = v => v < .18 ? .55 * (1 - v / .18) : v < .52 ? 0 : .78 * (v - .52) / .48;
+  for (let j = 0; j < H; j++) { const a2 = lin(j / (H - 1)), dy = (j - .45 * H) / ry;
+    for (let i = 0; i < W; i++) { const t = Math.hypot((i - W / 2) / rx, dy), a1 = t < .42 ? 0 : .6 * Math.min(1, (t - .42) / .58);
+      const a = a1 + a2 * (1 - a1), k = a > 0 ? a2 * (1 - a1) / a : 0, p = (j * W + i) * 4, d = r() - .5;
+      im.data[p] = 5 * k + d; im.data[p + 1] = 4 * k + d; im.data[p + 2] = 12 * k + d; im.data[p + 3] = Math.max(0, Math.min(255, a * 255 + (r() + r() - 1) * 1.2)); } }
+  x.putImageData(im, 0, 0);
+  const sh = document.getElementById('shade'); sh.style.background = `url(${c.toDataURL()}) 0 0 / 100% 100%`;
+})();
+const atmo = document.getElementById('atmo');
+{ const fc = CFG.fogColor || '170,180,200', rg = el('radialGradient', { id: 'rFog' }, document.querySelector('#scene defs'));
+  [[0, .16], [.45, .08], [1, 0]].forEach(([o, a]) => el('stop', { offset: o, 'stop-color': `rgba(${fc},${a})` }, rg)); }
+const fogs = [0, 1, 2].map(i => el('ellipse', { rx: 460 - i * 60, ry: 210 - i * 30, fill: 'url(#rFog)' }, atmo));
+const motes = []; { const r = rng(23); for (let i = 0; i < 34; i++) motes.push({ e: el('circle', { r: .7 + r() * 2.2, fill: '#fff8e6', opacity: 0 }, atmo), x: r() * 560, y: r() * 980, s: .4 + r(), p: r() * 7, z: r() }); }
+const flickEl = document.getElementById('flick');
+function updAtmo(t, sh) {
+  const fg = FX ? (sh.fog ?? AM('fog')) : 0, du = FX ? (sh.dust ?? AM('dust')) : 0;
+  fogs.forEach((e, i) => A(e, { cx: 270 + Math.sin(t * .05 + i * 2.1) * 160 + noise1(t * .08, i) * 60, cy: [260, 560, 820][i] + noise1(t * .06, i + 7) * 40, opacity: fg * (.85 + .3 * noise1(t * .2, i + 3)) }));
+  motes.forEach(m => A(m.e, { cx: ((m.x + t * (4 + 6 * m.z) * m.s + noise1(t * .3 + m.p, 1) * 14) % 580 + 580) % 580 - 20, cy: ((m.y - t * (3 + 5 * m.z) * m.s + noise1(t * .25 + m.p, 2) * 18) % 1000 + 1000) % 1000 - 20, opacity: du * (.15 + .55 * Math.max(0, noise1(t * .7 + m.p * 3, 4))) * (.4 + .6 * m.z) }));
+  flickEl.style.opacity = AM('flicker') * .07 * (.5 + .5 * noise1(t * 7, 11)) * (.6 + .4 * noise1(t * 1.3, 12));
+}
+
+// ----- sous-titres -----
+const REDSET = new Set(RED);
+const chunks = [];
+TIMING.forEach(ph => {
+  const w = ph.words; let i = 0;
+  while (i < w.length) {
+    let j = i, len = 0;
+    while (j < w.length && j - i < 3 && len + w[j][0].length + (j > i ? 1 : 0) <= 13) { len += w[j][0].length + (j > i ? 1 : 0); j++; }
+    if (j === i) j = i + 1;
+    chunks.push({ words: w.slice(i, j).map(x => x[0]), start: w[i][1], pend: ph.end, last: j >= w.length });
+    i = j;
+  }
+});
+chunks.forEach((c, k) => { const nx = chunks[k + 1]; c.end = c.last || !nx ? c.pend + .15 : nx.start; });
+const subEl = document.getElementById('sub');
+function wordHTML(w) {
+  const key = w.toLowerCase().replace(/[^a-zàâçéèêëîïôûùüÿœ0-9-]/g, '');
+  let cls = REDSET.has(key) ? 'r' : '';
+  if (key === 'a' && w.startsWith('A')) cls = 'a'; if (key === 'b') cls = 'b';
+  return cls ? `<span class="${cls}">${w}</span>` : w;
+}
+let lastSub = -1;
+document.getElementById('lA').textContent = CFG.labelA; document.getElementById('lB').textContent = CFG.labelB;
+const hudLoc = document.getElementById('loc'), hudClock = document.getElementById('clock'), cntEl = document.getElementById('cnt');
+const pill = document.getElementById('pill'), tint = document.getElementById('tint');
+if (CFG.pillText) document.getElementById('pillTx').textContent = CFG.pillText;
+{ const pe = document.getElementById('pillEp'); if (CFG.pillEp) { pe.textContent = CFG.pillEp; pe.style.color = CFG.pillEpCol || '#fff'; } else pe.style.display = 'none'; }
+const bA = document.getElementById('bA'), bB = document.getElementById('bB'), flash = document.getElementById('flash');
+function fmt(sec) { sec = Math.floor(sec); const h = Math.floor(sec / 3600) % 24, m = Math.floor(sec / 60) % 60, s = sec % 60; return [h, m, s].map(x => String(x).padStart(2, '0')).join(':'); }
+const clockAt = t => CFG.clock ? CFG.clock(t) : fmt((CFG.clockBase || 0) + t);
+const shotAt = t => { let idx = 0; shotObjs.forEach((o, i) => { if (t >= o.s.t0) idx = i; }); return idx; };
+
+// dessine un plan au temps global t (op = opacité, zx = zoom d'entrée)
+function drawShot(i, t, op = 1, zx = 1) {
+  const o = shotObjs[i], lt = t - o.s.t0, d = o.s.t1 - o.s.t0;
+  const c = Object.assign({ z: 1, ox: 270, oy: 480, px: 0, py: 0, rot: 0 }, o.s.cam(lt, d));
+  let px = c.px, py = c.py, rot = c.rot;
+  if (HH && !c.steady) { const h = handheld(t, HH, i * 3.1); px += h.px; py += h.py; rot += h.rot; }
+  const z = c.z * zx * (HH && !c.steady ? 1 + .03 * HH : 1);
+  A(o.cam, { transform: `translate(${c.ox},${c.oy}) rotate(${rot}) scale(${z}) translate(${-c.ox},${-c.oy}) translate(${px},${py})` });
+  A(o.g, { display: 'inline', opacity: op });
+  const keep = window.__T; window.__T = t; o.upd(lt, t); window.__T = keep;
+}
+
+window.render = function (t) {
+  t = clamp(t, 0, DUR + .5); window.__T = t;
+  const idx = shotAt(t), cur = shotObjs[idx], lt = t - cur.s.t0;
+  const loopK = CFG.loop != null ? easeInOut(prog(t, CFG.loop, CFG.loop + LOOPD)) : 0;
+  const vis = new Set([idx]);
+  // transition d'entrée du plan courant
+  const tr = FX ? (cur.s.tr ?? CFG.tr ?? 'fade') : 'legacy', td = cur.s.trDur ?? TRD;
+  let fadeOp = 0, flashOp = 0;
+  const inTr = idx > 0 && lt < td && (tr === 'fade' || tr === 'zoom');
+  if (loopK > 0) vis.add(0); if (inTr) vis.add(idx - 1);
+  shotObjs.forEach((o, i) => { if (!vis.has(i)) A(o.g, { display: 'none' }); });
+  if (loopK > 0 && idx !== 0) drawShot(0, 0, 1);
+  if (inTr) drawShot(idx - 1, t, 1);
+  const k = inTr ? easeInOut(lt / td) : 1;
+  drawShot(idx, t, (inTr ? k : 1) * (1 - loopK), tr === 'zoom' && inTr ? lerp(1.07, 1, easeOut(lt / td)) : 1);
+  if (idx === 0 && CFG.loop == null) fadeOp = 1 - prog(lt, 0, .45);
+  else if (tr === 'legacy') fadeOp = 1 - prog(lt, 0, .1);
+  else if (tr === 'dip') fadeOp = 1 - easeOut(prog(lt, 0, td * 1.6));
+  else if (tr === 'flash' && idx > 0) flashOp = .85 * (1 - easeOut(prog(lt, 0, td * 1.4)));
+  // fondu par le noir (25/11) : si le plan suivant entre en 'dip', le plan courant s'assombrit d'abord (sortie td, entrée td × 1,6)
+  const nx = shotObjs[idx + 1]; if (FX && nx && nx.s.tr === 'dip') { const tn = nx.s.trDur ?? TRD; fadeOp = Math.max(fadeOp, easeIn(prog(t, nx.s.t0 - tn, nx.s.t0))); }
+  (CFG.flashAt || []).forEach(f => { const d = t - f; if (d >= 0 && d < .4) flashOp = Math.max(flashOp, .9 * (1 - d / .4)); });
+  A(fade, { opacity: fadeOp }); flash.style.opacity = flashOp;
+  // grain : change 15 fois par seconde, calé sur les images (25/11 : à 24/s dans une vidéo à 30 i/s, il se figeait 1 image sur 5 → clignotement régulier)
+  if (FX && (CFG.grain ?? .08) > 0) { const r = rng(Math.floor(t * 15 + 1e-4) + 1); grainEl.style.opacity = CFG.grain ?? .08; grainEl.style.backgroundPosition = `${(r() * 256) | 0}px ${(r() * 256) | 0}px`; } else grainEl.style.opacity = 0;
+  updAtmo(t, cur.s);
+  tint.style.opacity = CFG.tint ? clamp(CFG.tint(t)) * .85 : 0;
+  // bandeau
+  const hudT = loopK > .5 ? 0 : t;
+  { const lc = shotObjs[loopK > .5 ? 0 : idx].s.loc; hudLoc.textContent = typeof lc === 'function' ? lc(t) : lc; }   // loc peut dépendre du temps (25/11)
+  const off = t - (CFG.lightOff ?? -9); const fl = (off > 0 && off < .6) ? (Math.sin(off * 90) > 0 ? .25 : 1) : 1;
+  hudClock.textContent = clockAt(hudT); hudClock.style.opacity = fl;
+  // pastille compteur
+  if (CFG.counter && CFG.counter.length && hudT >= CFG.counter[0][0]) {
+    let cur = CFG.counter[0]; CFG.counter.forEach(c => { if (hudT >= c[0]) cur = c; });
+    const d = hudT - cur[0], pop = d < .35 ? easeOutBack(d / .35) : 1, gl = d < .25 ? (rng(Math.floor(hudT * 40))() - .5) * 1.4 : 0;
+    cntEl.style.display = 'inline-block'; cntEl.textContent = '· ' + cur[1];
+    cntEl.style.transform = `translateX(${gl}cqw) scale(${lerp(1.5, 1, pop)})`;
+  } else cntEl.style.display = 'none';
+  // pastille de vote
+  if (CFG.pill !== false && FX) {
+    const [p0, p1] = CFG.pillT || [.5, 6.5], a = easeOut(prog(t, p0, p0 + .35)), b = 1 - prog(t, p1 - .4, p1);
+    pill.style.opacity = a * b; pill.style.transform = `translateX(-50%) translateY(${(1 - a) * -1.5}cqw) scale(${.9 + .1 * easeOutBack(a)})`;
+  } else pill.style.opacity = 0;
+  { const vc = document.getElementById('vc'), V = CFG.prevVote;
+  if (V && FX) {
+    const [v0, v1] = V.t || [.3, 4.4], a = easeOut(prog(t, v0, v0 + .35)), b = 1 - prog(t, v1 - .3, v1), g = easeOut(prog(t, v0 + .25, v0 + 1.4));
+    vc.style.opacity = a * b; vc.style.transform = `translateY(${(1 - a) * -1.5}cqw)`;
+    [['vbA', V.a, V.a >= V.b], ['vbB', V.b, V.b > V.a]].forEach(([id, v, w]) => { const r = document.getElementById(id); r.classList.toggle('w', w); r.querySelector('i').style.width = (v * g) + '%'; r.querySelector('em').textContent = Math.round(v * g) + ' %'; });
+  } else vc.style.opacity = 0; }
+  // EP5 : texte « COMMENTE A OU B » pendant l'appel final ; sous-titres remontés au-dessus pour ne pas le chevaucher
+  { const ce = document.getElementById('cta'), c0 = CFG.cta ?? 1e9, k = easeOut(prog(t, c0, c0 + .3));
+    ce.style.opacity = k * (1 - loopK); ce.style.transform = `scale(${lerp(.85, 1, easeOutBack(k))})`;
+    subEl.style.bottom = (t >= c0 - .25 ? 37 : 31) + '%'; }
+  // sous-titres
+  let kk = -1; for (let i = 0; i < chunks.length; i++) if (t >= chunks[i].start && t < chunks[i].end) { kk = i; break; }
+  if (kk < 0) { subEl.innerHTML = ''; subEl.style.transform = 'scale(1)'; subEl.style.opacity = 1; lastSub = -1; }
+  else {
+    const ch = chunks[kk];
+    if (kk !== lastSub) { subEl.innerHTML = ch.words.map(wordHTML).join(' '); lastSub = kk; }
+    if (FX) {
+      const p = clamp((t - ch.start) / .16), s = lerp(.72, 1, easeOutBack(p, 2.2));
+      const out = ch.last ? 1 - prog(t, ch.end - .1, ch.end) : 1;
+      subEl.style.transform = `translateY(${(1 - easeOut(p)) * 1.2}cqw) scale(${s})`;
+      subEl.style.opacity = Math.min(prog(t, ch.start, ch.start + .05), out);
+    } else { const p = clamp((t - ch.start) / .12); subEl.style.transform = `scale(${.82 + .18 * easeOut(p)})`; }
+  }
+  // boutons A/B
+  const named = (T) => (t > T[0] && t < T[1] ? .06 * Math.sin((t - T[0]) * 10) ** 2 + .05 : 0);
+  const btn = (el2, T0, pu, glowCol, ph) => {
+    const p = prog(t, T0, T0 + (FX ? .35 : .25)), both = t > CFG.both ? .04 * Math.sin(t * 8 + ph) : 0;
+    const s = FX ? lerp(.6, 1, easeOutBack(p, 2)) : .7 + .3 * easeOut(p);
+    el2.style.opacity = p * (1 - loopK); el2.style.transform = `scale(${s * (1 + pu + both)})`;
+    if (FX) el2.style.boxShadow = `0 1cqw 3cqw rgba(0,0,0,.5), 0 0 ${((pu + Math.max(0, both)) * 60).toFixed(1)}cqw ${glowCol}`;
+  };
+  btn(bA, CFG.btnT[0], named(CFG.pA), 'rgba(255,138,42,.9)', 0); btn(bB, CFG.btnT[1], named(CFG.pB), 'rgba(58,119,245,.9)', 1);
+};
+if (!location.search.includes('export')) {
+  const vo = document.getElementById('vo'); let t0 = null;
+  const loop = ts => { if (t0 === null) { t0 = ts; vo.play().catch(() => {}); } render(((ts - t0) / 1000) % DUR); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+} else {
+  // ?export&t=12.5 : image au temps donné (captures sans Python : shot.ps1) ; ?export&bench=60 : mesure de la durée de rendu par image
+  const Q = new URLSearchParams(location.search);
+  render(+(Q.get('t') || 0));
+  if (Q.has('bench')) {
+    const n = +Q.get('bench') || 60, ms = [], t0 = performance.now();
+    for (let i = 0; i < n; i++) { const a = performance.now(); render(i * DUR / n); ms.push(performance.now() - a); }
+    const tot = performance.now() - t0, s = ms.slice().sort((a, b) => a - b);
+    const out = { images: n, W: R3.W, H: R3.H, build_ms: Math.round(BUILD_MS), moyenne_ms: Math.round(tot / n), mediane_ms: Math.round(s[n >> 1]), max_ms: Math.round(s[n - 1]),
+      scenes: window.SCENES3D ? SCENES3D() : shots.length, gpu: (() => { try { const g = R3.r.getContext(), e = g.getExtension('WEBGL_debug_renderer_info'); return e ? g.getParameter(e.UNMASKED_RENDERER_WEBGL) : '?'; } catch (e) { return '?'; } })() };
+    const pre = document.createElement('pre'); pre.id = 'bench'; pre.textContent = 'BENCH ' + JSON.stringify(out); document.body.appendChild(pre); window.BENCH = out;
+  }
+}
+</script>
+</body></html>

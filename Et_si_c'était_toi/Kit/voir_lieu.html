@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Lieu</title>
+<style>
+body{margin:0;background:#101216;color:#cfd3da;font:13px "Segoe UI",sans-serif}
+h1{font-size:16px;font-weight:600;margin:12px 12px 4px} p{margin:0 12px 10px;color:#8b93a0}
+.g{display:flex;flex-wrap:wrap;gap:10px;padding:0 12px 12px;align-items:flex-start}
+figure{margin:0} figcaption{padding:3px 0;color:#aab} figcaption b{color:#e8323a;font-weight:600}
+img{display:block;border:1px solid #2a2e36}
+.err{color:#e8323a}
+</style></head>
+<body>
+<!-- voir_lieu.html?lieu=<id> : plan de dessus coté + tous les cadrages d'ancrage (personnages repères à leurs places).
+     Utilisé aussi par check_lieux (VOIR.report, VOIR.vue, VOIR.check) : vues de référence SANS personnages, état de repos, t = 0. -->
+<script src="core.js"></script>
+<script src="three.iife.js"></script>
+<script src="core3d.js"></script>
+<script src="decor_s9.js"></script>
+<script>
+const Q = new URLSearchParams(location.search), ID = Q.get('lieu') || 's9_salle_controle';
+document.write('<script src="lieux/' + ID + '.js"><\/script>');
+document.write('<script src="lieux/registre.js"><\/script>');
+</script>
+<script>
+(function () {
+const T = THREE, L = construireLieu(ID, {}), def = L.def, S = L.S;
+document.title = 'Lieu · ' + (def.nom || ID);
+const REF_W = 540, REF_H = 960, PPM = 80;   // vues d'ancrage 540×960 ; plan de dessus 80 px par mètre
+const cams = Object.keys(L.anchors).filter(n => L.anchors[n].cible), places = Object.keys(L.anchors).filter(n => L.anchors[n].pos);
+const refViews = ['dessus'].concat(cams.filter(n => L.anchors[n].ref));
+const persos = places.map((n, i) => { const h = new Hero3(S, { rim: .6, seed: i + 1, sweat: /intrus|fig|meneur|avance/.test(n) ? 0x6d7480 : undefined }); h.root.visible = false; h.set(Object.assign(place(n), { blink: 0 })); return h; });
+const setPersos = v => persos.forEach(h => h.root.visible = v);
+const repos = () => L.frame(def.tRepos ?? 0, {});
+const PLAN_MAT = new T.ShaderMaterial({ side: T.DoubleSide,
+  vertexShader: 'varying float vY; varying vec3 vN; void main(){ vec4 w = modelMatrix * vec4(position, 1.); vY = w.y; vN = normalize(mat3(modelMatrix) * normal); gl_Position = projectionMatrix * viewMatrix * w; }',
+  fragmentShader: 'varying float vY; varying vec3 vN; void main(){ float h = clamp(vY / 2.6, 0., 1.); vec3 c = mix(vec3(.13,.14,.17), vec3(.86,.88,.92), pow(h, .8)); c *= .75 + .25 * abs(vN.y); gl_FragColor = vec4(c, 1.); }' });
+
+function vueAncrage(n) {
+  const cam = new T.PerspectiveCamera(50, REF_W / REF_H, .05, 80); aim(cam, n);
+  return R3.vue(S, cam, REF_W, REF_H);
+}
+function vueDessus(overlay = true) {
+  const [x0, x1] = def.dims.x, [z0, z1] = def.dims.z, M = 34, w = Math.round((x1 - x0) * PPM), h = Math.round((z1 - z0) * PPM);
+  const cam = new T.OrthographicCamera(-(x1 - x0) / 2, (x1 - x0) / 2, (z1 - z0) / 2, -(z1 - z0) / 2, .1, 100);
+  cam.position.set((x0 + x1) / 2, 40, (z0 + z1) / 2); cam.up.set(0, 0, -1); cam.lookAt((x0 + x1) / 2, 0, (z0 + z1) / 2);
+  // vue de dessus en plan : sans plafond ni faisceaux, teinte selon la hauteur (sol sombre → hauts de murs clairs), légère couleur d'origine
+  const hid = []; S.traverse(o => { if ((o.userData.plafond || o.userData.ao || (o.material && o.material.isShaderMaterial)) && o.visible) { o.visible = false; hid.push(o); } });
+  const fog = S.fog, bg = S.background; S.fog = null; S.background = new T.Color(0x0b0c10);
+  S.overrideMaterial = PLAN_MAT;
+  const img = R3.vue(S, cam, w, h);
+  S.overrideMaterial = null; hid.forEach(o => o.visible = true); S.fog = fog; S.background = bg;
+  const c = document.createElement('canvas'); c.width = w + 2 * M; c.height = h + 2 * M; const x = c.getContext('2d');
+  x.fillStyle = '#0b0c10'; x.fillRect(0, 0, c.width, c.height); x.drawImage(img, M, M);
+  if (!overlay) return c;
+  const P = (px, pz) => [M + (px - x0) * PPM, M + (pz - z0) * PPM];
+  x.font = '11px Segoe UI, sans-serif'; x.textBaseline = 'middle';
+  // quadrillage 1 m et cotes
+  for (let v = Math.ceil(x0); v <= x1; v++) { const [a] = P(v, 0); x.strokeStyle = v === 0 ? 'rgba(255,255,255,.35)' : 'rgba(255,255,255,.1)'; x.beginPath(); x.moveTo(a, M); x.lineTo(a, M + h); x.stroke(); x.fillStyle = '#8b93a0'; x.textAlign = 'center'; x.fillText(v + '', a, M / 2); }
+  for (let v = Math.ceil(z0); v <= z1; v++) { const [, b] = P(0, v); x.strokeStyle = v === 0 ? 'rgba(255,255,255,.35)' : 'rgba(255,255,255,.1)'; x.beginPath(); x.moveTo(M, b); x.lineTo(M + w, b); x.stroke(); x.fillStyle = '#8b93a0'; x.textAlign = 'right'; x.fillText(v + '', M - 5, b); }
+  x.textAlign = 'left'; x.fillStyle = '#8b93a0'; x.fillText('x (m) →   z (m) ↓   nord = -z   1 carreau = 1 m', M, c.height - M / 2);
+  // cadrages : position de la caméra, champ horizontal, cible
+  const hf = Math.atan(Math.tan(25 * Math.PI / 180) * REF_W / REF_H);
+  const used = [], label = (s, lx, ly) => {   // étiquettes sans chevauchement (décalées vers le haut)
+    const w = x.measureText(s).width; let y = ly;
+    while (used.some(u => lx < u[0] + u[2] && lx + w > u[0] && Math.abs(y - u[1]) < 12)) y -= 12;
+    used.push([lx, y, w]); x.fillText(s, lx, y);
+  };
+  cams.forEach(n => {
+    const a = L.anchors[n], cp = a.cible, d = a.distance * Math.cos(a.hauteur);
+    // caméra hors du plan : ramenée sur le bord, le long de son axe (la distance réelle est dans l'étiquette)
+    let k = 1; const sx = Math.sin(a.angle), sz = Math.cos(a.angle);
+    if (sx > 1e-6) k = Math.min(k, (x1 - .05 - cp[0]) / (sx * d)); if (sx < -1e-6) k = Math.min(k, (x0 + .05 - cp[0]) / (sx * d));
+    if (sz > 1e-6) k = Math.min(k, (z1 - .05 - cp[2]) / (sz * d)); if (sz < -1e-6) k = Math.min(k, (z0 + .05 - cp[2]) / (sz * d));
+    const px = cp[0] + sx * d * Math.max(0, k), pz = cp[2] + sz * d * Math.max(0, k);
+    const [ax, ay] = P(px, pz), [tx, ty] = P(cp[0], cp[2]), dir = Math.atan2(ty - ay, tx - ax), R = Math.min(70, Math.max(30, Math.hypot(tx - ax, ty - ay)));
+    const col = a.ref ? '#e8323a' : '#d9a441';
+    x.fillStyle = col + '22'; x.strokeStyle = col + 'aa'; x.beginPath(); x.moveTo(ax, ay); x.arc(ax, ay, R, dir - hf, dir + hf); x.closePath(); x.fill(); x.stroke();
+    x.strokeStyle = col + '55'; x.setLineDash([3, 3]); x.beginPath(); x.moveTo(ax, ay); x.lineTo(tx, ty); x.stroke(); x.setLineDash([]);
+    x.fillStyle = col; x.beginPath(); x.arc(ax, ay, 3.5, 0, 7); x.fill(); x.beginPath(); x.arc(tx, ty, 2, 0, 7); x.fill();
+    label(n + (k < 1 ? ' (→ ' + a.distance + ' m)' : ''), ax + 6, ay - 7);
+  });
+  // lumières du décor (étoile de leur couleur)
+  S.traverse(o => { if (!o.isLight || o.isHemisphereLight || o.userData.env) return; let p = o; while (p) { if (p.userData.perso) return; p = p.parent; }
+    const v = new T.Vector3(); o.getWorldPosition(v); const [lx, ly] = P(v.x, v.z); x.fillStyle = '#' + o.color.getHexString(); x.strokeStyle = '#000';
+    x.beginPath(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 2.5 : 6, an = i * Math.PI / 5; x.lineTo(lx + Math.cos(an) * r, ly + Math.sin(an) * r); } x.closePath(); x.fill(); x.stroke(); });
+  // places des personnages (cercle 0,5 m, flèche = direction du regard)
+  places.forEach(n => {
+    const a = L.anchors[n], [px, py] = P(a.pos[0], a.pos[2]), ry = a.ry ?? 0;
+    x.strokeStyle = '#6fd0e8'; x.fillStyle = 'rgba(111,208,232,.18)'; x.beginPath(); x.arc(px, py, .25 * PPM, 0, 7); x.fill(); x.stroke();
+    x.beginPath(); x.moveTo(px, py); x.lineTo(px + Math.sin(ry) * .45 * PPM, py + Math.cos(ry) * .45 * PPM); x.stroke();
+    x.fillStyle = '#6fd0e8'; label(n, px + .27 * PPM, py + 9);
+  });
+  return c;
+}
+const png = c => c.toDataURL('image/png');
+// image de comparaison : écart moyen (0-255) et part des pixels qui changent de plus de 24
+function diff(a, b) {
+  const w = a.width, h = a.height, A = a.getContext('2d').getImageData(0, 0, w, h).data, B = b.getContext('2d').getImageData(0, 0, w, h).data;
+  const out = document.createElement('canvas'); out.width = w; out.height = h; const ox = out.getContext('2d'), O = ox.createImageData(w, h);
+  let sum = 0, big = 0;
+  for (let i = 0; i < A.length; i += 4) {
+    const d = (Math.abs(A[i] - B[i]) + Math.abs(A[i + 1] - B[i + 1]) + Math.abs(A[i + 2] - B[i + 2])) / 3; sum += d; if (d > 24) big++;
+    O.data[i] = d > 24 ? 232 : A[i] * .3; O.data[i + 1] = d > 24 ? 50 : A[i + 1] * .3; O.data[i + 2] = d > 24 ? 58 : A[i + 2] * .3; O.data[i + 3] = 255;
+  }
+  ox.putImageData(O, 0, 0);
+  return { moyenne: +(sum / (w * h)).toFixed(2), pct: +(100 * big / (w * h)).toFixed(3), carte: out };
+}
+const loadImg = src => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = src + '?v=' + Date.now(); });
+
+window.VOIR = {
+  report() {
+    return { id: ID, nom: def.nom, serie: def.serie, version: def.version, hash: L.hash, vues: refViews, ancrages: cams, places,
+      objets: L.empreinte.all.map(o => [o.h, o.d]), erreurs: LIEUX_ERREURS.filter(e => !e.startsWith('LIEU NON VALIDÉ') && !e.startsWith('LIEU MODIFIÉ')) };
+  },
+  // vue(n [, etat]) : etat = réglages d'état en plus du repos (ex. { moment: 'nuit', entree: .6 }), persos = true pour les repères
+  vue(n, etat, avecPersos) {
+    setPersos(false); L.frame(def.tRepos ?? 0, { etat });
+    if (avecPersos && n !== 'dessus') { const a = L.anchors[n]; let best = -1, bd = 2.5;
+      places.forEach((p, i) => { if (L.anchors[p].couche) return; const q = L.anchors[p].pos, d = Math.hypot(q[0] - a.cible[0], q[2] - a.cible[2]); if (d < bd) { bd = d; best = i; } });
+      persos.forEach((h, i) => h.root.visible = i === best); }
+    const c = n === 'dessus' ? vueDessus() : vueAncrage(n); setPersos(false); return png(c);
+  },
+  // artefacts : z-fighting (faces de boîtes alignées confondues, même orientation) et acné d'ombre (rayures qui disparaissent
+  // quand on éloigne les ombres de leur surface) sur chaque vue de référence
+  artefacts(seuilAcne = .3) {
+    setPersos(false); repos(); S.updateMatrixWorld(true);
+    const bx = []; L.empreinte.list.forEach(x => { const o = x.o; if (!o.isMesh || !o.visible || o.material.transparent || !/BoxGeometry/.test(o.geometry.type)) return;
+      const e = o.matrixWorld.elements; if (![0, 4, 8].every(i => [e[i], e[i + 1], e[i + 2]].filter(v => Math.abs(v) > 1e-4).length === 1)) return;
+      const m = o.material; bx.push({ d: x.d, b: new T.Box3().setFromObject(o), m: [m.type, m.color && m.color.getHexString(), m.map ? (m.map.userData.key || m.map.uuid) : ''].join(':') }); });
+    const ax = ['x', 'y', 'z'], zf = [];
+    for (let i = 0; i < bx.length; i++) for (let j = i + 1; j < bx.length; j++) { if (bx[i].m === bx[j].m) continue;   // même matière : invisible
+      const A = bx[i].b, B = bx[j].b;
+      for (let k = 0; k < 3; k++) for (const sd of ['min', 'max']) { if (Math.abs(A[sd][ax[k]] - B[sd][ax[k]]) > .0008) continue;
+        if (k === 1 && sd === 'min' && Math.abs(A.min.y) < .002) continue;   // dessous posé au sol : jamais vu
+        const u = ax[(k + 1) % 3], v = ax[(k + 2) % 3], ou = Math.min(A.max[u], B.max[u]) - Math.max(A.min[u], B.min[u]), ov = Math.min(A.max[v], B.max[v]) - Math.max(A.min[v], B.min[v]);
+        if (ou > .02 && ov > .02) zf.push(bx[i].d + ' / ' + bx[j].d + ' (face ' + sd + ' ' + ax[k] + ')'); } }
+    const lum = c => { const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data, o = new Float32Array(c.width * c.height); for (let i = 0; i < o.length; i++) o[i] = .3 * d[4 * i] + .59 * d[4 * i + 1] + .11 * d[4 * i + 2]; return o; };
+    const lap = (L2, w, h) => { const o = new Float32Array(w * h); for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) { const i = y * w + x; o[i] = Math.abs(4 * L2[i] - L2[i - 1] - L2[i + 1] - L2[i - w] - L2[i + w]); } return o; };
+    const acne = {};
+    refViews.filter(n => n !== 'dessus').forEach(n => {
+      const A = vueAncrage(n), ls = []; S.traverse(l => { if (l.isLight && l.shadow && l.castShadow) ls.push([l, l.shadow.bias, l.shadow.normalBias]); });
+      ls.forEach(([l, b]) => { l.shadow.bias = b * 4 - .004; l.shadow.normalBias += .04; }); const B = vueAncrage(n); ls.forEach(([l, b, nb]) => { l.shadow.bias = b; l.shadow.normalBias = nb; });
+      const w = A.width, h = A.height, la = lap(lum(A), w, h), lb = lap(lum(B), w, h); let cnt = 0;
+      const out = document.createElement('canvas'); out.width = w; out.height = h; const ox = out.getContext('2d'); ox.drawImage(A, 0, 0); const im = ox.getImageData(0, 0, w, h);
+      for (let i = 0; i < la.length; i++) { const m = la[i] - lb[i]; if (m > 18) { cnt++; im.data[4 * i] = 232; im.data[4 * i + 1] = 50; im.data[4 * i + 2] = 58; } }
+      ox.putImageData(im, 0, 0); const pct = +(100 * cnt / (w * h)).toFixed(3); acne[n] = { pct, ok: pct <= seuilAcne }; if (pct > seuilAcne) acne[n].carte = png(out);
+    });
+    return { zfighting: zf, acne };
+  },
+  // compare chaque vue de référence à lieux/ref/<id>_<vue>.png ; seuil : part des pixels changés (%) et écart moyen
+  async check(pctMax = .5, moyMax = 1.5) {
+    setPersos(false); repos(); const res = {};
+    for (const n of refViews) {
+      const im = await loadImg('lieux/ref/' + ID + '_' + n + '.png');
+      if (!im) { res[n] = { manque: true, ok: false }; continue; }
+      const cur = n === 'dessus' ? vueDessus() : vueAncrage(n);
+      if (im.width !== cur.width || im.height !== cur.height) { res[n] = { ok: false, taille: [im.width, im.height, cur.width, cur.height] }; continue; }
+      const rc = document.createElement('canvas'); rc.width = im.width; rc.height = im.height; rc.getContext('2d').drawImage(im, 0, 0);
+      const d = diff(cur, rc); res[n] = { moyenne: d.moyenne, pct: d.pct, ok: d.pct <= pctMax && d.moyenne <= moyMax };
+      if (!res[n].ok) res[n].carte = png(d.carte);
+    }
+    return res;
+  }
+};
+
+// affichage pour l'œil (hors pilotage) : plan + tous les cadrages, personnages repères à leurs places (héros 1,5 m)
+if (!Q.has('export')) {
+  const reg = window.REGISTRE && REGISTRE[ID];
+  document.body.insertAdjacentHTML('beforeend', `<h1>${def.serie} · ${def.nom} <span style="color:#666">(${ID}, v${def.version})</span></h1>
+    <p>Empreinte ${L.hash} — ${reg ? (reg.hash === L.hash ? 'validée le ' + reg.valide_le : '<span class="err">modifiée depuis la validation du ' + reg.valide_le + '</span>') : '<span class="err">non validée</span>'}
+    · ${L.empreinte.list.length} objets · ${cams.length} cadrages (<b style="color:#e8323a">rouge</b> = vue de référence) · ${places.length} places</p><div class="g" id="g"></div>`);
+  const g = document.getElementById('g');
+  repos(); setPersos(false);
+  const fig = (src, cap, w) => g.insertAdjacentHTML('beforeend', `<figure><img src="${src}" width="${w}"><figcaption>${cap}</figcaption></figure>`);
+  fig(png(vueDessus()), 'plan de dessus', Math.min(900, def.dims.x[1] * PPM - def.dims.x[0] * PPM + 68));
+  // pour chaque cadrage : le personnage repère le plus proche de la cible (à moins de 2,5 m), et l'image de l'épisode de référence si le lieu en a une
+  const notes = def.notes || {}, tRef = s => { const m = (s || '').match(/(\d+(?:,\d+)?)(?:-(\d+(?:,\d+)?))?\s*s/); if (!m) return null; const a = +m[1].replace(',', '.'), b = m[2] ? +m[2].replace(',', '.') : a; return (a + b) / 2; };
+  const todo = [];
+  repos();
+  cams.forEach((n, ci) => {
+    const a = L.anchors[n]; let best = -1, bd = 2.5;
+    places.forEach((p, i) => { if (L.anchors[p].couche) return; const q = L.anchors[p].pos, d = Math.hypot(q[0] - a.cible[0], q[2] - a.cible[2]); if (d < bd) { bd = d; best = i; } });
+    persos.forEach((h, i) => h.root.visible = i === best);
+    const cap = (a.ref ? '<b>' + n + '</b>' : n) + ` · ${a.distance} m` + (notes[n] ? `<br><span style="color:#777">${notes[n]}</span>` : '');
+    const t = def.video ? tRef(notes[n]) : null;
+    if (t != null) { g.insertAdjacentHTML('beforeend', `<figure style="display:flex;gap:2px;align-items:flex-start"><div><img src="${png(vueAncrage(n))}" width="216"><figcaption>${cap}</figcaption></div><canvas id="ep_${ci}" width="216" height="384" style="border:1px solid #2a2e36"></canvas></figure>`); todo.push([ci, t]); }
+    else fig(png(vueAncrage(n)), cap, 216);
+  });
+  setPersos(false);
+  if (todo.length) {   // images de l'épisode de référence, à droite de chaque cadrage
+    const v = document.createElement('video'); v.muted = true; v.src = def.video; let k = 0;
+    const next = () => { if (k >= todo.length) { document.title += ' ✓'; return; } v.currentTime = todo[k][1]; };
+    v.addEventListener('loadeddata', next); v.addEventListener('error', () => document.title += ' ✓');
+    v.addEventListener('seeked', () => { document.getElementById('ep_' + todo[k][0]).getContext('2d').drawImage(v, 0, 0, 216, 384); k++; next(); });
+  } else document.title += ' ✓';
+}
+})();
+</script>
+</body></html>

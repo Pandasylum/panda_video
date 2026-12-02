@@ -1,0 +1,1188 @@
+{
+ "id": "trois_mini_jeux",
+ "format": {
+  "largeur": 1080,
+  "hauteur": 1920,
+  "ips": 30,
+  "zone_sure": {
+   "haut": 220,
+   "bas": 440,
+   "gauche": 60,
+   "droite": 150
+  }
+ },
+ "audio": {
+  "voix": "../ElevenLabs_2026-11-30T21_53_55_Voix d'histoire courte_gen_s50_sim75_v4.mp3",
+  "silence_db": -35,
+  "silence_min_s": 0.095,
+  "pistes": [
+   {
+    "fichier": "../sons/musique_earshot.wav",
+    "debut": 0,
+    "volume": [
+     [
+      0,
+      0.3
+     ],
+     [
+      "fin-0.5",
+      0.3
+     ],
+     [
+      "fin",
+      0
+     ]
+    ]
+   },
+   {
+    "fichier": "../sons/hit_punch.wav",
+    "sur": "trappe",
+    "decalage": -0.01,
+    "volume": 0.55
+   },
+   {
+    "fichier": "../sons/es_whoosh.wav",
+    "debut": "prise:3",
+    "decalage": -0.05,
+    "volume": 0.5
+   },
+   {
+    "fichier": "../sons/es_whoosh.wav",
+    "debut": "prise:7",
+    "decalage": -0.05,
+    "volume": 0.5
+   },
+   {
+    "fichier": "../sons/es_whoosh.wav",
+    "debut": "prise:13",
+    "decalage": -0.05,
+    "volume": 0.5
+   },
+   {
+    "fichier": "../sons/es_whoosh.wav",
+    "debut": "prise:19",
+    "decalage": -0.05,
+    "volume": 0.5
+   },
+   {
+    "fichier": "../sons/es_tic.wav",
+    "debut": "prise:9",
+    "volume": 0.9
+   },
+   {
+    "fichier": "../sons/es_tic.wav",
+    "debut": "prise:10",
+    "volume": 0.9
+   },
+   {
+    "fichier": "../sons/es_tic.wav",
+    "debut": "prise:11",
+    "volume": 0.9
+   },
+   {
+    "fichier": "../sons/es_tic.wav",
+    "debut": "prise:15",
+    "volume": 0.9
+   },
+   {
+    "fichier": "../sons/es_tic.wav",
+    "debut": "prise:16",
+    "volume": 0.9
+   },
+   {
+    "fichier": "../sons/es_tic.wav",
+    "debut": "prise:17",
+    "volume": 0.9
+   },
+   {
+    "fichier": "../sons/es_etoile.wav",
+    "debut": "prise:6+0.3",
+    "volume": 0.6
+   },
+   {
+    "fichier": "../sons/es_etoile.wav",
+    "debut": "prise:18+0.3",
+    "volume": 0.6
+   },
+   {
+    "fichier": "../sons/es_intro.wav",
+    "debut": "prise:19",
+    "volume": 0.5
+   },
+   {
+    "fichier": "../sons/es_porte_ouvre.wav",
+    "debut": "prise:12",
+    "decalage": -0.1,
+    "volume": 0.45
+   },
+   {
+    "fichier": "../sons/es_pieces.wav",
+    "debut": "prise:12+0.42",
+    "volume": 0.5
+   }
+  ]
+ },
+ "tirage": {
+  "voix_independante": true,
+  "groupes": {
+   "couleur": {
+    "candidats": [
+     "jaune",
+     "bleu",
+     "vert",
+     "rose"
+    ]
+   },
+   "porte": {
+    "candidats": [
+     "porte1",
+     "porte2",
+     "porte3"
+    ]
+   }
+  },
+  "texte": [
+   "Trois jeux,",
+   "six points.",
+   "Ton titre à la fin !",
+   "Un point :",
+   "choisis ta couleur.",
+   "Le sol s'ouvre…",
+   "maintenant !",
+   "Deux points :",
+   "choisis une porte.",
+   "Un,",
+   "deux",
+   "ou trois ?",
+   "Ouverture !",
+   "Trois points :",
+   "mets pause sur l'étoile.",
+   "Trois,",
+   "deux,",
+   "un,",
+   "go !",
+   "Compte",
+   "tes points.",
+   "Quel est ton titre ?"
+  ],
+  "fixe": false,
+  "resultat": {"couleur": {"ordre": ["jaune", "bleu", "vert"], "gagnant": "rose"}, "porte": {"ordre": ["porte1", "porte2"], "gagnant": "porte3"}, "graine": 198405609, "date": "2026-11-30T23:05:42"},
+  "historique": [{"resultat": {"couleur": {"ordre": ["jaune", "bleu", "vert"], "gagnant": "rose"}, "porte": {"ordre": ["porte1", "porte2"], "gagnant": "porte3"}}, "fichier": "trois_mini_jeux.mp4", "date": "2026-11-30T23:08:51"}]
+ },
+ "camera": {
+  "rotation_max_deg": 8,
+  "secousse_max_px": 40,
+  "zoom_min": 1.0
+ },
+ "style": {
+  "encre": "#14081f",
+  "blanc": "#ffffff",
+  "contour": 16,
+  "ombre_dure": 0.24,
+  "ombre": {
+   "couleur": "#14081f",
+   "opacite": 0.35,
+   "decalage": 30
+  },
+  "trame": {
+   "couleur": "#14081f",
+   "opacite": 0.09,
+   "pas": 24,
+   "rayon": 4,
+   "angle": 25
+  },
+  "police": "Anton, Impact, sans-serif",
+  "bandeau": {
+   "y": 520,
+   "taille": 130,
+   "couleur": "#ffe14d"
+  },
+  "trappe": {
+   "alerte": "#ff1d3d",
+   "lave": {
+    "fond": "#ff2bd6",
+    "clair": "#ff8cf0",
+    "coeur": "#ffe3fb"
+   },
+   "dalle": {
+    "epaisseur": 14,
+    "contour": 10
+   },
+   "texte": {
+    "taille": 100,
+    "marge": 14,
+    "bande": 104
+   },
+   "chute": {
+    "gravite": 2600,
+    "duree": 0.5
+   },
+   "survie": {
+    "etoiles": "#ffe14d",
+    "halo": "#7dff4d"
+   }
+  },
+  "mini_jeux": {
+   "pastille_actif": "#ffe14d",
+   "pastille_fait": "#2fbf71",
+   "pastille_off": "#8d8993",
+   "portes": [
+    "#ff5d6c",
+    "#4da3ff",
+    "#3ddc84"
+   ],
+   "dalles": [
+    "#ffe14d",
+    "#58b4ff",
+    "#4fe08a",
+    "#ff7ac8"
+   ],
+   "bombes": [
+    "#2a2140",
+    "#3a1d5c",
+    "#1f2f55"
+   ],
+   "bande": "#3b1f6e",
+   "cartes": [
+    "#ff7a00",
+    "#0a8fa8",
+    "#c1189d"
+   ],
+   "titres": [
+    "#8d8993",
+    "#ff7a7a",
+    "#ffb347",
+    "#ffe14d",
+    "#7dff4d",
+    "#38d9ff",
+    "#c77dff"
+   ]
+  }
+ },
+ "modeles": {
+  "bonhomme": {
+   "type": "bonhomme",
+   "taille_m": 2.4
+  }
+ },
+ "acteurs": {
+  "jaune": {
+   "modele": "bonhomme",
+   "couleur": "#ffb800",
+   "couleur_tuile": "#ffe14d",
+   "nom": "jaune"
+  },
+  "bleu": {
+   "modele": "bonhomme",
+   "couleur": "#2e6bff",
+   "couleur_tuile": "#58b4ff",
+   "nom": "bleu"
+  },
+  "vert": {
+   "modele": "bonhomme",
+   "couleur": "#12a150",
+   "couleur_tuile": "#4fe08a",
+   "nom": "vert"
+  },
+  "rose": {
+   "modele": "bonhomme",
+   "couleur": "#e0189d",
+   "couleur_tuile": "#ff7ac8",
+   "nom": "rose"
+  },
+  "porte1": {
+   "modele": "bonhomme",
+   "couleur": "#ff5d6c",
+   "nom": "1"
+  },
+  "porte2": {
+   "modele": "bonhomme",
+   "couleur": "#4da3ff",
+   "nom": "2"
+  },
+  "porte3": {
+   "modele": "bonhomme",
+   "couleur": "#3ddc84",
+   "nom": "3"
+  },
+  "joueur": {
+   "modele": "bonhomme",
+   "couleur": "#8b2cf5"
+  }
+ },
+ "decors": {
+  "intro": {
+   "type": "arene",
+   "fond": [
+    "#1d0b66",
+    "#4a1cc4",
+    "#7b2ff7"
+   ],
+   "rayons": {
+    "nombre": 24,
+    "couleur": "#ffffff",
+    "opacite": 0.12,
+    "largeur": 0.09,
+    "vitesse": 0.15
+   }
+  },
+  "salle1": {
+   "type": "arene",
+   "fond": [
+    "#1d0b66",
+    "#4a1cc4",
+    "#7b2ff7"
+   ],
+   "rayons": {
+    "nombre": 24,
+    "couleur": "#ffffff",
+    "opacite": 0.1,
+    "largeur": 0.09,
+    "vitesse": 0.15
+   },
+   "plateau": {
+    "x0": 56,
+    "y0": 610,
+    "x1": 934,
+    "y1": 1486,
+    "couleur": "#2b1180",
+    "bord": "#8a5cff",
+    "boulons": "#ffe14d"
+   }
+  },
+  "salle2": {
+   "type": "arene",
+   "fond": [
+    "#06445c",
+    "#0a8fa8",
+    "#34d8c0"
+   ],
+   "rayons": {
+    "nombre": 24,
+    "couleur": "#ffffff",
+    "opacite": 0.14,
+    "largeur": 0.09,
+    "vitesse": 0.15
+   }
+  },
+  "salle3": {
+   "type": "arene",
+   "fond": [
+    "#2a0845",
+    "#8a1fa8",
+    "#ff4fa3"
+   ],
+   "rayons": {
+    "nombre": 24,
+    "couleur": "#ffffff",
+    "opacite": 0.14,
+    "largeur": 0.09,
+    "vitesse": 0.15
+   }
+  },
+  "salle4": {
+   "type": "arene",
+   "fond": [
+    "#1d0b66",
+    "#6a2bd6",
+    "#ffb300"
+   ],
+   "rayons": {
+    "nombre": 24,
+    "couleur": "#ffffff",
+    "opacite": 0.16,
+    "largeur": 0.09,
+    "vitesse": 0.15
+   }
+  }
+ },
+ "plans": {
+  "intro": {
+   "decor": "intro",
+   "echelle": {
+    "horizon_y": -30000,
+    "hauteur_oeil_m": 380
+   },
+   "camera": {
+    "zoom": 1.0,
+    "rot": 0
+   }
+  },
+  "dalles": {
+   "decor": "salle1",
+   "echelle": {
+    "horizon_y": -30000,
+    "hauteur_oeil_m": 380
+   },
+   "camera": {
+    "zoom": 1.0,
+    "rot": 0
+   },
+   "grille": {
+    "x0": 103,
+    "y0": 660,
+    "w": 380,
+    "h": 380,
+    "ecart_x": 24,
+    "ecart_y": 24,
+    "cases": {
+     "jaune": [
+      0,
+      0
+     ],
+     "bleu": [
+      1,
+      0
+     ],
+     "vert": [
+      0,
+      1
+     ],
+     "rose": [
+      1,
+      1
+     ]
+    }
+   },
+   "placement": [
+    {
+     "acteur": "jaune",
+     "x": 293,
+     "pieds_y": 1020,
+     "pose": "debout",
+     "vitesse": 14,
+     "balance": [
+      3,
+      9
+     ]
+    },
+    {
+     "acteur": "bleu",
+     "x": 697,
+     "pieds_y": 1020,
+     "pose": "debout",
+     "vitesse": 14,
+     "balance": [
+      3,
+      9
+     ]
+    },
+    {
+     "acteur": "vert",
+     "x": 293,
+     "pieds_y": 1424,
+     "pose": "debout",
+     "vitesse": 14,
+     "balance": [
+      3,
+      9
+     ]
+    },
+    {
+     "acteur": "rose",
+     "x": 697,
+     "pieds_y": 1424,
+     "pose": "debout",
+     "vitesse": 14,
+     "balance": [
+      3,
+      9
+     ]
+    }
+   ]
+  },
+  "portes": {
+   "decor": "salle2",
+   "echelle": {
+    "horizon_y": -30000,
+    "hauteur_oeil_m": 380
+   },
+   "camera": {
+    "zoom": 1.0,
+    "rot": 0
+   },
+   "placement": [
+    {
+     "acteur": "joueur",
+     "x": 495,
+     "pieds_y": 1450,
+     "pose": "debout",
+     "vitesse": 14,
+     "balance": [
+      3,
+      9
+     ]
+    }
+   ]
+  },
+  "etoile": {
+   "decor": "salle3",
+   "echelle": {
+    "horizon_y": -30000,
+    "hauteur_oeil_m": 380
+   },
+   "camera": {
+    "zoom": 1.0,
+    "rot": 0
+   }
+  },
+  "titres": {
+   "decor": "salle4",
+   "echelle": {
+    "horizon_y": -30000,
+    "hauteur_oeil_m": 380
+   },
+   "camera": {
+    "zoom": 1.0,
+    "rot": 0
+   }
+  }
+ },
+ "planche_colonnes": 7,
+ "planche": [
+  {
+   "t": 0.3,
+   "texte": "cartes"
+  },
+  {
+   "t": 1.0,
+   "texte": "6 points"
+  },
+  {
+   "t": 2.2,
+   "texte": "titre ???"
+  },
+  {
+   "t": 3.0,
+   "texte": "jeu 1"
+  },
+  {
+   "t": 4.2,
+   "texte": "couleur"
+  },
+  {
+   "t": 5.3,
+   "texte": "le sol s'ouvre"
+  },
+  {
+   "t": 6.05,
+   "texte": "trappe"
+  },
+  {
+   "t": 6.5,
+   "texte": "survivant"
+  },
+  {
+   "t": 7.0,
+   "texte": "jeu 2"
+  },
+  {
+   "t": 8.3,
+   "texte": "porte"
+  },
+  {
+   "t": 9.4,
+   "texte": "porte 2"
+  },
+  {
+   "t": 10.0,
+   "texte": "porte 3"
+  },
+  {
+   "t": 10.5,
+   "texte": "ouverture"
+  },
+  {
+   "t": 10.95,
+   "texte": "trésor"
+  },
+  {
+   "t": 12.3,
+   "texte": "jeu 3"
+  },
+  {
+   "t": 13.8,
+   "texte": "3"
+  },
+  {
+   "t": 15.0,
+   "texte": "1"
+  },
+  {
+   "t": 15.55,
+   "texte": "go"
+  },
+  {
+   "t": 15.75,
+   "texte": "étoile"
+  },
+  {
+   "t": 16.6,
+   "texte": "titres"
+  },
+  {
+   "t": 17.6,
+   "texte": "quel titre ?"
+  }
+ ],
+ "evenements": [
+  {
+   "t": "prise:0",
+   "action": "plan",
+   "plan": "intro"
+  },
+  {
+   "t": "prise:3",
+   "action": "plan",
+   "plan": "dalles"
+  },
+  {
+   "t": "prise:7",
+   "action": "plan",
+   "plan": "portes"
+  },
+  {
+   "t": "prise:13",
+   "action": "plan",
+   "plan": "etoile"
+  },
+  {
+   "t": "prise:19",
+   "action": "plan",
+   "plan": "titres"
+  },
+  {
+   "t": "prise:3",
+   "fin": "prise:7",
+   "action": "score",
+   "jeu": 1
+  },
+  {
+   "t": "prise:7",
+   "fin": "prise:13",
+   "action": "score",
+   "jeu": 2
+  },
+  {
+   "t": "prise:13",
+   "fin": "prise:19",
+   "action": "score",
+   "jeu": 3
+  },
+  {
+   "t": "prise:19",
+   "fin": "fin",
+   "action": "score",
+   "jeu": 4
+  },
+  {
+   "t": "prise:0",
+   "fin": "prise:3",
+   "action": "cartes",
+   "cartes": [
+    {
+     "texte": "COULEUR",
+     "points": "1 PT",
+     "icone": "dalles",
+     "t": "prise:0+0.05"
+    },
+    {
+     "texte": "PORTE",
+     "points": "2 PTS",
+     "icone": "portes",
+     "t": "prise:0+0.25"
+    },
+    {
+     "texte": "ÉTOILE",
+     "points": "3 PTS",
+     "icone": "etoile",
+     "t": "prise:0+0.45"
+    }
+   ],
+   "total": {
+    "t": "prise:1"
+   },
+   "titre": {
+    "t": "prise:2"
+   }
+  },
+  {
+   "t": "prise:0",
+   "action": "bandeau",
+   "texte": "3 MINI-JEUX"
+  },
+  {
+   "t": "prise:1",
+   "action": "bandeau",
+   "texte": "6 POINTS"
+  },
+  {
+   "t": "prise:2",
+   "action": "bandeau",
+   "texte": "TON TITRE À LA FIN !"
+  },
+  {
+   "t": "prise:0",
+   "action": "camera",
+   "fin": "prise:3",
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t": "prise:3",
+   "action": "bandeau",
+   "texte": "JEU 1 : 1 POINT"
+  },
+  {
+   "t": "prise:4",
+   "action": "bandeau",
+   "texte": "CHOISIS TA COULEUR"
+  },
+  {
+   "t": "prise:5",
+   "action": "bandeau",
+   "texte": "LE SOL S'OUVRE…"
+  },
+  {
+   "t": "prise:6",
+   "action": "bandeau",
+   "texte": "MAINTENANT !"
+  },
+  {
+   "t": "prise:6+0.3",
+   "action": "bandeau",
+   "texte": "{GAGNANT_COULEUR} TIENT !",
+   "couleur_de": "$gagnant_couleur"
+  },
+  {
+   "t": "prise:5",
+   "action": "pose",
+   "cibles": "tous",
+   "pose": "peur"
+  },
+  {
+   "t": "prise:3",
+   "action": "camera",
+   "fin": "prise:6",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "rot": [
+    0,
+    -1.5
+   ]
+  },
+  {
+   "t": "prise:6+0",
+   "action": "trappe",
+   "case": "auto",
+   "perso": "$elimine1_couleur",
+   "clignote": {
+    "debut": "prise:5",
+    "fin": "prise:6-0.12",
+    "periode": 0.2
+   },
+   "tremble": [
+    [
+     "prise:5",
+     "prise:6+0",
+     8
+    ]
+   ]
+  },
+  {
+   "t": "prise:6+0.1",
+   "action": "trappe",
+   "case": "auto",
+   "perso": "$elimine2_couleur",
+   "clignote": {
+    "debut": "prise:5",
+    "fin": "prise:6-0.02",
+    "periode": 0.2
+   },
+   "tremble": [
+    [
+     "prise:5",
+     "prise:6+0.1",
+     8
+    ]
+   ]
+  },
+  {
+   "t": "prise:6+0.2",
+   "action": "trappe",
+   "case": "auto",
+   "perso": "$elimine3_couleur",
+   "clignote": {
+    "debut": "prise:5",
+    "fin": "prise:6+0.08",
+    "periode": 0.2
+   },
+   "tremble": [
+    [
+     "prise:5",
+     "prise:6+0.2",
+     8
+    ]
+   ]
+  },
+  {
+   "t": "prise:6+0.3",
+   "action": "trappe_survie",
+   "case": "auto",
+   "perso": "$gagnant_couleur",
+   "clignote": {
+    "debut": "prise:5",
+    "fin": "prise:6+0.18",
+    "periode": 0.2
+   },
+   "tremble": [
+    [
+     "prise:5",
+     "prise:6+0.3",
+     8
+    ]
+   ]
+  },
+  {
+   "t": "prise:6",
+   "action": "camera",
+   "duree": 0.25,
+   "secousse": [
+    16,
+    0
+   ]
+  },
+  {
+   "t": "prise:6",
+   "action": "flash",
+   "duree": 0.06,
+   "couleur": "#ff2bd6",
+   "opacite": 0.22
+  },
+  {
+   "t": "prise:6+0.1",
+   "action": "camera",
+   "duree": 0.25,
+   "secousse": [
+    16,
+    0
+   ]
+  },
+  {
+   "t": "prise:6+0.1",
+   "action": "flash",
+   "duree": 0.06,
+   "couleur": "#ff2bd6",
+   "opacite": 0.22
+  },
+  {
+   "t": "prise:6+0.2",
+   "action": "camera",
+   "duree": 0.25,
+   "secousse": [
+    16,
+    0
+   ]
+  },
+  {
+   "t": "prise:6+0.2",
+   "action": "flash",
+   "duree": 0.06,
+   "couleur": "#ff2bd6",
+   "opacite": 0.22
+  },
+  {
+   "t": "prise:7",
+   "action": "bandeau",
+   "texte": "JEU 2 : 2 POINTS"
+  },
+  {
+   "t": "prise:8",
+   "action": "bandeau",
+   "texte": "CHOISIS UNE PORTE"
+  },
+  {
+   "t": "prise:9",
+   "action": "bandeau",
+   "texte": "PORTE 1 ?"
+  },
+  {
+   "t": "prise:10",
+   "action": "bandeau",
+   "texte": "PORTE 2 ?"
+  },
+  {
+   "t": "prise:11",
+   "action": "bandeau",
+   "texte": "PORTE 3 ?"
+  },
+  {
+   "t": "prise:12",
+   "action": "bandeau",
+   "texte": "OUVERTURE !"
+  },
+  {
+   "t": "prise:12+0.4",
+   "action": "bandeau",
+   "texte": "TRÉSOR : PORTE {GAGNANT_PORTE} !"
+  },
+  {
+   "t": "prise:7",
+   "fin": "prise:13",
+   "action": "portes",
+   "portes": [
+    "porte1",
+    "porte2",
+    "porte3"
+   ],
+   "gagnant": "$gagnant_porte",
+   "ordre": [
+    "$elimine1_porte",
+    "$elimine2_porte"
+   ],
+   "pointe": [
+    "prise:9",
+    "prise:10",
+    "prise:11"
+   ],
+   "ouvertures": [
+    "prise:12",
+    "prise:12+0.14",
+    "prise:12+0.42"
+   ]
+  },
+  {
+   "t": "prise:12+0.42",
+   "action": "pose",
+   "cibles": [
+    "joueur"
+   ],
+   "pose": "debout",
+   "balance": [
+    0,
+    0
+   ],
+   "tremble": 0
+  },
+  {
+   "t": "prise:7",
+   "action": "camera",
+   "fin": "prise:12",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "rot": [
+    0,
+    1.5
+   ]
+  },
+  {
+   "t": "prise:12",
+   "action": "camera",
+   "duree": 0.3,
+   "secousse": [
+    18,
+    0
+   ]
+  },
+  {
+   "t": "prise:12+0.42",
+   "action": "flash",
+   "duree": 0.07,
+   "couleur": "#ffe14d",
+   "opacite": 0.5
+  },
+  {
+   "t": "prise:13",
+   "action": "bandeau",
+   "texte": "JEU 3 : 3 POINTS"
+  },
+  {
+   "t": "prise:14",
+   "action": "bandeau",
+   "texte": "PAUSE SUR L'ÉTOILE"
+  },
+  {
+   "t": "prise:15",
+   "action": "bandeau",
+   "texte": "3"
+  },
+  {
+   "t": "prise:16",
+   "action": "bandeau",
+   "texte": "2"
+  },
+  {
+   "t": "prise:17",
+   "action": "bandeau",
+   "texte": "1"
+  },
+  {
+   "t": "prise:18",
+   "action": "bandeau",
+   "texte": "GO !",
+   "couleur": "#7dff4d"
+  },
+  {
+   "t": "prise:13",
+   "fin": "prise:19",
+   "action": "defile",
+   "go": "prise:18",
+   "passage": "prise:18+0.34",
+   "vitesse": [
+    800,
+    2300
+   ]
+  },
+  {
+   "t": "prise:18",
+   "action": "flash",
+   "duree": 0.08,
+   "opacite": 0.6
+  },
+  {
+   "t": "prise:18",
+   "action": "camera",
+   "duree": 0.3,
+   "secousse": [
+    14,
+    0
+   ]
+  },
+  {
+   "t": "prise:15",
+   "fin": "prise:16",
+   "action": "texte",
+   "texte": "3",
+   "x": 495,
+   "y": 1420,
+   "taille": 380,
+   "couleur": "#ffe14d",
+   "contour": 26
+  },
+  {
+   "t": "prise:16",
+   "fin": "prise:17",
+   "action": "texte",
+   "texte": "2",
+   "x": 495,
+   "y": 1420,
+   "taille": 380,
+   "couleur": "#ff9f1c",
+   "contour": 26
+  },
+  {
+   "t": "prise:17",
+   "fin": "prise:18",
+   "action": "texte",
+   "texte": "1",
+   "x": 495,
+   "y": 1420,
+   "taille": 380,
+   "couleur": "#ff2d55",
+   "contour": 26
+  },
+  {
+   "t": "prise:18",
+   "fin": "prise:19",
+   "action": "texte",
+   "texte": "GO !",
+   "x": 495,
+   "y": 1380,
+   "taille": 300,
+   "couleur": "#7dff4d",
+   "rot": -4,
+   "contour": 26
+  },
+  {
+   "t": "prise:19",
+   "action": "bandeau",
+   "texte": "COMPTE TES POINTS"
+  },
+  {
+   "t": "prise:21",
+   "action": "bandeau",
+   "texte": "QUEL EST TON TITRE ?"
+  },
+  {
+   "t": "prise:19",
+   "fin": "fin",
+   "action": "titres",
+   "liste": [
+    [
+     0,
+     "POISSE LÉGENDAIRE"
+    ],
+    [
+     1,
+     "SURVIVANT DE JUSTESSE"
+    ],
+    [
+     2,
+     "PAS MAL"
+    ],
+    [
+     3,
+     "MALIN"
+    ],
+    [
+     4,
+     "CHANCEUX"
+    ],
+    [
+     5,
+     "PRESQUE DIVIN"
+    ],
+    [
+     6,
+     "ÉLU"
+    ]
+   ],
+   "balayage": "prise:21"
+  },
+  {
+   "t": "prise:21",
+   "action": "camera",
+   "fin": "fin",
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  }
+ ],
+ "couverture": {
+  "t": "prise:18+0.34",
+  "sans": [
+   "bandeau",
+   "camera",
+   "score",
+   "texte",
+   "flash"
+  ],
+  "titre": {
+   "y": 330,
+   "hauteur": 300,
+   "fond": "#14081f",
+   "bord": "#ffe14d",
+   "lignes": [
+    {
+     "texte": "3 MINI-JEUX",
+     "taille": 150,
+     "couleur": "#ffffff",
+     "dy": 140
+    },
+    {
+     "texte": "6 POINTS",
+     "taille": 150,
+     "couleur": "#ffe14d",
+     "dy": 270
+    }
+   ]
+  }
+ }
+}
